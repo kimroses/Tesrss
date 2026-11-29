@@ -1,7 +1,10 @@
 const fs = require('fs');
 
 const FEEDS = [
-  'https://sindikasi.okezone.com/index.php/rss/2/RSS2.0'
+'https://sindikasi.okezone.com/index.php/rss/2/RSS2.0',
+'https://www.antaranews.com/rss/olahraga-bulutangkis.xml',
+'https://www.antaranews.com/rss/sepakbola-liga-indonesia.xml',
+'https://www.espn.com/espn/rss/news'
 ];
 
 const HEADERS = {
