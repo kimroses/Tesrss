@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-11-29T01:29:08.510Z",
+  "updatedAt": "2026-11-29T09:49:03.423Z",
   "articles": [
+    {
+      "id": "b834e0d8ed",
+      "title": "Richie harus akui keunggulan Merkle, finis runner-up Syed Modi 2026",
+      "description": "Tunggal putra Indonesia Richie Duta Richardo harus mengakui keunggulan wakil Prancis Arnaud Merkle pada partai final ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/27/single-badminton.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-11-29T09:46:20.000Z"
+    },
+    {
+      "id": "c7b7c1ef26",
+      "title": "Alex Marquez Absen di MotoGP Valencia 2026, Lewatkan Perpisahan Marc Marquez",
+      "description": "Ia menderita sakit bronkospasme parah sehingga melewati momen perpisahan sang kakak, Marc Marquez, yang akan membalap untuk terakhir kalinya di MotoGP Valencia 2026.",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/29/38/3256908/alex_marquez-kMI2_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-29T08:58:33.000Z"
+    },
+    {
+      "id": "97ef021145",
+      "title": "Jafar/Rinjani runner-up Syed Modi International 2026",
+      "description": "Ganda campuran Indonesia Jafar Hidayatullah/Rinjani Kwinnara Nastine harus puas finis sebagai runner-up Syed Modi India ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/04/jafar.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-11-29T08:55:44.000Z"
+    },
+    {
+      "id": "7a390b8102",
+      "title": "Respons Bos Ducati Usai Marc Marquez Kena Penalti Setelah Motornya Terbakar saat Sprint Race Valencia",
+      "description": "Tardozzi merasa keberatan karena penalti tersebut merupakan dampak dari masalah pada sistem resmi penyelenggara.",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/29/38/3256884/marc_marquez-DqnI_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-29T06:53:33.000Z"
+    },
+    {
+      "id": "78dc5ae513",
+      "title": "Veda Ega Pratama Dihukum Double Long Lap Penalty di Moto3 Valencia 2026, Sanggup Bangkit?",
+      "description": "Veda Ega Pratama terkena hukuman double long lap penalty dalam balapan Moto3 Valencia 2026 malam ini.",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/29/38/3256859/veda_ega_pratama_berpotensi_naik_podium_lagi_di_moto3_amerika_serikat_2026_honda_racing-Hvoq_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-29T04:00:45.000Z"
+    },
+    {
+      "id": "6a35482fce",
+      "title": "Penyebab Marc Marquez Kena Hukuman Penalti Setelah Motor Terbakar di Sprint Race MotoGP Valencia 2026",
+      "description": "Motor Marc Marquez terbakar saat hendak balapan di Sprint Race MotoGP Valencia 2026 yang berlangsung di Sirkuit Ricardo Tormo pada (28/11).",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/29/38/3256843/marc_marquez_meninggalkan_sang_motor_karena_terbakar_gpracingindonesia-vPtD_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-29T02:25:44.000Z"
+    },
     {
       "id": "4edeed4855",
       "title": "Kisah Kocak Jorge Martin yang Habiskan 14 Jam Main GTA 6",
