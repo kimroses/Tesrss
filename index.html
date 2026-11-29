@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RSS Compact</title>
+  <title>Feed Simpel</title>
   <style>
     :root {
       --bg: #050505;
       --surface: #111111;
       --border: #222222;
-      --text: #e5e5e5;
-      --muted: #777777;
+      --text: #eaeaea;
+      --muted: #7a7a7a;
       --accent: #FF1744;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -19,7 +19,7 @@
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 13px;
-      line-height: 1.38;
+      line-height: 1.45;
       max-width: 680px;
       margin: 0 auto;
       padding: 8px;
@@ -31,8 +31,12 @@
       padding-bottom: 8px;
       border-bottom: 1px solid var(--border);
       margin-bottom: 8px;
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      z-index: 10;
     }
-    .brand { font-weight: 700; font-size: 14px; }
+    .brand { font-weight: 700; font-size: 14px; letter-spacing: 0.4px; }
     .brand span { color: var(--accent); }
     .meta-top { font-size: 11px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
     button.btn {
@@ -42,14 +46,16 @@
       padding: 3px 8px;
       border-radius: 4px;
       cursor: pointer;
-      font-size: 11px;
+      font-size: 12px;
     }
     button.btn:hover { border-color: var(--accent); }
+
     .chips {
       display: flex;
       gap: 6px;
       overflow-x: auto;
       padding-bottom: 8px;
+      margin-bottom: 6px;
       scrollbar-width: none;
     }
     .chips::-webkit-scrollbar { display: none; }
@@ -64,90 +70,51 @@
       white-space: nowrap;
       text-transform: lowercase;
     }
-    .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
 
-    .feed-row { display: flex; flex-direction: column; gap: 6px; }
-    .card-row {
-      display: flex;
-      gap: 10px;
-      align-items: center;
+    .feed-list { display: flex; flex-direction: column; gap: 8px; }
+    .item-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 6px;
-      padding: 7px;
-      cursor: pointer;
+      padding: 9px;
     }
-    .card-row:hover { border-color: #333; }
-    .card-row.read .card-title { color: var(--muted); }
-    .thumb-sm {
-      width: 64px;
-      height: 48px;
-      object-fit: cover;
-      border-radius: 4px;
-      flex-shrink: 0;
-      background: #1a1a1a;
-      display: none;
-    }
-    .thumb-sm.show { display: block; }
-    .card-body { flex: 1; min-width: 0; }
-    .card-cat {
+    .item-cat {
       font-size: 10px;
       color: var(--accent);
       font-weight: 700;
       text-transform: lowercase;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
-    .card-title {
-      font-weight: 600;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+    .item-title {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text);
+      margin-bottom: 6px;
     }
-    .card-desc {
-      font-size: 11px;
-      color: var(--muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      margin-top: 2px;
-    }
-
-    .reader {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: var(--bg);
-      z-index: 99;
-      overflow-y: auto;
-      padding: 12px;
-    }
-    .reader.open { display: block; }
-    .reader-inner { max-width: 640px; margin: 0 auto; }
-    .reader-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 12px;
-      position: sticky;
-      top: 0;
-      background: var(--bg);
-    }
-    .reader-cat { font-size: 11px; color: var(--accent); font-weight: 700; text-transform: lowercase; margin-bottom: 4px; }
-    .reader h2 { font-size: 16px; line-height: 1.35; margin-bottom: 10px; }
-    .reader-media {
+    .item-media {
       width: 100%;
-      max-height: 260px;
+      max-height: 220px;
       object-fit: cover;
-      border-radius: 6px;
-      margin-bottom: 12px;
+      border-radius: 4px;
+      margin-bottom: 6px;
       display: none;
-      background: var(--surface);
+      background: #181818;
     }
-    .reader-media.show { display: block; }
-    .reader-desc { font-size: 14px; line-height: 1.6; color: #d4d4d4; }
+    .item-media.show { display: block; }
+    .item-desc {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #cfcfcf;
+      white-space: normal;
+      word-break: break-word;
+    }
   </style>
 </head>
 <body>
@@ -156,30 +123,16 @@
     <div class="brand">FEED<span>.</span>NEWS</div>
     <div class="meta-top">
       <span id="last-update">Memuat...</span>
-      <button class="btn" onclick="loadFeed(true)">↻</button>
+      <button class="btn" onclick="loadFeed(true)" title="Muat ulang">↻</button>
     </div>
   </header>
 
   <div class="chips" id="chips"></div>
-  <div id="feed" class="feed-row"></div>
-
-  <div class="reader" id="reader">
-    <div class="reader-inner">
-      <div class="reader-bar">
-        <button class="btn" onclick="closeReader()">← Kembali</button>
-        <span style="font-size:11px;color:#777;" id="r-top-cat"></span>
-      </div>
-      <div class="reader-cat" id="r-cat"></div>
-      <h2 id="r-title"></h2>
-      <img class="reader-media" id="r-media" alt="" onerror="this.classList.remove('show')">
-      <div class="reader-desc" id="r-desc"></div>
-    </div>
-  </div>
+  <div id="feed" class="feed-list"></div>
 
   <script>
     let allArticles = [];
     let activeCat = 'all';
-    let readTitles = new Set(JSON.parse(localStorage.getItem('read_rss_items') || '[]'));
 
     function renderChips() {
       const cats = ['all', ...new Set(allArticles.map(a => (a.category || '').toLowerCase()).filter(Boolean))];
@@ -199,63 +152,36 @@
         ? allArticles
         : allArticles.filter(a => (a.category || '').toLowerCase() === activeCat);
 
+      if (!list.length) {
+        document.getElementById('feed').innerHTML = '<div style="padding:12px;color:#777">Belum ada item untuk kategori ini.</div>';
+        return;
+      }
+
       document.getElementById('feed').innerHTML = list.map(a => {
-        const realIdx = allArticles.indexOf(a);
         const hasMedia = Boolean(a.media);
         return `
-          <div class="card-row ${readTitles.has(a.title) ? 'read' : ''}" onclick="openReader(${realIdx})">
-            <img class="thumb-sm ${hasMedia ? 'show' : ''}" ${hasMedia ? `src="${a.media}"` : ''} alt="" onerror="this.classList.remove('show')">
-            <div class="card-body">
-              <div class="card-cat">${a.category || ''}</div>
-              <div class="card-title">${a.title}</div>
-              <div class="card-desc">${a.description || ''}</div>
-            </div>
-          </div>
+          <article class="item-card">
+            <div class="item-cat">${a.category || 'general'}</div>
+            <h2 class="item-title">${a.title || ''}</h2>
+            <img class="item-media ${hasMedia ? 'show' : ''}" ${hasMedia ? `src="${a.media}"` : ''} alt="" loading="lazy" onerror="this.classList.remove('show')">
+            <p class="item-desc">${a.description || ''}</p>
+          </article>
         `;
       }).join('');
     }
-
-    function openReader(index) {
-      const a = allArticles[index];
-      if (!a) return;
-
-      readTitles.add(a.title);
-      localStorage.setItem('read_rss_items', JSON.stringify([...readTitles].slice(-200)));
-      renderFeed();
-
-      document.getElementById('r-top-cat').textContent = a.category || '';
-      document.getElementById('r-cat').textContent = a.category || '';
-      document.getElementById('r-title').textContent = a.title;
-      document.getElementById('r-desc').textContent = a.description || 'Tidak ada deskripsi.';
-
-      const img = document.getElementById('r-media');
-      if (a.media) {
-        img.src = a.media;
-        img.alt = a.title;
-        img.classList.add('show');
-      } else {
-        img.removeAttribute('src');
-        img.classList.remove('show');
-      }
-
-      document.getElementById('reader').classList.add('open');
-      history.pushState({ reader: true }, '');
-    }
-
-    function closeReader() {
-      document.getElementById('reader').classList.remove('open');
-    }
-
-    window.addEventListener('popstate', () => closeReader());
 
     async function loadFeed(bypass = false) {
       try {
         const res = await fetch(bypass ? `news.json?t=${Date.now()}` : 'news.json');
         const data = await res.json();
         allArticles = data.articles || [];
-        const upd = new Date(data.updatedAt);
+
+        const upd = data.updatedAt ? new Date(data.updatedAt) : null;
         document.getElementById('last-update').textContent =
-          upd.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' });
+          upd && !isNaN(upd)
+            ? upd.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+            : 'Belum update';
+
         renderChips();
         renderFeed();
       } catch {
