@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-11-30T10:59:15.806Z",
+  "updatedAt": "2026-12-01T00:57:37.358Z",
   "articles": [
+    {
+      "id": "31618f7612",
+      "title": "Jadwal ACL 2: Persib lakoni laga pamungkas grup hadapi The Cong",
+      "description": "Persib Bandung dijadwalkan melakoni laga pamungkas babak penyisihan Grup E AFC Champions League (ACL) 2 menghadapi ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/17/IMG_4053.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-01T00:03:58.000Z"
+    },
+    {
+      "id": "3e1bf485d0",
+      "title": "Jorge Martin Siap Debut dengan Yamaha, 2 Hari Kemudian Langsung Jalani Operasi",
+      "description": "Jorge Martin mengungkapkan akan menjalani debutnya menunggangi motor MotoGP Yamaha YZR-M1 akhir pekan ini.",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257194/jorge_martin-26aN_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-30T20:14:59.000Z"
+    },
+    {
+      "id": "470f39c3be",
+      "title": "Fabio Quartararo Ungkap Pesan Marc Marquez yang Membuatnya Bangkit saat Terpuruk di Yamaha",
+      "description": "Saat tengah mengalami kesulitan, Fabio Quartararo mengungkap dirinya menonton video Marc Marquez.",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257173/fabio_quartararo-1eMT_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-30T19:12:26.000Z"
+    },
+    {
+      "id": "f7af6247c8",
+      "title": "Marc Marquez Tak Akan Pernah Menyebut Dirinya sebagai Pembalap Terbaik Sepanjang Masa",
+      "description": "Marc Marquez menegaskan dirinya tak akan pernah mengklaim sebagai pembalap terbaik sepanjang masa di MotoGP.",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257167/marc_marquez-MLlT_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-30T17:11:25.000Z"
+    },
+    {
+      "id": "e5c414be69",
+      "title": "Penalti menit ke-90+6 selamatkan Persinab dari kekalahan",
+      "description": "Persinab FC menahan imbang Persikutim Patriot United dengan skor 1-1 melalui gol penalti Daud Irfan Kararbo pada menit ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/1001101177.jpg",
+      "category": "sepakbola",
+      "ts": "2026-11-30T15:32:03.000Z"
+    },
+    {
+      "id": "6c619894cd",
+      "title": "Adhyaksa FC Bekasi dan Semen Padang FC berbagi poin usai imbang 2-2",
+      "description": "Pesepak bola Adhyaksa FC Bekasi Adhe Owen (kiri) berebut bola dengan pesepak bola Semen Padang FC Irvan Mofu (kanan) ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/Adhyaksa-FC-Bekasi-ditahan-imbang-Semen-Padang-301126-ryl-3-1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-11-30T15:28:04.000Z"
+    },
+    {
+      "id": "1c221225f5",
+      "title": "Sudah Pensiun, Marc Marquez Masih Berpeluang Ikut Tes Bareng Ducati di Valencia",
+      "description": "Marc Marquez tidak menutup kemungkinan untuk berpartisipasi dalam tes hari ini.",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257192/marc_marquez-OuiI_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-30T14:40:26.000Z"
+    },
+    {
+      "id": "cd0ddb1809",
+      "title": "Bungkam Persiku 3-0, PSMS Medan tempel PSPS di puncak klasemen",
+      "description": "PSMS Medan membungkam Persiku Kudus dengan skor 3-0 pada pertandingan pekan ke-11 Liga 2 atau Pegadaian Championship ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/1000657993.jpg",
+      "category": "sepakbola",
+      "ts": "2026-11-30T13:56:06.000Z"
+    },
+    {
+      "id": "e1bd61b4a2",
+      "title": "Jamu RANS, Isenmulang Kalteng FC siapkan Konate dan Mendonca",
+      "description": "Pelatih Isenmulang Kalteng FC Mundari Karya menyiapkan dua pemain asing, Makan Konate dan Sergio Mendonca, untuk ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/1002048864.jpg",
+      "category": "sepakbola",
+      "ts": "2026-11-30T12:51:43.000Z"
+    },
+    {
+      "id": "1ecaa8937c",
+      "title": "Profil Raul Fernandez, Pembalap yang Kalahkan Marc Marquez di Balapan Terakhir MotoGP 2026",
+      "description": "Fernandez menyelesaikan balapan dengan catatan waktu 40 menit 46,900 detik atau unggul 2,2 detik atas Marc Marquez yang finis di posisi kedua.",
+      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257119/raul_fernandez_menangi_motogp_valencia_2026-DQhu_large.jpg",
+      "category": "balap",
+      "ts": "2026-11-30T12:21:39.000Z"
+    },
     {
       "id": "c89b863e24",
       "title": "Alasan Pedro Acosta Tak Mau Salip Marc Marquez di Balapan MotoGP Valencia 2026",
@@ -400,86 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/11/21/IMG_4185.jpeg",
       "category": "sepakbola",
       "ts": "2026-11-28T14:18:16.000Z"
-    },
-    {
-      "id": "3b980f582a",
-      "title": "Bima Sakti sebut kemenangan atas RANS jadi modal hadapi Kendal",
-      "description": "Pelatih Persela Lamongan Bima Sakti menyebut kemenangan 3-1 atas RANS Nusantara FC menjadi modal penting bagi timnya ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/ccc9439d-31ea-4425-b0c8-21df7514f28b.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-11-28T13:31:27.000Z"
-    },
-    {
-      "id": "f930e9acd1",
-      "title": "RANS akui kesulitan kembangkan permainan saat melawan Persela",
-      "description": "Pelatih RANS Nusantara FC Kas Hartadi mengakui timnya kesulitan mengembangkan permainan saat menghadapi Persela ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/da8b9578-29c4-437a-9541-eb2450509ca5.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-11-28T12:56:38.000Z"
-    },
-    {
-      "id": "4744cd58c2",
-      "title": "Raymond/Joaquin tambah wakil Indonesia di final Syed Modi India",
-      "description": "Ganda putra Raymond Indra/Nikolaus Joaquin memastikan Indonesia memiliki wakil pada tiga sektor di final Syed Modi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/06/07/raymondjoaquin-runner-up-ganda-putra-indonesia-open-2026-2801500.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-11-28T12:52:09.000Z"
-    },
-    {
-      "id": "35e4dbd4f3",
-      "title": "Isenmulang FC tekuk PSS Sleman 4-2",
-      "description": "Isenmulang Kalteng FC meraih kemenangan dengan meyakinkan setelah menekuk PSS Sleman 4-2 dalam pertandingan BRI ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/1002043996.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-28T12:49:22.000Z"
-    },
-    {
-      "id": "bdd0724790",
-      "title": "Kongres pemilihan ketua umum PSSI digelar Januari 2027",
-      "description": "PSSI akan menggelar pemilihan ketua umum PSSI periode baru pada Januari 2027 atau maju enam bulan dari jadwal ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/IMG-20261128-WA0004_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-28T12:38:13.000Z"
-    },
-    {
-      "id": "5ca96474e2",
-      "title": "Bali United bungkam Bhayangkara Lampung 4-0",
-      "description": "Bali United membungkam Bhayangkara Lampung FC dengan skor 4-0 pada pekan ke-11 Super League 2026/2027 di Stadion Kapten ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/Bali-United-Menang-Atas-Bhayangkara-Lampung-FC-281126-nhw-1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-28T12:31:01.000Z"
-    },
-    {
-      "id": "1f78aae0cd",
-      "title": "Persela Lamongan panaskan klasemen Grup B setelah kalahkan RANS 3-1",
-      "description": "Persela Lamongan memanaskan persaingan di papan atas klasemen Grup B setelah mengalahkan RANS Nusantara FC dengan skor ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/persela-lamongan-menang-atas-rans-nusantara-2916895.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-28T12:26:01.000Z"
-    },
-    {
-      "id": "0edb7fc1ee",
-      "title": "Richie melaju ke final Syed Modi India tanpa kehilangan gim",
-      "description": "Tunggal putra Indonesia Richie Duta Richardo mempertahankan catatan impresif tanpa kehilangan satu ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/tunggal-putra-bulutangkis.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-11-28T12:07:11.000Z"
-    },
-    {
-      "id": "3e8f13f420",
-      "title": "Jafar/Rinjani berpeluang tutup masa uji coba dengan gelar perdana",
-      "description": "Ganda campuran Indonesia Jafar Hidayatullah/Rinjani Kwinnara Nastine berpeluang menutup rangkaian uji coba yang ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/04/jafar.jpeg",
-      "category": "bulutangkis",
-      "ts": "2026-11-28T12:03:02.000Z"
-    },
-    {
-      "id": "13cd842556",
-      "title": "Laga timnas lawan Bhutan jadi ajang persiapan menuju Piala Asia 2029",
-      "description": "Pelatih Kepala Tim Nasional (Timnas) Putri Indonesia Alen Stajcic mengatakan pertandingan FIFA Women&#39;s Matchday ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/Indonesia.jpg-1.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-11-28T09:54:53.000Z"
     }
   ]
 }
