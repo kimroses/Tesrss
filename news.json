@@ -1,6 +1,278 @@
 {
-  "updatedAt": "2026-12-01T18:35:18.026Z",
+  "updatedAt": "2026-12-02T15:56:02.569Z",
   "articles": [
+    {
+      "id": "080ca67bd1",
+      "title": "PBSI khawatir format baru Piala Thomas-Uber berdampak pada pembinaan",
+      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) mengkhawatirkan perubahan format pertandingan Piala Thomas dan Uber ...",
+      "media": "https://img.antaranews.com/cache/800x533/2022/05/15/115.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-02T15:00:39.000Z"
+    },
+    {
+      "id": "4a843ef264",
+      "title": "Bhutan berharap bisa menjamu timnas putri Indonesia",
+      "description": "Pelatih Timnas Putri Bhutan Kim Tae-in mengapresiasi keramahan Federasi Sepak Bola Indonesia (PSSI) selama timnya ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/bgtuan.jpg.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T14:41:20.000Z"
+    },
+    {
+      "id": "586fbb9552",
+      "title": "Timnas putri gagal menang karena kualitas penyelesaian akhir",
+      "description": "Pelatih Kepala Tim Nasional (Timnas) Putri Indonesia Alen Stajcic menilai kegagalan timnya memenangkan laga melawan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/pelatih.jpg.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T13:57:40.000Z"
+    },
+    {
+      "id": "6fd63846a1",
+      "title": "I.League yakin kompensasi FIFA pacu persaingan klub siapkan pemain",
+      "description": "Operator liga I.League meyakni kompensasi dari FIFA melalui Program FIFA Club Benefits untuk 15 klub sepak bola ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/e4b171cd-830a-4dd5-91ed-ccb62787ef79_1.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T13:31:11.000Z"
+    },
+    {
+      "id": "4f9460824e",
+      "title": "Alex Marquez Tegaskan Tak Bakal Gantikan Posisi Kakaknya di Ducati",
+      "description": "Alex Marquez pindah ke KTM pada MotoGP 2027, setelah 4 tahun bersama Gresini Racing.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257579/alex_marquez_dan_marc_marquez-BeKq_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T12:24:24.000Z"
+    },
+    {
+      "id": "b1bfdcab83",
+      "title": "Persib sempurna, sapu bersih enam laga ACL Two dengan kemenangan",
+      "description": "Persib Bandung menyapu bersih enam pertandingan Grup E AFC Champions League Two (ACL Two) dengan kemenangan setelah ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG_4998_1.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T12:09:49.000Z"
+    },
+    {
+      "id": "1ff33cfc53",
+      "title": "PSMS siap kalahkan Sumsel United dalam I.League Cup",
+      "description": "PSMS Medan siap membungkam tuan rumah Sumsel United pada laga I.League.Cup di Stadion Gelora Sriwijaya Jakabaring, ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/1000660705.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T12:02:43.000Z"
+    },
+    {
+      "id": "34a82db417",
+      "title": "FIFA jalankan program untuk liga dan klub di Indonesia mulai 2027",
+      "description": "FIFA akan menjalankan program profesionalisme liga dan klub atau FIFA Leagues and Clubs Proffesionlisation Programme di ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG_20261202_164830.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T11:56:48.000Z"
+    },
+    {
+      "id": "afe8534e79",
+      "title": "Belum ada yang daftar jadi calon ketua umum PSSI",
+      "description": "Ketua Komite Pemilihan (KP) Kongres Biasa Pemilihan PSSI 2027, Amir Burhannudin, menyatakan sejauh ini belum ada yang ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG-20261202-WA0009.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T11:31:05.000Z"
+    },
+    {
+      "id": "24a7bc3077",
+      "title": "PBSI dialogkan format Piala Thomas dan Uber dengan BWF",
+      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) akan menempuh dialog melalui Badminton Asia dan forum resmi Federasi ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/01/21/ubed-melaju-ke-16-besar-indonesia-masters-2026-2709782.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-02T11:19:44.000Z"
+    },
+    {
+      "id": "f0f73ef39e",
+      "title": "PBSI tawarkan sistem skor 15 poin sebagai solusi Piala Thomas dan Uber",
+      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) menilai penerapan sistem skor 3 x 15 mulai 4 Januari 2027 dapat menjadi ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/22/lannyester-juara-ganda-putri-polytron-yogyakarta-international-challenge-2026-2912111.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-02T11:14:30.000Z"
+    },
+    {
+      "id": "d156c8b5b0",
+      "title": "Timnas Putri ditahan imbang Bhutan 0-0",
+      "description": "Timnas Putri Indonesia harus puas imbang tanpa gol menghadapi Bhutan pada leg kedua FIFA Women&#39;s Matchday di ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/timnas.jpg.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T11:08:07.000Z"
+    },
+    {
+      "id": "a19ff057dd",
+      "title": "PBSI minta BWF pertahankan format lima partai Piala Thomas dan Uber",
+      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) meminta Federasi Bulu Tangkis Dunia (BWF) mempertahankan format lima ...",
+      "media": "https://img.antaranews.com/cache/800x533/2022/03/01/Jonatan-Christie-Melaju-ke-Final-280817-sgd-1.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-02T10:57:44.000Z"
+    },
+    {
+      "id": "b6ccc4bb10",
+      "title": "Persib Bandung dapat bonus terbesar dari Program FIFA Club Benefits",
+      "description": "Persib Bandung mendapatkan bonus terbesar dari 15 klub sepak bola Indonesia yang mendapatkan manfaat Program FIFA Club ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/25/persib-bandung-kalahkan-fc-seoul-2914699.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T10:40:49.000Z"
+    },
+    {
+      "id": "a8a3250b1a",
+      "title": "Bos Ducati Ungkap 10 Pembalap Dikaitkan Jadi Pengganti Marc Marquez",
+      "description": "Ia mengaku ada 10 pembalap yang dikaitkan untuk menjadi pengganti peraih 8 gelar juara dunia tersebut.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257572/marc_marquez-CG9k_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T10:30:24.000Z"
+    },
+    {
+      "id": "3f225821db",
+      "title": "FIFA beri bonus 15 klub kirim pemain ke kualifikasi Piala Dunia",
+      "description": "FIFA memberikan bonus bagi 15 klub liga sepak bola Indonesia yang mengirimkan pemain untuk membela tim nasional dalam ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG_20261202_164830.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T10:00:06.000Z"
+    },
+    {
+      "id": "21c4eefe1e",
+      "title": "Sistem 15 poin jadi tantangan baru para pebulu tangkis Indonesia",
+      "description": "Tim para bulu tangkis Indonesia menghadapi tantangan baru dengan penerapan sistem penghitungan 15 poin dalam Polytron ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/23/medali-emas-ketiga-bulu-tangkis-asian-para-games-2892015.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-02T09:54:05.000Z"
+    },
+    {
+      "id": "7ef7ee0ecd",
+      "title": "Petarung MMA Sho Sekihara Meninggal Dunia usai Alami Bantingan Mengerikan, Sempat 2 Kali Dioperasi",
+      "description": "Kepala Sekihara sempat membentur kanvas saat dibanting dalam pertarungan.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/43/3257547/petarung_mma_sho_sekihara-MPlA_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-02T09:20:02.000Z"
+    },
+    {
+      "id": "5f18c92e05",
+      "title": "Laga Persipura lawan De Red FC di Stadion Lukas Enembe dibatalkan",
+      "description": "Laga Grup K I.League Cup 2026-2027 antara Persipura Jayapura melawan De Red FC di Stadion Lukas Enembe, Sentani, ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/1001198488.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T09:01:09.000Z"
+    },
+    {
+      "id": "679153e2e1",
+      "title": "Daftar lengkap peserta World Tour Finals: Indonesia punya tiga wakil",
+      "description": "Tim bulu tangkis Indonesia mempunyai tiga wakil dalam World Tour Finals 2026 yang berlangsung di Hangzhou, China, 9-13 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/09/24/Final-bulu-tangkis-beregu-putra-Asian-Games-2026-240926-fzn-17.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-02T08:52:20.000Z"
+    },
+    {
+      "id": "de7c5515db",
+      "title": "Fajar/Fikri, Tiwi/Fadia dan Alwi dalam daftar World Tour Finals 2026",
+      "description": "Ganda putra Indonesia Fajar Alfian/Muhammad Shohibul Fikri masuk dalam daftar ganda yang akan tampil dalam World Tour ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/09/24/final-bulu-tangkis-beregu-putra-asian-games-2026-2870529.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-02T08:47:03.000Z"
+    },
+    {
+      "id": "204574117c",
+      "title": "Bakal calon Ketum FFI janji pertahankan Hector Souto dan Luis Estrela",
+      "description": "Bakal calon Ketua Umum FFI periode baru Farazandi Fidinansyah berjanji untuk mempertahankan posisi dua pelatih kepala ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG-20261202-WA0005_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T08:16:52.000Z"
+    },
+    {
+      "id": "7dd4caa644",
+      "title": "Farazandi Fidinansyah maju sebagai calon ketua umum FFI",
+      "description": "Farazandi Fidinansyah resmi maju sebagai calon ketua umum Federasi Futsal Indonesia (FFI) periode baru setelah ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG-20261202-WA0004.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T08:14:16.000Z"
+    },
+    {
+      "id": "54235bc11b",
+      "title": "Incar Kursi Peninggalan Marc Marquez, Raul Fernandez Minta Trackhouse Racing Putus Kontrak!",
+      "description": "Raul Fernandez berusaha memutus kontraknya dengan Trackhouse Racing demi kursi yang ditinggalkan Marc Marquez.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257533/raul_fernandez_berusaha_memutus_kontraknya_dengan_trackhouse_racing_demi_kursi_yang_ditinggalkan_marc_marquez-8eVc_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T08:04:28.000Z"
+    },
+    {
+      "id": "46e6896d45",
+      "title": "Klub Eropa dikabarkan tertarik rekrut pemain Indonesia Mitchell Baker",
+      "description": "Sejumlah klub di Inggris dan Eropa dikabarkan tertarik merekrut penyerang Timnas Indonesia Mitchell Lee Baker yang saat ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/01/fifa-asean-cup-2026-indonesia-kalahkan-bangladesh-2876105.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T07:34:23.000Z"
+    },
+    {
+      "id": "212c18ac75",
+      "title": "Kursi Marc Marquez di Ducati Masih Kosong, Fermin Aldeguer: Siapa pun Ingin Membela Tim Pabrikan",
+      "description": "Menurut Fermin Aldeguer, setiap pembalap pasti ingin mengendarai motor pabrikan.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257506/fermin_aldeguer-SlD0_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T06:53:05.000Z"
+    },
+    {
+      "id": "c1e94ac8ee",
+      "title": "Kisah Marc Marquez, Puji Francesco Bagnaia sebagai Sosok Gentleman di MotoGP",
+      "description": "Kisah Marc Marquez memuji Francesco Bagnaia sebagai sosok gentleman di MotoGP menarik untuk diulas.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257482/kisah_marc_marquez_memuji_francesco_bagnaia_sebagai_sosok_gentleman_di_motogp_menarik_untuk_diulas-efdb_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T06:13:13.000Z"
+    },
+    {
+      "id": "b93b1e76b6",
+      "title": "Persib Bandung berambisi ciptakan sejarah di pentas Asia",
+      "description": "Kapten Persib Bandung Marc Klok memgatakan timnya berambisi menciptakan sejarah di pentas Asia saat mereka menjalani ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/09/16/1000006862.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-02T05:53:58.000Z"
+    },
+    {
+      "id": "1ebab6223c",
+      "title": "Ternyata Ini Rekor Valentino Rossi yang Belum Bisa Dikalahkan Marc Marquez di MotoGP",
+      "description": "Ini rekor Valentino Rossi yang belum bisa dikalahkan Marc Marquez di MotoGP.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257476/ini_rekor_valentino_rossi_yang_belum_bisa_dikalahkan_marc_marquez_di_motogp-3kqa_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T05:22:03.000Z"
+    },
+    {
+      "id": "b7aa21d1bb",
+      "title": "Megawati Hangestri Tembus Enam Besar Top Skor Liga Voli Korea meski Hyundai Hillstate Tumbang",
+      "description": "",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/43/3257464/megawati_hangestri-VTdu_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-02T04:33:06.000Z"
+    },
+    {
+      "id": "2831e8d99c",
+      "title": "Kisah Lucu Ibu Marc Marquez, Curiga Anaknya Pensiun Gara-Gara sang Kekasih Hamil!",
+      "description": "Simak kisah lucu ibu Marc Marquez yang curiga anaknya pensiun gara-gara sang kekasih hamil.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257458/simak_kisah_lucu_ibu_marc_marquez_yang_curiga_anaknya_pensiun_gara_gara_sang_kekasih_hamil-IpTf_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T03:57:30.000Z"
+    },
+    {
+      "id": "e466b09463",
+      "title": "Debut Boy Arnez di Liga Voli Korea Selatan 2026-2027: Sempat Demam Panggung, Langsung Cetak 17 Poin",
+      "description": "",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/43/3257432/boy_arnez-E6vX_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-02T01:22:46.000Z"
+    },
+    {
+      "id": "bd6740e41d",
+      "title": "Raul Fernandez Gantikan Posisi Marc Marquez di Ducati Musim Depan?",
+      "description": "Raul Fernandez saat ini terikat kontrak dengan Trackhouse Aprilia hingga akhir 2028.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/01/38/3257400/raul_fernandez_dan_marc_marquez-jsGZ_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-01T20:16:08.000Z"
+    },
+    {
+      "id": "b010874d90",
+      "title": "Tinggalkan Yamaha, Fabio Quartararo Langsung Nyaman Tunggangi Motor Honda?",
+      "description": "Fabio Quartararo diharapkan bisa cepat beradaptasi dengan motor barunya.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/01/38/3257391/fabio_quartararo-xmty_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-01T19:13:22.000Z"
+    },
     {
       "id": "3d588cdc4f",
       "title": "Marc Marquez Pensiun dari MotoGP, Bos VR46 Buka Suara soal Masa Depan Fermin Aldeguer",
@@ -208,278 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257173/fabio_quartararo-1eMT_large.jpg",
       "category": "balap",
       "ts": "2026-11-30T19:12:26.000Z"
-    },
-    {
-      "id": "f7af6247c8",
-      "title": "Marc Marquez Tak Akan Pernah Menyebut Dirinya sebagai Pembalap Terbaik Sepanjang Masa",
-      "description": "Marc Marquez menegaskan dirinya tak akan pernah mengklaim sebagai pembalap terbaik sepanjang masa di MotoGP.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257167/marc_marquez-MLlT_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T17:11:25.000Z"
-    },
-    {
-      "id": "e5c414be69",
-      "title": "Penalti menit ke-90+6 selamatkan Persinab dari kekalahan",
-      "description": "Persinab FC menahan imbang Persikutim Patriot United dengan skor 1-1 melalui gol penalti Daud Irfan Kararbo pada menit ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/1001101177.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T15:32:03.000Z"
-    },
-    {
-      "id": "6c619894cd",
-      "title": "Adhyaksa FC Bekasi dan Semen Padang FC berbagi poin usai imbang 2-2",
-      "description": "Pesepak bola Adhyaksa FC Bekasi Adhe Owen (kiri) berebut bola dengan pesepak bola Semen Padang FC Irvan Mofu (kanan) ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/Adhyaksa-FC-Bekasi-ditahan-imbang-Semen-Padang-301126-ryl-3-1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T15:28:04.000Z"
-    },
-    {
-      "id": "1c221225f5",
-      "title": "Sudah Pensiun, Marc Marquez Masih Berpeluang Ikut Tes Bareng Ducati di Valencia",
-      "description": "Marc Marquez tidak menutup kemungkinan untuk berpartisipasi dalam tes hari ini.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257192/marc_marquez-OuiI_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T14:40:26.000Z"
-    },
-    {
-      "id": "cd0ddb1809",
-      "title": "Bungkam Persiku 3-0, PSMS Medan tempel PSPS di puncak klasemen",
-      "description": "PSMS Medan membungkam Persiku Kudus dengan skor 3-0 pada pertandingan pekan ke-11 Liga 2 atau Pegadaian Championship ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/1000657993.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T13:56:06.000Z"
-    },
-    {
-      "id": "e1bd61b4a2",
-      "title": "Jamu RANS, Isenmulang Kalteng FC siapkan Konate dan Mendonca",
-      "description": "Pelatih Isenmulang Kalteng FC Mundari Karya menyiapkan dua pemain asing, Makan Konate dan Sergio Mendonca, untuk ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/1002048864.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T12:51:43.000Z"
-    },
-    {
-      "id": "1ecaa8937c",
-      "title": "Profil Raul Fernandez, Pembalap yang Kalahkan Marc Marquez di Balapan Terakhir MotoGP 2026",
-      "description": "Fernandez menyelesaikan balapan dengan catatan waktu 40 menit 46,900 detik atau unggul 2,2 detik atas Marc Marquez yang finis di posisi kedua.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257119/raul_fernandez_menangi_motogp_valencia_2026-DQhu_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T12:21:39.000Z"
-    },
-    {
-      "id": "c89b863e24",
-      "title": "Alasan Pedro Acosta Tak Mau Salip Marc Marquez di Balapan MotoGP Valencia 2026",
-      "description": "Pedro Acosta tidak mau mendahului Marc Marquez bahkan jika sang senior melambatkan lajunya.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257129/pedro_acosta_tidak_mau_mendahului_marc_marquez_bahkan_jika_sang_senior_melambatkan_lajunya-d0Dk_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T10:23:35.000Z"
-    },
-    {
-      "id": "13a30093b2",
-      "title": "Shin Tae-yong tak ingin terburu-buru mainkan Marselino Ferdinan",
-      "description": "Pelatih Kepala Persija Jakarta Shin Tae-yong tak ingin terburu-buru memainkan Marselino Ferdinan setelah sang ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/05/28/IMG-20260528-WA0004.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T09:22:13.000Z"
-    },
-    {
-      "id": "9fc7d1afa0",
-      "title": "Presiden Prabowo Turun Tangan, Malaysia Buka Peluang Tambah Cabor SEA Games 2027",
-      "description": "Lewat diplomasi Presiden Prabowo Subianto, Malaysia terbuka untuk menambah cabor di SEA Games 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/43/3257116/presiden_ri_prabowo_subianto-qLAa_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-11-30T09:14:00.000Z"
-    },
-    {
-      "id": "b91e996d71",
-      "title": "Persebaya kalah dari Arema, Bernardo Tavares bertanggung jawab penuh",
-      "description": "Pelatih Kepala Persebaya Surabaya Bernardo Tavares mengambil tanggung jawab penuh setelah timnya menelan kekalahan 0-1 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/arema-kalahkan-persebaya-surabaya-2917507.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T09:09:44.000Z"
-    },
-    {
-      "id": "753e7f60f9",
-      "title": "FIFA kucurkan Rp204 miliar untuk sepak bola Indonesia pada 2023--2026",
-      "description": "Federasi Sepak Bola Internasional (FIFA) tercatat mengucurkan pendanaan sebesar 11,1 juta dolar AS atau setara Rp204 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/11/06/Peresmian-Kantor-FIFA-Jakarta-101123-hma-08.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T08:49:52.000Z"
-    },
-    {
-      "id": "64d117140e",
-      "title": "Kalahkan Persib 2-1, Carlos Pena puji kinerja pemain Persita",
-      "description": "Pelatih Kepala Persita Tangerang Carlos Pena memuji kinerja pemainnya saat berhasil mengalahkan juara bertahan Persib ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/Persita-Tangerang-menang-atas-Persib-Bandung-291126-pma-4.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T08:42:06.000Z"
-    },
-    {
-      "id": "d74e50a6f8",
-      "title": "Persib kalah dari Persita, Beckham Putra pilih bersikap dewasa",
-      "description": "Pemain Persib Bandung Beckham Putra menyikapi dengan dewasa kekalahan 1-2 timnya dari Persita Tangerang pada laga pekan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/Persita-Tangerang-menang-atas-Persib-Bandung-291126-pma-6.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T08:32:32.000Z"
-    },
-    {
-      "id": "c7def1d638",
-      "title": "Juan Villa sebut mentalitas jadi kunci kemenangan Borneo atas Persik",
-      "description": "Pemain Borneo FC Juan Villa menyebut mentalitas menjadi kunci kemenangan timnya atas Persik Kediri dengan skor 3-2 pada ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/borneo-fc-kalahkan-persik-3-2-2917655.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T07:47:15.000Z"
-    },
-    {
-      "id": "39dce2c667",
-      "title": "Pelatih Arema persembahkan kemenangan atas Persebaya untuk Kota Malang",
-      "description": "Pelatih Arema FC Andre Caldas mengatakan kemenangan 1-0 atas Persebaya Surabaya dalam Derbi Jawa Timur pada laga pekan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/arema-kalahkan-persebaya-surabaya-2917515.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T07:39:52.000Z"
-    },
-    {
-      "id": "78e8a61c24",
-      "title": "Segini Bonus Hadiah Marc Marquez Usai Juara Dunia MotoGP 2026",
-      "description": "Pembalap asal Spanyol itu dikabarkan mengantongi bonus hingga 4,5 juta euro atau sekira Rp85 miliar atas keberhasilannya merebut gelar juara dunia musim ini.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/43/3257078/marc_marquez-K9Vn_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-11-30T07:15:55.000Z"
-    },
-    {
-      "id": "49e9ffeb3f",
-      "title": "Puas dengan Musim Debut, Veda Ega Ungkap Target di Moto3 2027",
-      "description": "Veda Ega Pratama mengaku puas dengan musim debutnya di Moto3 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257076/veda_ega_pratama_mengaku_puas_dengan_musim_debutnya_di_moto3_2026-3bLw_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T07:08:56.000Z"
-    },
-    {
-      "id": "8243e101ce",
-      "title": "Ini Penyebab Mural Valentino Rossi di Sirkuit Ricardo Tormo Valencia Dihapus",
-      "description": "Mural Valentino Rossi tak lagi terlihat di Sirkuit Ricardo Tormo Valencia. Lantas, apa penyebab mural Valentino Rossi menghilang?",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257066/mural_valentino_rossi_diganti_layar_raksasa_berukuran_64_meter_gpracingindonesia-D8hp_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T06:45:12.000Z"
-    },
-    {
-      "id": "a0cf590de4",
-      "title": "Marc Marquez Pensiun dari MotoGP, Ducati Bingung Cari Pembalap Pengganti!",
-      "description": "Ducati belum memutuskan siapa pengganti Marc Marquez untuk MotoGP 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257019/ducati_bingung_cari_pengganti_marc_marquez_yang_pensiun_dari_motogp-56Ck_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T03:04:47.000Z"
-    },
-    {
-      "id": "492500b565",
-      "title": "Resmi Pensiun dari MotoGP, Marc Marquez: Saya Banyak Belajar di Valencia!",
-      "description": "Marc Marquez mendapatkan banyak pelajaran saat mentas di balapan terakhir yang berlangsung di Valencia.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257015/marc_marquez_resmi_pensiun_dari_motogp-MsYl_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T02:51:10.000Z"
-    },
-    {
-      "id": "206aaf3568",
-      "title": "Persib salah satu favorit juara ACL Two",
-      "description": "Jika melihat data FootballDatabase sampai 22 November 2026, Machida Zelvia adalah tim dengan peringkat tertinggi di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/15/Persib-Bandung-Menang-Melawan-The-Cong-Viettel-FC-141026-DAN-08.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T02:37:21.000Z"
-    },
-    {
-      "id": "896bacff32",
-      "title": "Hasil Lengkap Final Syed Modi India International 2026: Indonesia Juara Umum!",
-      "description": "Berikut hasil lengkap final Syed Modi India International 2026 yang berlangsung Minggu, 29 November 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/40/3256997/hasil_lengkap_final_syed_modi_international_2026_inabadminton-s0BK_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-11-30T00:40:09.000Z"
-    },
-    {
-      "id": "220d63b709",
-      "title": "Klasemen Super League: Persija Jakarta pertahankan posisi pertama",
-      "description": "Persija Jakarta masih menempati posisi pertama klasemen sementara BRI Super League setelah rampungnya pekan ke-11, ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/persija-jakarta-kalahkan-garudayaksa-fc-2917147.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-30T00:06:38.000Z"
-    },
-    {
-      "id": "180e36b252",
-      "title": "MotoGP 2027 Masuki Era Baru, Ini Jadwal Lengkap Balapan dan Tes Pramusim",
-      "description": "Era MotoGP 850cc akan dimulai pada 5??quot;7 Maret 2027 dengan Grand Prix Thailand di Sirkuit Buriram.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/29/38/3256973/motogp-kfaU_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-29T21:20:10.000Z"
-    },
-    {
-      "id": "9aacaadfea",
-      "title": "Valentino Rossi Masih Tak Tergoyahkan, Ini Daftar Pembalap dengan Kemenangan Terbanyak di MotoGP",
-      "description": "Valentino Rossi total mengemas 89 kemenangan di kelas utama.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/29/38/3256974/valentino_rossi-DQTn_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-29T20:16:26.000Z"
-    },
-    {
-      "id": "a212471535",
-      "title": "Tigor Boboy dukung sistem paket dalam pemilihan pengurus PSSI",
-      "description": "Administrator sepak bola dan konsultan hukum Tigorshalom Boboy mendukung keputusan Kongres Biasa PSSI yang menerapkan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2019/10/24/20191017_164127-01.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-11-29T18:34:07.000Z"
-    },
-    {
-      "id": "e9452c8609",
-      "title": "Pelatih Bhutan: Laga kedua ubah taktik agar menang lawan Indonesia",
-      "description": "Pelatih Timnas Putri Bhutan Kim Tae-in berencana mengubah taktik pada pertandingan kedua melawan Timnas Putri Indonesia ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/30/woneb.jpg.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-11-29T17:50:18.000Z"
-    },
-    {
-      "id": "784fc5f59a",
-      "title": "Kata-Kata Marc Marquez Setelah Jalani Balapan Terakhirnya di MotoGP",
-      "description": "Marc Marquez mengaku sangat menikmati balapan pamungkasnya.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/29/38/3256969/marc_marquez-bu0Q_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-29T17:11:46.000Z"
-    },
-    {
-      "id": "317dba6c02",
-      "title": "PSSI sahkan Komite Pemilihan dan Banding untuk kongres Januari 2027",
-      "description": "PSSI resmi mengesahkan susunan Komite Pemilihan dan Komite Banding Pemilihan untuk periode 2027-2031, yang akan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/IMG-20261128-WA0008_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-29T17:00:43.000Z"
-    },
-    {
-      "id": "b2fde19989",
-      "title": "Pelatih: Hal terpenting Timnas Putri Indonesia terus berkembang",
-      "description": "Pelatih Kepala Tim Nasional (Timnas) Putri Indonesia Alen Stajcic menilai perkembangan permainan menjadi hal terpenting ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/fifa.jpg.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-11-29T16:57:03.000Z"
-    },
-    {
-      "id": "a42578f223",
-      "title": "Timnas putri Indonesia tumbangkan Bhutan 2-0",
-      "description": "Tim nasional putri Indonesia menumbangkan Bhutan dengan skor 2-0 atas Bhutan pada pertandingan persahabatan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/timnas-putri-indonesia-menang-atas-timnas-putri-bhutan-2917667.jpg",
-      "category": "sepakbola",
-      "ts": "2026-11-29T15:59:27.000Z"
-    },
-    {
-      "id": "ffc97c0e1f",
-      "title": "Raymond/Joaquin takluk dramatis di final Syed Modi 2026",
-      "description": "Ganda putra Indonesia Raymond Indra/Nikolaus Joaquin gagal meraih gelar juara Syed Modi India International 2026 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/25/bulutangkis1.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-11-29T15:24:07.000Z"
-    },
-    {
-      "id": "5535d2af7c",
-      "title": "Dramatis, Borneo FC taklukkan Persik 3-2",
-      "description": "Borneo FC meraih kemenangan dramatis 3-2 saat menjamu Persik Kediri pada lanjutan BRI Super League 2026/2027 di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/IMG_6773.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-11-29T14:27:24.000Z"
     }
   ]
 }
