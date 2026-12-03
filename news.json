@@ -1,11 +1,147 @@
 {
-  "updatedAt": "2026-12-02T15:56:02.569Z",
+  "updatedAt": "2026-12-03T17:53:03.937Z",
   "articles": [
+    {
+      "id": "1a650f7f8d",
+      "title": "Baru Tes Perdana, Pedro Acosta Langsung Bikin Manajer Ducati Kagum",
+      "description": "Manajer Ducati menilai Pedro Acosta seperti sudah bertahun-tahun mengendarai motor Ducati.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257821/pembalap_ducati_lenovo_pedro_acosta-eswb_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-03T17:12:51.000Z"
+    },
+    {
+      "id": "537eaa86ac",
+      "title": "Ragnar sambut gembira keberhasilan Persib sapu bersih laga ACL 2",
+      "description": "Pemain Persib Bandung Ragnar Oratmangoen menyambut gembira keberhasilan timnya menyapu bersih laga babak grup Liga ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/09/01/Persib-Bandung-Kalahkan-Manila-Digger-310826-rai-6.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-03T12:55:22.000Z"
+    },
+    {
+      "id": "6933548c3e",
+      "title": "Hasil Tes MotoGP di Valencia di Luar Dugaan, Bos Yamaha Sampai Terkejut",
+      "description": "Direktur Tim Monster Energy Yamaha, Massimo Meregalli, menyebut hasil tes di Valencia di luar perkiraannya.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257737/pembalap_yamaha_ai_ogura_saat_tes_di_valencia-QqSd_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-03T12:27:19.000Z"
+    },
+    {
+      "id": "4f08c21fd3",
+      "title": "IMI Optimistis Veda Ega Pratama Bisa Tembus 5 Besar di Moto3 2027",
+      "description": "IMI optimistis Veda Ega Pratama bisa menembus 5 besar di Moto3 2027 jika kerja sama dilanjutkan.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257798/imi_optimistis_veda_ega_pratama_bisa_menembus_5_besar_di_moto3_2027_jika_kerja_sama_dilanjutkan-elUp_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-03T11:28:58.000Z"
+    },
+    {
+      "id": "fd634637fc",
+      "title": "PSIM takluk 0-4, Vidakovic sebut laga berakhir sejak menit ke-15",
+      "description": "Pelatih PSIM Yogyakarta Risto Vidakovic menilai kartu merah pada awal pertandingan menjadi faktor penentu kekalahan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/psim-kalah-lawan-persikad-depok-0-4-2920227.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-03T08:49:21.000Z"
+    },
+    {
+      "id": "aef81fbdea",
+      "title": "Sempurna di ACL 2, Tolic alihkan fokus Persib ke liga domestik",
+      "description": "Pelatih Persib Bandung Igor Tolic mengalihkan fokus timnya ke persaingan liga domestik, setelah menyapu bersih enam ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/03/ragnar_viettel_sut.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-03T08:45:22.000Z"
+    },
+    {
+      "id": "36215d4d2b",
+      "title": "Pertacami Kirim 19 Atlet ke Kejuaraan Dunia MMA 2026, Bidik 4 Emas",
+      "description": "Pertacami kirim 19 atlet ke Kejuaraan Dunia MMA 2026 dengan target empat medali emas.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/43/3257730/pertacami_kirim_19_atlet_ke_kejuaraan_dunia_mma_2026_dengan_target_empat_medali_emas-QcNs_large.jpeg",
+      "category": "lainnya",
+      "ts": "2026-12-03T07:03:18.000Z"
+    },
+    {
+      "id": "9d4ec79dbb",
+      "title": "Kisah Perjuangan Veda Ega Pratama dan Mitchell Baker hingga Masuk Nominasi SIWO PWI Awards 2026",
+      "description": "",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257726/veda_ega_pratama-TFYz_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-03T06:52:54.000Z"
+    },
+    {
+      "id": "697e038048",
+      "title": "Persaingan kian ketat, kekuatan futsal antarkampus makin merata",
+      "description": "Chief Executive Officer (CEO) Campus League Ryan Gozali menilai peta kekuatan futsal antarkampus kian merata, terutama ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/03/Foto-4.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-03T06:46:33.000Z"
+    },
+    {
+      "id": "d0f17e820b",
+      "title": "Profil Raul Fernandez, Pembalap yang Masuk Radar Ducati Gantikan Marc Marquez",
+      "description": "Simak profil Raul Fernandez yang masuk radar Ducati menggantikan Marc Marquez.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257688/simak_profil_raul_fernandez_yang_masuk_radar_ducati_menggantikan_marc_marquez-iNY3_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-03T04:27:04.000Z"
+    },
+    {
+      "id": "159c53192e",
+      "title": "Legenda Malaysia Lee Chong Wei Peringatkan Bulu Tangkis Bisa Dicoret dari Olimpiade Akibat Perubahan BWF",
+      "description": "",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/40/3257678/lee_chong_wei-sqgw_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-03T03:58:46.000Z"
+    },
+    {
+      "id": "87ddb6d5f3",
+      "title": "Jorge Martin dan Ai Ogura Gacor di Tes Valencia, Tanda Yamaha Bakal Bersinar di MotoGP 2027?",
+      "description": "Yamaha Awali Era 850cc MotoGP Lebih Baik dari Perkiraan Usai Tes Valencia.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257670/jorge_martin-Cf2d_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-03T02:58:19.000Z"
+    },
+    {
+      "id": "16af93edad",
+      "title": "Penyebab Adik Marc Marquez Takkan Pindah ke Pabrikan Ducati di MotoGP 2027",
+      "description": "Alex Marquez Tegaskan Tutup Peluang Pindah ke Ducati untuk MotoGP 2027 Usai Debut Bersama KTM",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257654/alex_marquez_bersama_marc_marquez-LiZg_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-03T01:42:10.000Z"
+    },
+    {
+      "id": "65dda4ca6b",
+      "title": "Kronologi Petarung MMA Sho Sekihara Meninggal Dunia usai Dibanting Lawan di Rizin 55",
+      "description": "Ia sempat menjalani perawatan selama beberapa pekan sebelum akhirnya mengembuskan napas terakhir pada 29 November 2026.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/43/3257618/petarung_mma_sho_sekihara-fdpg_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-02T21:21:01.000Z"
+    },
+    {
+      "id": "e49e43ebe1",
+      "title": "Bezzecchi Bukan-Bukaan soal Kedatangan Bagnaia ke Aprilia hingga Bicara Peluang Rebut Gelar Juara",
+      "description": "Bezzecchi senang Bagnaia menjadi rekan setimnya di Aprilia.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257635/marco_bezzecchi-7JDX_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T20:16:39.000Z"
+    },
+    {
+      "id": "b95be29cf4",
+      "title": "175 atlet dari 31 negara bersaing di kejuaraan parabadminton di Solo",
+      "description": "ANTARA - Sebanyak 175 atlet parabulu tangkis dari 31 negara meramaikan kejuaraan Polytron International Para Badminton ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/175-ATLET-DARI-31-NEGARA-BERSAING-DI-KEJUARAAN-PARABADMINTON-DI-SOLO.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-02T17:23:46.000Z"
+    },
+    {
+      "id": "8a1bae1d35",
+      "title": "Marco Bezzecchi Terkejut Jajal Motor MotoGP 850cc, Ini Kesan Pertamanya",
+      "description": "Bezzecchi mengaku cukup terkesan dengan karakter motor 850cc yang dijajalnya.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257632/marco_bezzecchi-qz3I_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-02T17:11:11.000Z"
+    },
     {
       "id": "080ca67bd1",
       "title": "PBSI khawatir format baru Piala Thomas-Uber berdampak pada pembinaan",
       "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) mengkhawatirkan perubahan format pertandingan Piala Thomas dan Uber ...",
-      "media": "https://img.antaranews.com/cache/800x533/2022/05/15/115.jpg",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/03/115.jpg",
       "category": "bulutangkis",
       "ts": "2026-12-02T15:00:39.000Z"
     },
@@ -344,142 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/01/IMG-20261201-WA0012_1.jpg",
       "category": "sepakbola",
       "ts": "2026-12-01T11:21:18.000Z"
-    },
-    {
-      "id": "1675abd69a",
-      "title": "Laga Bhayangkara FC vs Persija dipindah ke Gelora Sriwijaya Jakabaring",
-      "description": "Pertandingan pekan ke-12 BRI Super League 2026/27 antara Bhayangkara Presisi Lampung FC melawan Persija Jakarta pada ...",
-      "media": "https://img.antaranews.com/cache/800x533/2023/07/25/jajaka.png",
-      "category": "sepakbola",
-      "ts": "2026-12-01T11:16:25.000Z"
-    },
-    {
-      "id": "4f85b1648e",
-      "title": "Marselino senang bisa kembali reuni dengan pemain timnas di Persija",
-      "description": "Pemain Persija Jakarta Marselino Ferdinan mengaku senang bisa bereuni dengan sejumlah pemain yang pernah atau ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/01/mar.jpg.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-01T11:10:03.000Z"
-    },
-    {
-      "id": "4f363fea99",
-      "title": "Tiga atlet Indonesia masuk nominasi para-bulu tangkis terbaik BWF",
-      "description": "Tiga atlet Indonesia yakni Leani Ratri Oktila, Hikmat Ramdani, Fredy Setiawan masuk dalam nominasi para-bulu tangkis ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/23/medali-emas-bulu-tangkis-ganda-campuran-asian-para-games-2026-2891643.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-01T09:10:33.000Z"
-    },
-    {
-      "id": "a90fda8f7d",
-      "title": "Kisah Alexandra Eala, Ratu Tenis Asia Tenggara yang Dijagokan Menangi Penghargaan WTA Usai Tembus 15 Besar Dunia",
-      "description": "Tembus 15 Besar Dunia, Ratu Tenis Asia Tenggara Diunggulkan 99 Persen Menangi Penghargaan WTA",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/01/40/3257312/alexandra_eala-AWfI_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-01T09:05:58.000Z"
-    },
-    {
-      "id": "ebc1fb0124",
-      "title": "Fajar/Fikri masuk daftar nominasi ganda putra terbaik 2026 versi BWF",
-      "description": "Ganda putra Indonesia Fajar Alfian/Muhammad Shohibul Fikri masuk dalam daftar nominasi pasangan ganda putra terbaik ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/07/26/Fikri-Dan-Fajar-Juara-China-Open-2026-260726-sf-2.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-01T09:05:56.000Z"
-    },
-    {
-      "id": "745e534615",
-      "title": "Harta Kekayaan Marc Marquez, Juara Dunia MotoGP 2026 yang Pensiun di Usia 33 Tahun",
-      "description": "Simak perkiraan harta kekayaan Marc Marquez yang memutuskan pensiun dari MotoGP di usia 33 tahun.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/01/38/3257310/simak_perkiraan_harta_kekayaan_marc_marquez_yang_memutuskan_pensiun_dari_motogp_di_usia_33_tahun-mMte_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-01T08:41:58.000Z"
-    },
-    {
-      "id": "ca6d56f747",
-      "title": "Marselino Ferdinan mulai gabung latihan Persija",
-      "description": "Pemain Persija Jakarta Marselino Ferdinan mulai bergabung dalam sesi latihan tim menjelang laga BRI Super League ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/03/25/Kualifikasi-Piala-Dunia-Indonesia-Lawan-Bahrain-250325-hma-13.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-01T07:37:18.000Z"
-    },
-    {
-      "id": "04fa760121",
-      "title": "Persiba akan benahi pemain di bursa transfer Januari",
-      "description": "Klub Liga 2 Indonesia atau Championship 2026/27 Persiba Balikpapan akan melakukan pembenahan pemain di bursa transfer ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/kendal-tornado-fc-menang-atas-persiba-balikpapan-2917647.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-01T07:34:33.000Z"
-    },
-    {
-      "id": "dadcacb4c3",
-      "title": "Kisah Veda Ega Pratama, Ternyata Lebih Hebat ketimbang Marc Marquez dan Valentino Rossi di Musim Debut Moto3!",
-      "description": "Kisah Veda Ega Pratama yang mengungguli musim debut Marc Marquez dan Valentino Rossi di Moto3 menarik untuk diulas.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/01/38/3257289/kisah_veda_ega_pratama_yang_mengungguli_musim_debut_marc_marquez_dan_valentino_rossi_di_moto3_menarik_untuk_diulas-snMd_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-01T07:14:14.000Z"
-    },
-    {
-      "id": "1ba1146446",
-      "title": "Adu Total Podium Marc Marquez dengan Valentino Rossi di MotoGP, bak Bumi dan Langit",
-      "description": "Simak adu total podium Marc Marquez dengan Valentino Rossi di MotoGP.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/01/38/3257282/simak_adu_total_podium_marc_marquez_dengan_valentino_rossi_di_motogp-eDEx_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-01T06:13:22.000Z"
-    },
-    {
-      "id": "50f29f3bbb",
-      "title": "Penyebab Malaysia Ajak Indonesia dan China Boikot Piala Thomas dan Uber 2028",
-      "description": "",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/01/40/3257277/piala_thomas_dan_uber-lAyw_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-01T05:58:11.000Z"
-    },
-    {
-      "id": "12cea9e584",
-      "title": "Live Sore Ini! Jadwal Siaran Langsung Hyundai Hillstate vs Pink Spiders: Megawati Hangestri Menggila Lagi?",
-      "description": "Simak jadwal siaran langsung Hyundai Hillstate vs Pink Spiders di Liga Voli Korea Selatan 2026-2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/01/43/3257251/simak_jadwal_siaran_langsung_hyundai_hillstate_vs_pink_spiders_di_liga_voli_korea_selatan_2026_2027-nkqe_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-01T04:33:16.000Z"
-    },
-    {
-      "id": "3f997fc1fe",
-      "title": "Usai Pensiun Balapan, Marc Marquez Dipastikan Tetap Turun di Tes MotoGP Valencia",
-      "description": "Ducati Pastikan Marc Marquez Tetap Turun di Tes Pascamusim MotoGP Valencia",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/01/38/3257226/marc_marquez-xJwt_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-01T02:21:22.000Z"
-    },
-    {
-      "id": "952bcc7934",
-      "title": "Gubernur Agustiar Sabran Buka PORPROV XIII, Targetkan Atlet Kalteng Berprestasi di PON 2028",
-      "description": "PORPROV XIII Kalimantan Tengah diharapkan jadi ajang pembinaan menuju PON XXII 2028 NTB-NTT.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/01/43/3257253/porprov_xiii_kalimantan_tengah_diharapkan_jadi_ajang_pembinaan_menuju_pon_xxii_2028_ntb_ntt-XIk0_large.jpeg",
-      "category": "lainnya",
-      "ts": "2026-12-01T01:43:44.000Z"
-    },
-    {
-      "id": "31618f7612",
-      "title": "Jadwal ACL 2: Persib lakoni laga pamungkas grup hadapi The Cong",
-      "description": "Persib Bandung dijadwalkan melakoni laga pamungkas babak penyisihan Grup E AFC Champions League (ACL) 2 menghadapi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/17/IMG_4053.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-01T00:03:58.000Z"
-    },
-    {
-      "id": "3e1bf485d0",
-      "title": "Jorge Martin Siap Debut dengan Yamaha, 2 Hari Kemudian Langsung Jalani Operasi",
-      "description": "Jorge Martin mengungkapkan akan menjalani debutnya menunggangi motor MotoGP Yamaha YZR-M1 akhir pekan ini.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257194/jorge_martin-26aN_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T20:14:59.000Z"
-    },
-    {
-      "id": "470f39c3be",
-      "title": "Fabio Quartararo Ungkap Pesan Marc Marquez yang Membuatnya Bangkit saat Terpuruk di Yamaha",
-      "description": "Saat tengah mengalami kesulitan, Fabio Quartararo mengungkap dirinya menonton video Marc Marquez.",
-      "media": "https://img.okezone.com/okz/400/content/2026/11/30/38/3257173/fabio_quartararo-1eMT_large.jpg",
-      "category": "balap",
-      "ts": "2026-11-30T19:12:26.000Z"
     }
   ]
 }
