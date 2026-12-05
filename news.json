@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-04T18:41:32.550Z",
+  "updatedAt": "2026-12-05T02:14:38.906Z",
   "articles": [
+    {
+      "id": "0ca44c3924",
+      "title": "Marc Marquez Ternyata Hampir Batal Pensiun Gara-Gara Juara Dunia MotoGP 2026!",
+      "description": "Marc Marquez ternyata hampir membatalkan keputusan pensiun usai juara dunia MotoGP 2026.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/04/38/3258010/marc_marquez_ternyata_hampir_membatalkan_keputusan_pensiun_usai_juara_dunia_motogp_2026-8JzP_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T01:09:10.000Z"
+    },
+    {
+      "id": "9e6d49d950",
+      "title": "Igor Tolic anggap Kota Bandung sebagai rumah kedua",
+      "description": "Pelatih Persib Bandung Igor Tolic mengatakan sudah menganggap Kota Bandung sebagai rumah kedua setelah tiga tahun ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/18/669544db-b0f7-467c-aca8-70f9f169a30e.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-04T23:03:25.000Z"
+    },
+    {
+      "id": "67e1dd1357",
+      "title": "Alwi Farhan Kritik Format Baru Piala Thomas 2028: Terlalu Cepat dan Kurang Seru!",
+      "description": "Ia menganggap format tiga partai berpotensi membuat pertandingan berlangsung terlalu cepat sehingga mengurangi keseruan dan hiburan bagi penonton.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/04/40/3258020/alwi_farhan-RPWM_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-04T21:16:49.000Z"
+    },
     {
       "id": "2667b63a94",
       "title": "Fajar/Fikri Tak Menyangka Masuk Nominasi Penghargaan BWF, Kini Bidik Gelar Juara",
@@ -456,30 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG-20261202-WA0009.jpg",
       "category": "sepakbola",
       "ts": "2026-12-02T11:31:05.000Z"
-    },
-    {
-      "id": "24a7bc3077",
-      "title": "PBSI dialogkan format Piala Thomas dan Uber dengan BWF",
-      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) akan menempuh dialog melalui Badminton Asia dan forum resmi Federasi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/01/21/ubed-melaju-ke-16-besar-indonesia-masters-2026-2709782.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-02T11:19:44.000Z"
-    },
-    {
-      "id": "f0f73ef39e",
-      "title": "PBSI tawarkan sistem skor 15 poin sebagai solusi Piala Thomas dan Uber",
-      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) menilai penerapan sistem skor 3 x 15 mulai 4 Januari 2027 dapat menjadi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/22/lannyester-juara-ganda-putri-polytron-yogyakarta-international-challenge-2026-2912111.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-02T11:14:30.000Z"
-    },
-    {
-      "id": "d156c8b5b0",
-      "title": "Timnas Putri ditahan imbang Bhutan 0-0",
-      "description": "Timnas Putri Indonesia harus puas imbang tanpa gol menghadapi Bhutan pada leg kedua FIFA Women&#39;s Matchday di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/timnas.jpg.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-02T11:08:07.000Z"
     }
   ]
 }
