@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-05T12:54:26.741Z",
+  "updatedAt": "2026-12-05T21:42:11.780Z",
   "articles": [
+    {
+      "id": "6f28396726",
+      "title": "Profil KB Stars, Klub Korea Selatan yang Belum Pernah Juara Liga Voli dan Kini Rekrut Boy Arnez",
+      "description": "Boy Arnez langsung menunjukkan kontribusi positif bersama KB Stars.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/43/3258191/boy_arnez-qB5G_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-05T21:19:25.000Z"
+    },
+    {
+      "id": "8878d7f915",
+      "title": "Bos MotoGP Sebut Era 850cc Sangat Menjanjikan, 10 Pembalap Teratas Cuma Terpaut 0,443 Detik",
+      "description": "a bahkan menilai selisih waktu yang sangat tipis di antara 10 pembalap teratas merupakan pencapaian luar biasa bagi regulasi baru, pabrikan, hingga pemasok ban.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/38/3258190/tes_valencia-ToXH_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T20:15:37.000Z"
+    },
+    {
+      "id": "6b8ba4354a",
+      "title": "Marc Marquez Blak-blakan soal Jorge Lorenzo: Sosok yang Sangat Menyebalkan!",
+      "description": "Marc Marquez pernah bersaing ketat dengan Jorge Lorenzo yang membela Yamaha untuk perebutan gelar juara pada musim 2013.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/38/3258171/marc_marquez_dan_jorge_lorenzo_saat_membela_honda-kpHy_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T19:12:30.000Z"
+    },
+    {
+      "id": "602d4f3029",
+      "title": "Diwarnai kartu merah, Borneo FC bungkam Garudayaksa 2-0",
+      "description": "Borneo FC Samarinda mengalahkan Garudayaksa FC dengan skor 2-0 pada pertandingan pekan ke-12 BRI Super League 2026/2027 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/borneo-fc-kalahkan-persik-3-2-2917663.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T15:24:06.000Z"
+    },
+    {
+      "id": "1d8b40257f",
+      "title": "Gol tunggal Kaio Nunes bawa Java United bungkam PSIM 1-0",
+      "description": "Gol tunggal penyerang Kaio Nunes mengantarkan Java United FC mengalahkan PSIM Yogyakarta 1-0 pada pertandingan pekan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/05/java-united-menang-atas-psim-2922987.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T14:52:17.000Z"
+    },
+    {
+      "id": "46f53d26cc",
+      "title": "Lewis Hamilton Ungkap Alasan Bikin Tradisi Makan Malam Bersama Pembalap F1",
+      "description": "Sebagaimana telah menjadi tradisi dalam beberapa tahun terakhir, sebagian besar pembalap F1 berkumpul untuk menyantap makan malam bersama di pengujung musim.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/37/3258173/tradisi_makan_malam_bersama_pembalap_f1-m6vd_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T14:19:22.000Z"
+    },
     {
       "id": "2179c48b77",
       "title": "Marc Marquez Sebut Valentino Rossi Rival Paling Cerdas, Ini Alasannya",
@@ -20,6 +68,14 @@
     {
       "id": "bc1a287459",
       "title": "Lewis Hamilton Ajak Miliarder Bantu Anak-Anal Kelaparan saat Kunjungi Rafah, Elon Musk Beri Respons Mengejutkanamp;nbsp;",
+      "description": "Lewis Hamilton mendesak agar segera diambil tindakan untuk mengatasi krisis kemanusiaan di Gaza.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/37/3258160/lewis_hamilton-abep_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-05T11:46:18.000Z"
+    },
+    {
+      "id": "4d459ff8b5",
+      "title": "Lewis Hamilton Ajak Miliarder Bantu Anak-Anak Kelaparan saat Kunjungi Rafah, Elon Musk Beri Respons Mengejutkanamp;nbsp;",
       "description": "Lewis Hamilton mendesak agar segera diambil tindakan untuk mengatasi krisis kemanusiaan di Gaza.",
       "media": "https://img.okezone.com/okz/400/content/2026/12/05/37/3258160/lewis_hamilton-abep_large.jpg",
       "category": "lainnya",
@@ -424,62 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257737/pembalap_yamaha_ai_ogura_saat_tes_di_valencia-QqSd_large.jpg",
       "category": "balap",
       "ts": "2026-12-03T12:27:19.000Z"
-    },
-    {
-      "id": "4f08c21fd3",
-      "title": "IMI Optimistis Veda Ega Pratama Bisa Tembus 5 Besar di Moto3 2027",
-      "description": "IMI optimistis Veda Ega Pratama bisa menembus 5 besar di Moto3 2027 jika kerja sama dilanjutkan.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257798/imi_optimistis_veda_ega_pratama_bisa_menembus_5_besar_di_moto3_2027_jika_kerja_sama_dilanjutkan-elUp_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-03T11:28:58.000Z"
-    },
-    {
-      "id": "fd634637fc",
-      "title": "PSIM takluk 0-4, Vidakovic sebut laga berakhir sejak menit ke-15",
-      "description": "Pelatih PSIM Yogyakarta Risto Vidakovic menilai kartu merah pada awal pertandingan menjadi faktor penentu kekalahan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/psim-kalah-lawan-persikad-depok-0-4-2920227.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-03T08:49:21.000Z"
-    },
-    {
-      "id": "aef81fbdea",
-      "title": "Sempurna di ACL 2, Tolic alihkan fokus Persib ke liga domestik",
-      "description": "Pelatih Persib Bandung Igor Tolic mengalihkan fokus timnya ke persaingan liga domestik, setelah menyapu bersih enam ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/03/ragnar_viettel_sut.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-03T08:45:22.000Z"
-    },
-    {
-      "id": "36215d4d2b",
-      "title": "Pertacami Kirim 19 Atlet ke Kejuaraan Dunia MMA 2026, Bidik 4 Emas",
-      "description": "Pertacami kirim 19 atlet ke Kejuaraan Dunia MMA 2026 dengan target empat medali emas.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/03/43/3257730/pertacami_kirim_19_atlet_ke_kejuaraan_dunia_mma_2026_dengan_target_empat_medali_emas-QcNs_large.jpeg",
-      "category": "lainnya",
-      "ts": "2026-12-03T07:03:18.000Z"
-    },
-    {
-      "id": "9d4ec79dbb",
-      "title": "Kisah Perjuangan Veda Ega Pratama dan Mitchell Baker hingga Masuk Nominasi SIWO PWI Awards 2026",
-      "description": "",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257726/veda_ega_pratama-TFYz_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-03T06:52:54.000Z"
-    },
-    {
-      "id": "697e038048",
-      "title": "Persaingan kian ketat, kekuatan futsal antarkampus makin merata",
-      "description": "Chief Executive Officer (CEO) Campus League Ryan Gozali menilai peta kekuatan futsal antarkampus kian merata, terutama ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/03/Foto-4.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-03T06:46:33.000Z"
-    },
-    {
-      "id": "d0f17e820b",
-      "title": "Profil Raul Fernandez, Pembalap yang Masuk Radar Ducati Gantikan Marc Marquez",
-      "description": "Simak profil Raul Fernandez yang masuk radar Ducati menggantikan Marc Marquez.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257688/simak_profil_raul_fernandez_yang_masuk_radar_ducati_menggantikan_marc_marquez-iNY3_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-03T04:27:04.000Z"
     }
   ]
 }
