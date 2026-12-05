@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-05T02:14:38.906Z",
+  "updatedAt": "2026-12-05T12:54:26.741Z",
   "articles": [
+    {
+      "id": "2179c48b77",
+      "title": "Marc Marquez Sebut Valentino Rossi Rival Paling Cerdas, Ini Alasannya",
+      "description": "Ia menilai Valentino Rossi sebagai sosok yang bisa menangani berbagai situasi dengan sangat baik.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/38/3258167/valentino_rossi_dan_marc_marquez-k0sv_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T12:12:59.000Z"
+    },
+    {
+      "id": "a5c4aef58f",
+      "title": "Careca cetak trigol, Arema bangkit dan bungkam Persijap 4-2",
+      "description": "Arema FC bangkit setelah dua kali tertinggal untuk mengalahkan Persijap Jepara dengan skor 4-2 pada pertandingan pekan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/27/1002040767.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T11:52:19.000Z"
+    },
+    {
+      "id": "bc1a287459",
+      "title": "Lewis Hamilton Ajak Miliarder Bantu Anak-Anal Kelaparan saat Kunjungi Rafah, Elon Musk Beri Respons Mengejutkanamp;nbsp;",
+      "description": "Lewis Hamilton mendesak agar segera diambil tindakan untuk mengatasi krisis kemanusiaan di Gaza.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/37/3258160/lewis_hamilton-abep_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-05T11:46:18.000Z"
+    },
+    {
+      "id": "47a7ec23a5",
+      "title": "Jejak format Piala Thomas-Uber",
+      "description": "Federasi Bulu Tangkis Dunia (BWF) mengubah format pertandingan Piala Thomas dan Uber mulai edisi 2028. Perubahan ini ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/05/20261205-Jejak-format-Piala-Thomas-Uber.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-05T11:00:00.000Z"
+    },
+    {
+      "id": "b9bba1bd22",
+      "title": "Gigi Dallamp;rsquo;Igna Kenang Perjalanan Francesco Bagnaia di Ducati: Kami Berhasil Mencapai Puncak Dunia",
+      "description": "Bagnaia berhasil meraih 2 gelar juara dunia dan 1 kali runner up saat bersama Ducati.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/38/3258129/gigi_dalligna_dan_francesco_bagnaia-n5Gr_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T10:38:40.000Z"
+    },
+    {
+      "id": "2a1437122a",
+      "title": "KLB FFI mundur ke 12 Desember, Farazandi masih calon tunggal",
+      "description": "Pelaksanaan Kongres Luar Biasa (KLB) Federasi Futsal Indonesia (FFI) diundur satu hari menjadi 12 Desember 2026 dengan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/05/1000144407.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T09:58:21.000Z"
+    },
+    {
+      "id": "f64d75dbce",
+      "title": "KP PSSI mulai terima dukungan, belum ada pendaftar jalur paket",
+      "description": "Komite Pemilihan (KP) Persatuan Sepak Bola Seluruh Indonesia (PSSI) mulai menerima lembar dukungan pencalonan pengurus ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/05/1000144408.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T09:52:33.000Z"
+    },
+    {
+      "id": "f2e662234e",
+      "title": "Jadwal Tes Pramusim Moto3 2027: Veda Ega Pratama Ikut?",
+      "description": "Simak jadwal tes pramusim Moto3 2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/38/3258142/simak_jadwal_tes_pramusim_moto3_2027-xBPk_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T09:50:22.000Z"
+    },
+    {
+      "id": "0171479e62",
+      "title": "PSM dukung Erick Thohir tetap pimpin PSSI",
+      "description": "PSM Makassar menyatakan dukungan penuh kepada Erick Thohir untuk kembali maju sebagai Ketua Umum Persatuan Sepak Bola ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/05/1000144403.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T08:55:46.000Z"
+    },
+    {
+      "id": "d79cd3d2ae",
+      "title": "Pelatih Persib sebut laga lawan Persebaya tidak akan mudah",
+      "description": "Pelatih Persib Bandung Igor Tolic menilai pertandingan Super League melawan Persebaya Surabaya, di Stadion Gelora Bung ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/05/784285.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T08:43:26.000Z"
+    },
+    {
+      "id": "a1e05917b3",
+      "title": "Persebaya siap tundukkan Persib",
+      "description": "Persebaya Surabaya membidik kemenangan untuk mengembalikan kepercayaan diri tim saat menjamu Persib Bandung dalam laga ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/05/784206.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T08:35:22.000Z"
+    },
+    {
+      "id": "38915016c5",
+      "title": "Pembalap Debutan Terkejut Motor MotoGP 850cc Lebih Mudah Dikendalikan Dibandingkan Moto2",
+      "description": "Ia mengatakan motor MotoGP lebih mudah dikendalikan saat melibas tikungan.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/38/3258107/pembalap_gresini_dani_holgado-jvnG_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T08:04:10.000Z"
+    },
+    {
+      "id": "f5deb8f1f6",
+      "title": "PSMS bertekad kalahkan Adyaksa dalam laga Championship",
+      "description": "PSMS Medan membidik tiga poin saat menjamu Adhyaksa FC Bekasi pada laga Championship di Stadion Utama ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/05/1000663793.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-05T06:37:51.000Z"
+    },
+    {
+      "id": "776f0f7db7",
+      "title": "Sistem 15 poin buat Leani Ratri kembali optimistis",
+      "description": "Atlet para bulu tangkis Indonesia Leani Ratri Oktila kembali optimistis untuk terus berprestasi setelah Federasi Bulu ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/24/Medali-emas-ganda-campuran-Asian-Para-Games-2026-231026-2a.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-05T06:23:41.000Z"
+    },
+    {
+      "id": "84d9ffba19",
+      "title": "Sukses Operasi Pencabutan Pelat, Jorge Martin Fokus Tatap MotoGP 2027",
+      "description": "Jorge Martin fokus menatap MotoGP 2027 usai jalani operasi pencabutan pelat.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/38/3258080/jorge_martin_fokus_menatap_motogp_2027_usai_jalani_operasi_pencabutan_pelat-f3B6_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-05T06:13:13.000Z"
+    },
+    {
+      "id": "68eda7d54a",
+      "title": "Boy Arnez Cetak 20 Poin, KB Insurance Stars Bungkam Samsung Bluefangs 3-0!",
+      "description": "Boy Arnez membantu KB Insurance Stars membungkam tim kuat Samsung Bluefangs berkat sumbangsih 20 poin!",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/05/43/3258051/boy_arnez_membantu_kb_insurance_stars_membungkam_tim_kuat_samsung_bluefangs_berkat_sumbangsih_20_poin-PgFe_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-05T02:36:37.000Z"
+    },
     {
       "id": "0ca44c3924",
       "title": "Marc Marquez Ternyata Hampir Batal Pensiun Gara-Gara Juara Dunia MotoGP 2026!",
@@ -352,134 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257688/simak_profil_raul_fernandez_yang_masuk_radar_ducati_menggantikan_marc_marquez-iNY3_large.jpg",
       "category": "balap",
       "ts": "2026-12-03T04:27:04.000Z"
-    },
-    {
-      "id": "159c53192e",
-      "title": "Legenda Malaysia Lee Chong Wei Peringatkan Bulu Tangkis Bisa Dicoret dari Olimpiade Akibat Perubahan BWF",
-      "description": "",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/03/40/3257678/lee_chong_wei-sqgw_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-03T03:58:46.000Z"
-    },
-    {
-      "id": "87ddb6d5f3",
-      "title": "Jorge Martin dan Ai Ogura Gacor di Tes Valencia, Tanda Yamaha Bakal Bersinar di MotoGP 2027?",
-      "description": "Yamaha Awali Era 850cc MotoGP Lebih Baik dari Perkiraan Usai Tes Valencia.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257670/jorge_martin-Cf2d_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-03T02:58:19.000Z"
-    },
-    {
-      "id": "16af93edad",
-      "title": "Penyebab Adik Marc Marquez Takkan Pindah ke Pabrikan Ducati di MotoGP 2027",
-      "description": "Alex Marquez Tegaskan Tutup Peluang Pindah ke Ducati untuk MotoGP 2027 Usai Debut Bersama KTM",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/03/38/3257654/alex_marquez_bersama_marc_marquez-LiZg_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-03T01:42:10.000Z"
-    },
-    {
-      "id": "65dda4ca6b",
-      "title": "Kronologi Petarung MMA Sho Sekihara Meninggal Dunia usai Dibanting Lawan di Rizin 55",
-      "description": "Ia sempat menjalani perawatan selama beberapa pekan sebelum akhirnya mengembuskan napas terakhir pada 29 November 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/02/43/3257618/petarung_mma_sho_sekihara-fdpg_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-02T21:21:01.000Z"
-    },
-    {
-      "id": "e49e43ebe1",
-      "title": "Bezzecchi Bukan-Bukaan soal Kedatangan Bagnaia ke Aprilia hingga Bicara Peluang Rebut Gelar Juara",
-      "description": "Bezzecchi senang Bagnaia menjadi rekan setimnya di Aprilia.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257635/marco_bezzecchi-7JDX_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-02T20:16:39.000Z"
-    },
-    {
-      "id": "b95be29cf4",
-      "title": "175 atlet dari 31 negara bersaing di kejuaraan parabadminton di Solo",
-      "description": "ANTARA - Sebanyak 175 atlet parabulu tangkis dari 31 negara meramaikan kejuaraan Polytron International Para Badminton ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/175-ATLET-DARI-31-NEGARA-BERSAING-DI-KEJUARAAN-PARABADMINTON-DI-SOLO.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-02T17:23:46.000Z"
-    },
-    {
-      "id": "8a1bae1d35",
-      "title": "Marco Bezzecchi Terkejut Jajal Motor MotoGP 850cc, Ini Kesan Pertamanya",
-      "description": "Bezzecchi mengaku cukup terkesan dengan karakter motor 850cc yang dijajalnya.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257632/marco_bezzecchi-qz3I_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-02T17:11:11.000Z"
-    },
-    {
-      "id": "080ca67bd1",
-      "title": "PBSI khawatir format baru Piala Thomas-Uber berdampak pada pembinaan",
-      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) mengkhawatirkan perubahan format pertandingan Piala Thomas dan Uber ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/03/115.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-02T15:00:39.000Z"
-    },
-    {
-      "id": "4a843ef264",
-      "title": "Bhutan berharap bisa menjamu timnas putri Indonesia",
-      "description": "Pelatih Timnas Putri Bhutan Kim Tae-in mengapresiasi keramahan Federasi Sepak Bola Indonesia (PSSI) selama timnya ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/bgtuan.jpg.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-02T14:41:20.000Z"
-    },
-    {
-      "id": "586fbb9552",
-      "title": "Timnas putri gagal menang karena kualitas penyelesaian akhir",
-      "description": "Pelatih Kepala Tim Nasional (Timnas) Putri Indonesia Alen Stajcic menilai kegagalan timnya memenangkan laga melawan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/pelatih.jpg.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-02T13:57:40.000Z"
-    },
-    {
-      "id": "6fd63846a1",
-      "title": "I.League yakin kompensasi FIFA pacu persaingan klub siapkan pemain",
-      "description": "Operator liga I.League meyakni kompensasi dari FIFA melalui Program FIFA Club Benefits untuk 15 klub sepak bola ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/e4b171cd-830a-4dd5-91ed-ccb62787ef79_1.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-02T13:31:11.000Z"
-    },
-    {
-      "id": "4f9460824e",
-      "title": "Alex Marquez Tegaskan Tak Bakal Gantikan Posisi Kakaknya di Ducati",
-      "description": "Alex Marquez pindah ke KTM pada MotoGP 2027, setelah 4 tahun bersama Gresini Racing.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/02/38/3257579/alex_marquez_dan_marc_marquez-BeKq_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-02T12:24:24.000Z"
-    },
-    {
-      "id": "b1bfdcab83",
-      "title": "Persib sempurna, sapu bersih enam laga ACL Two dengan kemenangan",
-      "description": "Persib Bandung menyapu bersih enam pertandingan Grup E AFC Champions League Two (ACL Two) dengan kemenangan setelah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG_4998_1.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-02T12:09:49.000Z"
-    },
-    {
-      "id": "1ff33cfc53",
-      "title": "PSMS siap kalahkan Sumsel United dalam I.League Cup",
-      "description": "PSMS Medan siap membungkam tuan rumah Sumsel United pada laga I.League.Cup di Stadion Gelora Sriwijaya Jakabaring, ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/1000660705.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-02T12:02:43.000Z"
-    },
-    {
-      "id": "34a82db417",
-      "title": "FIFA jalankan program untuk liga dan klub di Indonesia mulai 2027",
-      "description": "FIFA akan menjalankan program profesionalisme liga dan klub atau FIFA Leagues and Clubs Proffesionlisation Programme di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG_20261202_164830.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-02T11:56:48.000Z"
-    },
-    {
-      "id": "afe8534e79",
-      "title": "Belum ada yang daftar jadi calon ketua umum PSSI",
-      "description": "Ketua Komite Pemilihan (KP) Kongres Biasa Pemilihan PSSI 2027, Amir Burhannudin, menyatakan sejauh ini belum ada yang ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG-20261202-WA0009.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-02T11:31:05.000Z"
     }
   ]
 }
