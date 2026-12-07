@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-06T21:36:35.211Z",
+  "updatedAt": "2026-12-07T02:59:04.949Z",
   "articles": [
+    {
+      "id": "92d329207e",
+      "title": "Leani borong tiga emas, Indonesia finis di peringkat kedua",
+      "description": "Tim parabulu tangkis Indonesia menempati peringkat kedua pada turnamen Polytron Indonesia Para Badminton International ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/IMG_3139.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-07T00:13:09.000Z"
+    },
+    {
+      "id": "61bb66e328",
+      "title": "Meski Kantongi 51 Dukungan, Eko Setyawan Putuskan Mundur dari Bursa Calon Exco PSSI 2027-2031",
+      "description": "",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/07/43/3258333/eko_setyawan-g2kH_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-06T23:56:38.000Z"
+    },
     {
       "id": "d6b5efd1ff",
       "title": "Pendaftaran kandidat Komite Eksekutif PSSI 2027-2031 ditutup",
@@ -24,6 +40,22 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/06/334452.jpg",
       "category": "sepakbola",
       "ts": "2026-12-06T16:58:16.000Z"
+    },
+    {
+      "id": "b25ffde96f",
+      "title": "Pelari Kenya Dominasi Kategori Half Marathon Pertamina Eco RunFest 2026",
+      "description": "JAKARTA -amp;nbsp;Corporate Secretary PT Pertamina (Persero) Arya Dwi Paramita, Pelari asal Kenya Margret Gati Chacha, Pelari asal Kenya Dominic Pius Ondoro dan Race Director Pertamina Eco RunFest 2026 Reza Puspo berfoto usai konferensi pers Pertamina Eco RunFest 2026 di kawasan Gelora Bung Karno (GBK), Jakarta, Minggu (6/12/2026). amp;nbsp; Sebanyak 14.000 pelari dari berbagai negara mengikuti Pertamina Eco RunFest 2026 yang mempertandingkan kategori Half Marathon, 10K Run, 5K Run, dan 1.5K Family Run. Ajang tahunan ini meraih sertifikasi World Athletics Elite Label, meningkat dari World Athletics Road Race Label pada penyelenggaraan sebelumnya. amp;nbsp; Pada kategori Half Marathon Open, Dominic Pius Ondoro dari Kenya menjuarai nomor putra dengan waktu 1 jam 7 menit, sedangkan Margret Gati Chacha menjadi juara putri dengan catatan 1 jam 15 menit 7 detik. amp;nbsp; Sementara di kategori Half Marathon National, Rikki Marthin Luther Simbolon meraih juara putra dengan waktu 1 jam 11 menit 8 detik dan Nefriana Ariance Daik menjadi juara putri dengan catatan 1 jam 22 menit 23 detik. amp;nbsp; Mengusung tema Spark Change and Leave Zero Trace, kegiatan ini turut mengampanyekan pelestarian lingkungan melalui penggunaan material daur ulang, fasilitas isi ulang air minum, dan pengelolaan sampah untuk mendukung target Zero Waste to Landfill.",
+      "media": "https://a.okezone.com/okz/400/photos/2026/12/06/106651/467226_medium.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-06T16:35:30.000Z"
+    },
+    {
+      "id": "43b8ec7f17",
+      "title": "Olahraga Basket Jadi Sarana Membangun Karakter Generasi Muda",
+      "description": "JAKARTA -amp;nbsp;Siswa mengikuti berbagai aktivitas fisik dalam program Basketball For Good yang digelar Nestle MILO bersama Federasi Bola Basket Internasional (FIBA) Indonesia di GOR WARGA Surakarta, Jawa Tengah, Sabtu (5/12/2026). Kegiatan tersebut menghadirkan MILO Station Energi Tanpa Batas untuk mengajak anak-anak bergerak aktif melalui aktivitas yang menyenangkan dan interaktif. amp;nbsp; Program yang berlangsung pada 5amp;ndash;6 Desember 2026 tersebut diikuti lebih dari 600 siswa sekolah dasar dan anak-anak dari klub basket di Surakarta, serta melibatkan 21 guru dan 12 pelatih. Surakarta menjadi kota ketiga penyelenggaraan program setelah Bangka Belitung dan Makassar. amp;nbsp; Selain bermain basket, peserta mengikuti tiga zona aktivitas MILO Station, yakni functional training, ladder drill, dan sprint back untuk melatih kebugaran, kelincahan, koordinasi, serta kemampuan motorik. Program ini juga menghadirkan pelatihan bagi guru melalui Basketball For Good Playbook yang memuat materi gaya hidup aktif, pola makan sehat, kesehatan mental, dan kebersihan diri. amp;nbsp; Melalui program tersebut, Nestle MILO dan FIBA Indonesia mendorong penanaman nilai disiplin, kerja sama tim, sportivitas, dan saling menghargai sejak dini. Kegiatan ini juga mengedepankan lingkungan belajar yang aman, inklusif, dan ramah anak sebagai bagian dari upaya membangun generasi muda yang sehat, aktif, dan berkarakter tangguh.",
+      "media": "https://a.okezone.com/okz/400/photos/2026/12/06/106650/467222_medium.jpg",
+      "category": "basket",
+      "ts": "2026-12-06T16:35:26.000Z"
     },
     {
       "id": "eb3c9e90f2",
@@ -184,6 +216,14 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/05/38/3258171/marc_marquez_dan_jorge_lorenzo_saat_membela_honda-kpHy_large.jpg",
       "category": "balap",
       "ts": "2026-12-05T19:12:30.000Z"
+    },
+    {
+      "id": "718e99162f",
+      "title": "Bukan Sekadar Podium, Pelari Apresiasi Konsep Ramah Lingkungan Pertamina Eco RunFest 2026",
+      "description": "Pertamina Eco RunFest 2026 diikuti beberapa pelari nasional juga turut menjajal gelaran berkelanjutan tersebut.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/07/2/3258331/pertamina_eco_runfest_2026-WCBo_large.jpeg",
+      "category": "lainnya",
+      "ts": "2026-12-05T16:30:17.000Z"
     },
     {
       "id": "602d4f3029",
@@ -440,46 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/04/194157.jpg",
       "category": "sepakbola",
       "ts": "2026-12-04T12:51:24.000Z"
-    },
-    {
-      "id": "ffd7f7a1b5",
-      "title": "Fajar/Fikri berharap format permainan 3x15 bisa untungkan Indonesia",
-      "description": "Pebulu tangkis ganda putra Indonesia Fajar Alfian/Muhammad Shohibul Fikri berharap format permainan 3x15 poin bisa ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/09/24/final-bulu-tangkis-beregu-putra-asian-games-2026-2870525.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-04T12:42:32.000Z"
-    },
-    {
-      "id": "a3b3111780",
-      "title": "Fajar/Fikri sebut aturan baru Piala Thomas bisa rugikan Indonesia",
-      "description": "Pebulu tangkis ganda putra Indonesia Fajar Alfian/Muhammad Shohibul Fikri menyebut aturan baru Piala Thomas bisa ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/21/IMG-20261021-WA0100.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-04T12:40:33.000Z"
-    },
-    {
-      "id": "1283c08498",
-      "title": "Farazandi jadi bakal calon tunggal pada pemilihan Ketua Umum FFI",
-      "description": "Komite Pemilihan Federasi Futsal Indonesia (FFI) menetapkan Farazandi Fidinansyah sebagai satu-satunya bakal calon ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/02/IMG-20261202-WA0005_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-04T12:14:20.000Z"
-    },
-    {
-      "id": "76f9886a27",
-      "title": "Bali United ditahan imbang 1-1 PSM Makassar",
-      "description": "Bali United harus puas berbagi satu poin dengan PSM Makassar setelah ditahan imbang 1-1 pada laga pekan ke-12 Super ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/04/IMG-20261204-WA0008.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-04T11:47:40.000Z"
-    },
-    {
-      "id": "1c3a64503d",
-      "title": "Kimi Antonelli Siap Traktir Seluruh Pembalap F1, Max Verstappen Langsung Singgung Bonus Juara Dunia",
-      "description": "Makan malam tahunan ini sudah menjadi tradisi bagi sebagian besar pembalap F1 sebelum balapan penutup.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/04/37/3257969/kimi_antonelli-elST_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-04T10:38:53.000Z"
     }
   ]
 }
