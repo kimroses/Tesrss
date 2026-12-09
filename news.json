@@ -1,6 +1,294 @@
 {
-  "updatedAt": "2026-12-09T03:11:44.192Z",
+  "updatedAt": "2026-12-09T17:37:15.543Z",
   "articles": [
+    {
+      "id": "6df1e1df8a",
+      "title": "Pancing Arema keluar dari pertahanan, Java United menang telak 3-0",
+      "description": "Pelatih Java United Fabio Lefundes mengungkapkan strategi memancing pemain lawan keluar dari pertahanan menjadi kunci ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/1001672455.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T17:30:00.000Z"
+    },
+    {
+      "id": "d9768d0eee",
+      "title": "Kisah Hendra Setiawan Peraih Medali Emas Olimpiade dan BWF World Championship yang Ngaku Belum Tuntaskan Mimpi",
+      "description": "Legenda tepok bulu Indonesia Hendra Setiawan sukses besar sepanjang karier sebagai pebulu tangkis profesional.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/40/3258788/hendra_setiawan_4_kali_juara_bwf_world_championship_hendrasansan-5Bjw_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T17:05:40.000Z"
+    },
+    {
+      "id": "c7eac2018c",
+      "title": "PBSI siapkan program percepatan Ubed menuju Olimpiade 2028",
+      "description": "Pengurus Pusat Persatuan Bulu Tangkis Seluruh Indonesia (PP PBSI) menyiapkan program percepatan bagi tunggal putra Moh ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/23/IMG-20261023-WA0285.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T14:23:51.000Z"
+    },
+    {
+      "id": "f6027914b8",
+      "title": "PBSI susun tiga fase persiapan menuju Olimpiade 2028",
+      "description": "Pengurus Pusat Persatuan Bulu Tangkis Seluruh Indonesia (PP PBSI) membagi persiapan menuju Olimpiade Los Angeles 2028 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/adhoc.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T14:18:14.000Z"
+    },
+    {
+      "id": "1f9b557e14",
+      "title": "Borneo FC telan kekalahan telak 0-4 di markas Kuching City",
+      "description": "Borneo FC menelan kekalahan telak 0-4 saat bertandang ke markas Kuching City dalam lanjutan pertandingan ketiga Grup A ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/1000097072.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T14:16:32.000Z"
+    },
+    {
+      "id": "d58d6bf9a3",
+      "title": "Tiwi/Fadia evaluasi pola permainan usai kalah dari Iwanaga/Nakanishi",
+      "description": "Ganda putri Indonesia Amallia Cahaya Pratiwi/Siti Fadia Silva Ramadhanti menilai permainan yang terburu-buru dan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/tiwi-fadia.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T14:13:06.000Z"
+    },
+    {
+      "id": "8cee6bb982",
+      "title": "Diplomasi Berbuah Hasil, Sanksi ANOC untuk Indonesia Dipangkas 67 Persen!",
+      "description": "Perjuangan tanpa henti Raja Sapta Oktohari berujung manis setelah sanksi ANOC untuk Indonesia dipotong 67 persen.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/43/3258924/perjuangan_raja_sapta_oktohari_berakhir_manis_noc_indonesia-Nsca_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-09T14:05:16.000Z"
+    },
+    {
+      "id": "4c80c3ac5c",
+      "title": "Fajar/Fikri kesulitan tembus rapatnya pertahanan Kim/Seo",
+      "description": "Ganda putra Indonesia Fajar Alfian/Muhammad Shohibul Fikri mengaku kesulitan menembus rapatnya pertahanan pasangan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/fajar-fikti.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T14:02:12.000Z"
+    },
+    {
+      "id": "6e869e1077",
+      "title": "Bali United fokus hadapi Persija usai takluk dari Madura United",
+      "description": "Bali United langsung mengalihkan fokus menatap laga tandang kontra Persija Jakarta pada pekan 14 di Jakarta ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/05/06/Madura-United-kalahkan-Bali-United-050526-rzl-7.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T13:48:48.000Z"
+    },
+    {
+      "id": "163458f638",
+      "title": "Hasil BWF World Tour Finals 2026: Tiwi/Fadia dan Fajar/Fikri Tumbang!",
+      "description": "Berikut hasil BWF World Tour Finals 2026 yang melibatkan Tiwi/Fadia dan Fajar/Fikri.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/40/3258948/fajar_dan_fikri_kalah_di_laga_pertama_grup_b_bwf_world_tour_finals_2026_inabadminton-tjKC_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T13:41:15.000Z"
+    },
+    {
+      "id": "caf92fedef",
+      "title": "Pemain PSS: Rivalitas hanya 90 menit, selebihnya kita saudara",
+      "description": "Pemain PSS Sleman Riko Simanjuntak mengapresiasi sikap suporter PSIM Yogyakarta dan PSS Sleman yang menunjukkan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/279382.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T13:34:16.000Z"
+    },
+    {
+      "id": "1c2297660b",
+      "title": "Persib Bandung tunjuk Borja Rubiato jadi Direktur Teknik Akademi",
+      "description": "Klub BRI Super League Persib Bandung resmi menunjuk mantan pemain klub Spanyol Atletico Madrid Borja Rubiato Martinez ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/img_5896_jpg_1796814867807787464.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T13:25:37.000Z"
+    },
+    {
+      "id": "f2c1963e72",
+      "title": "Pelatih akui permainan Arema tak maksimal saat dikalahkan Java United",
+      "description": "Pelatih Arema FC Andre Caldas mengakui tim yang dia latih bermain tak maksimal sehingga bisa dikalahkan Java United ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/1001672221.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T13:22:13.000Z"
+    },
+    {
+      "id": "8cf7e15f50",
+      "title": "3 Calon Kuat Juara MotoGP 2027, Fabio Quartararo!",
+      "description": "Berikut 3 calon kuat juara MotoGP 2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/38/3258898/fabio_quartararo_calon_kuat_juara_motogp_2027_fabioquartararo20-batR_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-09T13:05:23.000Z"
+    },
+    {
+      "id": "9c4cce4357",
+      "title": "Paket Erick Thohir lolos verifikasi pencalonan Ketua Umum PSSI",
+      "description": "Komite Pemilihan (KP) Persatuan Sepak Bola Seluruh Indonesia (PSSI) menyatakan paket Erick Thohir lolos proses ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/07/08/festival-grassroot-u10-dan-u12-di-yogyakarta-2818744.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T12:51:13.000Z"
+    },
+    {
+      "id": "8276489f47",
+      "title": "PSIM Yogyakarta tundukkan PSS Sleman 2-1 dalam derbi DIY di SSA",
+      "description": "PSIM Yogyakarta mengalahkan PSS Sleman dengan skor 2-1 dalam pertandingan derbi Daerah Istimewa Yogyakarta (DIY) pada ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/derby-mataram-psim-vs-pss-2926691.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T12:46:12.000Z"
+    },
+    {
+      "id": "bdab2a274c",
+      "title": "Gustavo Almeida bawa Java United tumbangkan Arema FC",
+      "description": "Java United mengunci tiga poin setelah menumbangkan perlawanan Arema FC dengan skor 0-3 melalui hattrick penyerang asal ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/1001672122.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T12:43:45.000Z"
+    },
+    {
+      "id": "422ea8a837",
+      "title": "Persib waspadai kekuatan Lion City Sailors di Singapura",
+      "description": "Pelatih Persib Bandung Igor Tolic mewaspadai kekuatan Lion City Sailors (LCS) yang akan dihadapi pada lanjutan ASEAN ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/IMG_5368.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T12:41:27.000Z"
+    },
+    {
+      "id": "f6c5ba9994",
+      "title": "Tiga pendaftar calon Exco PSSI tak lolos verifikasi, dua bisa banding",
+      "description": "Komite Pemilihan (KP) Persatuan Sepak Bola Seluruh Indonesia (PSSI) 2027 menyatakan sebanyak tiga pendaftar calon ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/88efaf2e-f6f3-402f-93f3-d1d73fb3b6d6.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T12:15:52.000Z"
+    },
+    {
+      "id": "32d4b8ec95",
+      "title": "Menggila di Valencia, Fabio Quartararo Juara MotoGP 2027?",
+      "description": "Fabio Quartararo menguasai tes pascamusim yang digelar di Sirkuit Valencia pada pekan lalu.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/38/3258833/fabio_quartararo_berpotensi_juara_motogp_2027_fabioquartararo20-wIZa_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-09T12:05:49.000Z"
+    },
+    {
+      "id": "fb43506ed5",
+      "title": "Era Baru MotoGP 2027, Dua Raksasa Tidur Ini Bakal Bangkit?",
+      "description": "Pada sesi uji coba Valencia, juara dunia MotoGP 2021, Fabio Quartararo, menempati posisi teratas dalam catatan waktu pada debutnya bersama Honda.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/38/3258921/pembalap_honda-YeWA_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-09T11:37:40.000Z"
+    },
+    {
+      "id": "58f3b68dd2",
+      "title": "Marc Marquez Pensiun karena Takut Bernasib seperti Nicky Hayden di MotoGP 2007?",
+      "description": "Marc Marquez memilih pensiun sebagai pembalap setelah keluar sebagai juara MotoGP.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/38/3258825/marc_marquez_berjuang_bangkit_di_motogp_2026_marcmarquez93-SYVN_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-09T11:05:57.000Z"
+    },
+    {
+      "id": "7fed5e7e02",
+      "title": "Disebut Munafik oleh Elon Musk, Lewis Hamilton Tegaskan Tak Akan Diam soal Kemanusiaan",
+      "description": "Lewis Hamilton menegaskan bakal tetap bersuara untuk kemanusiaan, meski disebut munafik oleh Elon Musk.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/37/3258905/pembalap_ferrari_lewis_hamilton-LDd7_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-09T10:45:15.000Z"
+    },
+    {
+      "id": "03e9ebe1f9",
+      "title": "PBSI lebih selektif kirim atlet ke turnamen pada 2027",
+      "description": "Pengurus Pusat Persatuan Bulu Tangkis Seluruh Indonesia (PP PBSI) akan lebih selektif dalam mengirim atlet ke berbagai ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/09/10/pebulu-tangkis-indonesia-latihan-jelang-asian-games-2860676.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T09:33:37.000Z"
+    },
+    {
+      "id": "81189f79f5",
+      "title": "Nasib Veda Ega Pratama Masih Menggantung Usai Moto3 2026, Padahal Tampil Gemilang di Musim Debut",
+      "description": "Nasib Veda Ega Pratama Masih Menggantung Usai Moto3 2026, Padahal Tampil Gemilang di Musim Debut.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/38/3258881/veda_ega_pratama-16Vk_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-09T09:29:32.000Z"
+    },
+    {
+      "id": "6cead0a6b3",
+      "title": "PBSI buka peluang atlet nonpelatnas masuk tim Olimpiade 2028",
+      "description": "Pengurus Pusat Persatuan Bulu Tangkis Seluruh Indonesia (PP PBSI) membuka peluang bagi atlet nonpelatnas untuk ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/06/04/Sabar-Reza-melaju-ke-babak-16-besar-030626-fzn-1.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T08:28:00.000Z"
+    },
+    {
+      "id": "1003c5400f",
+      "title": "Alwi tak ingin larut dalam kekalahan pertama di BWF World Tour Finals",
+      "description": "Tunggal putra Indonesia Alwi Farhan ingin segera menata kembali fokusnya setelah kalah pada laga pembuka Grup A BWF ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/Alwi-Farhan-BWF-Finals.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T08:18:46.000Z"
+    },
+    {
+      "id": "e25074ec9f",
+      "title": "PBSI bentuk Tim Ad Hoc untuk bidik emas Olimpiade 2028",
+      "description": "Pengurus Pusat Persatuan Bulu Tangkis Seluruh Indonesia (PP PBSI) membentuk Tim Ad Hoc Olimpiade Los Angeles 2028 untuk ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/PBSI-Ad-Hoc-copy.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T08:11:51.000Z"
+    },
+    {
+      "id": "994bcc4727",
+      "title": "Incar Podium Tertinggi di Olimpiade Los Angeles 2028, PBSI Bentuk Tim Ad Hoc Khusus",
+      "description": "Incar Podium Tertinggi di Olimpiade Los Angeles 2028, PBSI Bentuk Tim Ad Hoc Khusus.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/40/3258855/pbsi_bentuk_tim_ad_hoc_jelang_olimpiade_los_angeles_2028-CEUo_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T07:38:44.000Z"
+    },
+    {
+      "id": "7cea8e0d9d",
+      "title": "Jadwal ACC: Borneo hadapi Kuching City, Persib jumpa Lion City Sailors",
+      "description": "Borneo FC akan menghadapi Kuching City FC, sedangkan Persib Bandung berjumpa Lion City Sailors pada pertandingan ketiga ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/20/Persib-Bandung-Menang-Atas-Shan-United-FC-191126-DAN-04.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T06:13:17.000Z"
+    },
+    {
+      "id": "a12be93bd4",
+      "title": "Ellyas Pical dan 11 Legenda Olahraga Indonesia Terima Penghargaan",
+      "description": "Ellyas Pical dan belasan legenda olahraga Indonesia lainnya menerima penghargaan atas jerih payah mereka saat masih aktif.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/43/3258828/ellyas_pical_dan_belasan_legenda_olahraga_indonesia_lainnya_menerima_penghargaan_atas_jerih_payah_mereka_saat_masih_aktif-oH9W_large.jpeg",
+      "category": "lainnya",
+      "ts": "2026-12-09T06:11:48.000Z"
+    },
+    {
+      "id": "b3cb6bcd0d",
+      "title": "Febri Hariyadi doakan tren kemenangan Persib berlanjut di Singapura",
+      "description": "Penyerang sayap Persib Bandung Febri Hariyadi berharap tren kemenangan timnya berlanjut saat menghadapi klub Singapura ...",
+      "media": "https://img.antaranews.com/cache/800x533/2022/02/16/antarafoto-persib-vs-psis-150222-fik-3.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T06:04:20.000Z"
+    },
+    {
+      "id": "3847752196",
+      "title": "Oscar Bruzon minta Bhayangkara waspadai barisan penyerang Garudayaksa",
+      "description": "Pelatih Bhayangkara FC Oscar Bruzon mewaspadai ketajaman barisan penyerang Garudayaksa FC menjelang pertemuan kedua tim ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/21/1001384559.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-09T06:01:51.000Z"
+    },
+    {
+      "id": "7b89dbfa4d",
+      "title": "Ancam Rekor 59 Kemenangan Beruntun Susy Susanti, An Se Young Siap Menggila di BWF World Tour Finals 2026!",
+      "description": "Sudah Raih 49 Gelar Juara, An Se Young Masih Lapar Kemenangan dan Incar Sejarah Baru BWF.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/40/3258819/an_se_young-l2tS_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T05:38:58.000Z"
+    },
+    {
+      "id": "6b2463ed5a",
+      "title": "Hasil BWF World Tour Finals 2026: Alwi Farhan Takluk dari Victor Lai",
+      "description": "Alwi Farhan harus mengakui keunggulan Victor Lai dalam matchday satu Grup A BWF World Tour Finals 2026.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/40/3258800/alwi_farhan_harus_mengakui_keunggulan_victor_lai_dalam_matchday_satu_grup_a_bwf_world_tour_finals_2026-z56U_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T04:37:28.000Z"
+    },
+    {
+      "id": "cb8943c640",
+      "title": "Herry IP Buka Suara soal Bocah Ajaib Malaysia Aaron Tai yang Disamakan dengan Kevin Sanjaya",
+      "description": "Aaron Tai Disebut Titisan Kevin Sanjaya, Begini Jawaban Tegas Herry IP!",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/09/40/3258793/herry_ip_bersama_marcus_gideon_dan_kevin_sanjaya-v3Zi_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-09T04:08:01.000Z"
+    },
     {
       "id": "6a40de41b3",
       "title": "Dituduh Valentino Rossi Selalu Memihak Marc Marquez, Giacomo Agostini Beri Jawaban Berkelas",
@@ -192,294 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/08/1001108340.jpg",
       "category": "sepakbola",
       "ts": "2026-12-08T09:50:03.000Z"
-    },
-    {
-      "id": "efea15dd7c",
-      "title": "Kisah Peraih 2 Medali Emas Olimpiade yang Cium Tangan Mohammad Ahsan/Hendra Setiawan",
-      "description": "Mohammad Ahsan/Hendra Setiawan mendapatkan banyak respek termasuk dari peraih dua medali emas Olimpiade.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/08/40/3258658/lee_yang_dan_wang_chi_lin_memenangkan_dua_medali_emas_olimpiade_leeyang0812-Cdcv_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-08T09:37:51.000Z"
-    },
-    {
-      "id": "c146354d87",
-      "title": "Pemain Persib diduga dipukul, Iwan Bule soroti unsur pidana",
-      "description": "Mantan Ketua Umum Persatuan Sepak Bola Seluruh Indonesia (PSSI) Mochamad Iriawan atau Iwan Bule menilai dugaan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/06/26/IMG_2555.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-08T09:32:46.000Z"
-    },
-    {
-      "id": "e87b26fb80",
-      "title": "Pesan mantan Ketua PSSI Iwan Bule untuk calon ketua PSSI",
-      "description": "Mantan Ketua PSSI Mochamad Iriawan atau yang akrab disapa Iwan Bule memberikan pesan kepada calon ketua PSSI ...",
-      "media": "https://img.antaranews.com/cache/800x533/2023/02/15/PXL_20230215_043445103.PORTRAIT-2.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-08T09:18:22.000Z"
-    },
-    {
-      "id": "c57f69c20d",
-      "title": "KONI Pusat Dukung Pengembangan Atlet Anggar melalui Kejurnas 2026",
-      "description": "JAKARTA - Ketua Umum Komite Olahraga Nasional Indonesia (KONI) Pusat Letjen TNI Purn Marciano Norman meninjau Kejuaraan Nasional (Kejurnas) Anggar 2026 yang diselenggarakan Pengurus Besar Ikatan Anggar Seluruh Indonesia (PB IKASI) di Jakarta. Kejuaraan tersebut diikuti 722 atlet dari 24 provinsi di Indonesia. amp;nbsp; Marciano mengapresiasi PB IKASI atas penyelenggaraan kejuaraan tersebut. Menurut dia, tingginya jumlah peserta menunjukkan besarnya minat masyarakat terhadap olahraga anggar sekaligus menjadi peluang untuk menjaring atlet-atlet potensial yang dapat berprestasi di tingkat nasional maupun internasional. amp;nbsp; Ia berharap Kejurnas Anggar 2026 dapat menjadi ajang pencarian bibit atlet baru serta tolok ukur keberhasilan pembinaan olahraga anggar di daerah. Provinsi yang memiliki pembinaan baik diharapkan dapat menjadi contoh bagi daerah lainnya. amp;nbsp; Sebagai bentuk dukungan, KONI Pusat membuka peluang untuk memasukkan cabang olahraga anggar dalam Pekan Olahraga Nasional (PON) Indoor 2027. Kejuaraan tersebut juga diharapkan dapat menjadi ajang kejurnas sekaligus babak kualifikasi PON bagi PB IKASI. amp;nbsp; Sementara itu, Ketua Umum PB IKASI Agus Suparmanto menyambut baik dukungan KONI Pusat. Ia berharap arahan dan dukungan tersebut dapat memperkuat pembinaan serta melahirkan atlet-atlet anggar baru yang mampu meningkatkan prestasi Indonesia di tingkat dunia.",
-      "media": "https://a.okezone.com/okz/400/photos/2026/12/08/106662/467266_medium.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-08T08:17:58.000Z"
-    },
-    {
-      "id": "5a52f104b5",
-      "title": "Madura United bantah tudingan sediakan fasilitas buruk untuk tim tamu",
-      "description": "Manajemen Madura United FC membantah tudingan yang menyebutkan klub berjuluk Laskar Sape Kerrab tersebut memberikan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/08/Umar-Madura.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-08T07:55:27.000Z"
-    },
-    {
-      "id": "0667680867",
-      "title": "Johnny Jansen ungkap persiapan Bali kurang ideal jelang lawan Madura",
-      "description": "Pelatih Kepala Bali United Johnny Jansen mengungkapkan persiapan timnya kurang ideal menjelang laga pekan ke-13 BRI ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/Bali-United-Menang-Atas-Bhayangkara-Lampung-FC-281126-nhw-2.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-08T07:11:23.000Z"
-    },
-    {
-      "id": "5ec81177b1",
-      "title": "Anak Asuhnya Raih Penghargaan BWF, Pelatih Indonesia Herry IP Ingatkan Aaron Tai Tetap Membumi",
-      "description": "",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/08/40/3258628/aaron_tai-lIS3_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-08T06:33:57.000Z"
-    },
-    {
-      "id": "79f7bb0b5a",
-      "title": "2 Pengganti Megawati Hangestri yang Absen 3 Bulan karena Cedera, Nomor 1 Tandem Lini Serang!",
-      "description": "Berikut dua pengganti Megawati Hangestri yang absen tiga bulan karena cedera.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/08/43/3258597/berikut_dua_pengganti_megawati_hangestri_yang_absen_tiga_bulan_karena_cedera-Gwio_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-08T05:01:57.000Z"
-    },
-    {
-      "id": "2ccba837cd",
-      "title": "Penyebab Marc Marquez Tak Kena Penalti Kontrak saat Umumkan Pensiun dari MotoGP",
-      "description": "Penyebab Marc Marquez tak terkena penalti kontrak saat umumkan pensiun dari MotoGP diungkap Ricard Jove.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/08/38/3258590/penyebab_marc_marquez_tak_terkena_penalti_kontrak_saat_umumkan_pensiun_dari_motogp_diungkap_ricard_jove-GgTl_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-08T04:32:46.000Z"
-    },
-    {
-      "id": "5f8718c645",
-      "title": "Link Live Streaming KB Insurance Stars vs KEPCO Vixtorm: Boy Arnez Menggila Lagi?",
-      "description": "Simak link live streaming KB Insurance Stars vs KEPCO Vixtorm yang akan menampilkan Boy Arnez Arabi.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/08/43/3258566/simak_link_live_streaming_kb_insurance_stars_vs_kepco_vixtorm_yang_akan_menampilkan_boy_arnez_arabi-zgkP_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-08T03:10:10.000Z"
-    },
-    {
-      "id": "ee18c6e192",
-      "title": "Kata Valentino Rossi soal Marc Marquez Dinobatkan sebagai GOAT MotoGP",
-      "description": "Valentino Rossi mengomentari status GOAT MotoGP yang disematkan ke Marc Marquez.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/08/38/3258555/valentino_rossi_mengomentari_status_goat_motogp_yang_disematkan_ke_marc_marquez-kj4Y_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-08T02:04:04.000Z"
-    },
-    {
-      "id": "7b5a603536",
-      "title": "Febri Hariyadi sebut pemulihan cederanya berjalan lancar",
-      "description": "Penyerang sayap Persib Bandung Febri Hariyadi mengatakan pemulihan cederanya berjalan lancar dan sejauh ini menunjukkan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2024/04/15/antarafoto-persita-lawan-persib-150424-fik-5.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T20:25:41.000Z"
-    },
-    {
-      "id": "e76d9a3086",
-      "title": "Profil Raul Fernandez, Calon Kuat Pengganti Marc Marquez di Ducati Lenovo pada MotoGP 2027",
-      "description": "Berikut profil Raul Fernandez, calon pengganti Marc Marquez di Ducati Lenovo pada MotoGP 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/38/3258361/raul_fernandez_calon_suksesor_marc_marquez_di_motogp_raulfernandez25-UEev_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-07T19:05:09.000Z"
-    },
-    {
-      "id": "cf9ba7c9b7",
-      "title": "Jadwal Fajar/Fikri di BWF World Tour Finals 2026: Lawan Kim Won-ho/Seo Seung-jae!",
-      "description": "Berikut jadwal Fajar/Fikri di BWF World Tour Finals 2026. Fajar/Fikri kembali menghadapi ganda putra nomor 1 dunia Kim Won-ho/Seo Seung-jae.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/40/3258418/fajar_dan_fikri_berpeluang_juara_bwf_world_championships_2026_humas_pp_pbsi-baoN_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-07T18:05:42.000Z"
-    },
-    {
-      "id": "8459cac72f",
-      "title": "Timnas Putri Indonesia tempati peringkat 106 FIFA edisi Desember 2026",
-      "description": "Tim nasional Putri Indonesia menempati peringkat ke-106 FIFA pada edisi Desember 2026 setelah menjalani dua ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/timnas-putri-indonesia-melawan-timnas-putri-bhutan-2917599.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T17:20:40.000Z"
-    },
-    {
-      "id": "a4a91c2214",
-      "title": "Dari Ujung Kulon ke Panggung Dunia, Badak Jawa Jadi Maskot World Esports Championship 2026",
-      "description": "Badak Jawa terpilih sebagai Maskot World Esports Championship 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/43/3258406/badak_jawa_terpilih_sebagai_maskot_world_esports_championship_2026_noc_indonesia-rBY1_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-07T17:05:11.000Z"
-    },
-    {
-      "id": "13124d135a",
-      "title": "Ratusan Atlet Kampus Berlaga Rebut Gelar Juara Campus League 2026",
-      "description": "JAKARTA -amp;nbsp;Universitas Pelita Harapan (UPH) menjadi tuan rumah UniGames 2026, kompetisi olahraga antarkampus yang menjadi penutup Campus League Season 1. Ajang yang berlangsung pada 6amp;ndash;11 Desember 2026 di Kampus Utama UPH Lippo Village, Karawaci, Tangerang, Banten, tersebut diikuti 795 student-athlete dari 214 kepesertaan perguruan tinggi. amp;nbsp; UniGames 2026 mempertandingkan enam cabang olahraga, yakni wushu, shorinji kempo, taekwondo, jujitsu, biliar, dan sepak bola wanita. Selain itu, UPH berkolaborasi dengan Veritas Equestrian menghadirkan pertandingan ekshibisi olahraga berkuda. amp;nbsp; Associate Vice President of Student Development, Alumni, and Corporate Relations UPH Dr. Andry M. Panjaitan mengatakan, penyelenggaraan UniGames sejalan dengan komitmen UPH dalam mengembangkan mahasiswa secara holistis, tidak hanya melalui pendidikan akademik, tetapi juga pembentukan karakter, kepemimpinan, disiplin, dan sportivitas. amp;nbsp; CEO Campus League Ryan Gozali mengatakan, UniGames menjadi wadah bagi berbagai cabang olahraga perguruan tinggi, termasuk olahraga yang belum populer, untuk memperoleh kesempatan berkompetisi dan menunjukkan prestasi. amp;nbsp; Pembukaan UniGames 2026 ditandai dengan prosesi Trophy Tour. Trofi Campus League dibawa berkeliling kawasan Karawaci sebelum disambut perwakilan mahasiswa UPH dan diangkat bersama oleh Andry M. Panjaitan dan Ryan Gozali sebagai simbol dimulainya kompetisi. amp;nbsp; Dalam kompetisi tersebut, atlet UPH Gilberto Farelino Totomone dari Program Studi Psikologi berhasil meraih medali emas pertama bagi kampusnya melalui cabang shorinji kempo kategori Embu Tandoku Kyu 2/Kyu 1 putra dengan nilai 269,5. Sementara itu, Irene Dopong Tonung menyumbangkan medali perunggu pada kategori Embu Tandoku Kyu 4/Kyu 3 putri. amp;nbsp; Selain pertandingan, UniGames 2026 juga menghadirkan sport bazaar yang diisi berbagai tenant makanan dan minuman, serta kegiatan ekshibisi berkuda pada 10 Desember di Veritas Equestrian Lippo Village. Rangkaian acara akan ditutup melalui Campus Festival pada 11 Desember 2026 dengan penampilan grup musik HIVI!. amp;nbsp; UniGames menjadi bagian dari rangkaian Campus League Season 1 yang sebelumnya mempertandingkan bola basket, bulu tangkis, dan futsal. Dengan tambahan enam cabang olahraga, total terdapat sembilan cabang yang hasilnya akan diakumulasikan untuk menentukan gelar Grand Champions. amp;nbsp; Penentuan juara dilakukan berdasarkan perolehan medali, dengan nilai tujuh poin untuk emas, empat poin untuk perak, dan dua poin untuk perunggu. Kampus dengan akumulasi poin tertinggi akan diumumkan sebagai Grand Champions pada penutupan kompetisi. amp;nbsp; Selain memperebutkan gelar juara, Campus League menyediakan program beasiswa pendidikan senilai total Rp4,1 miliar bagi sekitar 164 mahasiswa dari 10 perguruan tinggi dengan peringkat terbaik. Program tersebut diharapkan dapat mendukung mahasiswa mengembangkan prestasi olahraga sekaligus melanjutkan pendidikan akademik.",
-      "media": "https://a.okezone.com/okz/400/photos/2026/12/07/106657/467246_medium.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-07T16:46:40.000Z"
-    },
-    {
-      "id": "0b0baf8db5",
-      "title": "Persija tak bawa Marselino bertandang ke markas Isenmulang",
-      "description": "Pelatih Persija Jakarta Shin Tae-yong memutuskan tidak membawa Marselino Ferdinand untuk memperkuat tim yang bertandang ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/06/09/IMG_20260609_224154.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T15:54:04.000Z"
-    },
-    {
-      "id": "0aba1035a5",
-      "title": "Bikin Bangga! Amallia Cahaya Pratiwi Juara Busana Terbaik di Gala Dinner BWF World Tour Finals 2026",
-      "description": "Amallia Cahaya Pratiwi menyandang busana terbaik di Gala Dinner BWF World Tour Finals 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/40/3258531/amallia_cahaya_pratiwi_juara_busana_terbaik_di_gala_dinner_bwf_world_tour_finals_2026_badmintonina-Mi3p_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-07T15:45:32.000Z"
-    },
-    {
-      "id": "5e2ee4ffdc",
-      "title": "Shin ingin lini depan Persija lebih fokus saat hadapi Isenmulang",
-      "description": "Pelatih Persija Jakarta Shin Tae-yong menginginkan agar para pemain di lini depan timnya lebih fokus untuk ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/27/IMG-20261127-WA0004_1_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T13:55:06.000Z"
-    },
-    {
-      "id": "0ffa28a3d7",
-      "title": "PSIM Yogyakarta sambut kembalinya sejumlah pilar jelang Derbi DIY",
-      "description": "PSIM Yogyakarta mendapat tambahan tenaga signifikan dengan kembalinya sejumlah pemain kunci menjelang laga Derbi DIY ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/psim-menang-atas-persijap-2916879.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T12:49:06.000Z"
-    },
-    {
-      "id": "329a9d22f8",
-      "title": "Fajar/Fikri dan Tiwi/Fadia berlatih bersama calon pesaing di Hangzhou",
-      "description": "Dua pasangan ganda Indonesia Fajar Alfian/Muhammad Shohibul Fikri dan Amallia Cahaya Pratiwi/Siti Fadia Silva ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/fajar-fikri.jpeg",
-      "category": "bulutangkis",
-      "ts": "2026-12-07T12:45:09.000Z"
-    },
-    {
-      "id": "970cb72639",
-      "title": "Jadwal Super League: ada Derbi DIY, Persija jumpa Isenmulang FC",
-      "description": "Pekan ke-13 BRI Super League dijadwalkan akan berlangsung pada tengah pekan ini dan menyajikan laga Derbi DIY (Daerah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/06/Dewa-United-VS-PSIM-Yogyakarta-061126-afa-9.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T12:42:52.000Z"
-    },
-    {
-      "id": "737e83c5c5",
-      "title": "Jelang lawan PSIM, PSS Sleman fokuskan pemulihan kondisi fisik pemain",
-      "description": "Tim pelatih PSS Sleman memfokuskan agenda persiapan pada pemulihan kondisi fisik pemain di tengah mepetnya jadwal ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/274675.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T12:17:59.000Z"
-    },
-    {
-      "id": "e1d6e02191",
-      "title": "Respons Fajar/Fikri Gabung Grup Neraka di BWF World Tour Finals 2026",
-      "description": "Fajar/Fikri siap tempur sekalipun gabung grup neraka di BWF World Tour Finals 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/40/3258492/fajar_dan_fikri_juara_china_open_2026_pp_pbsi-d2U7_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-07T12:05:02.000Z"
-    },
-    {
-      "id": "7571ff8629",
-      "title": "Carlos Pena minta Persita lupakan kekalahan dan fokus hadapi Persijap",
-      "description": "Pelatih Persita Tangerang Carlos Pena meminta anak-anak asuhnya segera melupakan kekalahan 2-3 dari PSS Sleman dan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/12/30/1000958891.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T12:01:48.000Z"
-    },
-    {
-      "id": "455ce219a0",
-      "title": "Peralta dan Berguinho susul rombongan Persib Bandung ke Singapura",
-      "description": "Dua penggawa asing Persib Bandung Mariano Peralta dan Rosembergne Da Silva atau yang dikenal Berguinho dijadwalkan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/25/Persib-Bandung-Kalahkan-FC-Seoul-251126-rai-3.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T11:57:48.000Z"
-    },
-    {
-      "id": "6856c171be",
-      "title": "Bima Sakti minta pemain Persela tak patah semangat usai bermain imbang",
-      "description": "Pelatih Persela Lamongan Bima Sakti meminta para pemainnya tidak patah semangat setelah gagal meraih kemenangan saat ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/IMG_6543.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T11:45:47.000Z"
-    },
-    {
-      "id": "0728557888",
-      "title": "KP PSSI sebut tak terima surat dukungan pencalonan Ratu Tisha",
-      "description": "Ketua Komite Pemilihan (KP) Persatuan Sepak Bola Seluruh Indonesia (PSSI) Amir Burhannudin menyebutkan pihaknya tidak ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/IMG_20261207_183622.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T11:43:24.000Z"
-    },
-    {
-      "id": "6d1a5f4394",
-      "title": "Wagub Edy Pratowo Resmi Tutup PORPROV XIII Kalteng, Kobar Ukir Prestasi",
-      "description": "Kabupaten Kotawaringin Barat resmi jadi juara umum PORPROV XIII Kalteng 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/43/3258494/wakil_gubernur_kalimantan_tengah_edy_pratowo_menutup_porprov_xiii_2026-UCe8_large.jpeg",
-      "category": "lainnya",
-      "ts": "2026-12-07T11:24:00.000Z"
-    },
-    {
-      "id": "be7bfd206c",
-      "title": "3 Pembalap MotoGP yang Tiba-Tiba Pensiun saat Berjaya, Nomor 1 Marc Marquez!",
-      "description": "Berikut 3 pembalap MotoGP yang tiba-tiba pensiun saat berjaya, mulai dari Mick Doohan hingga Marc Marquez.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/38/3258448/marc_marquez_berhasil_menyamai_gelar_juara_motogp_milik_valentino_rossi_marcmarquez93-oAWD_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-07T11:05:23.000Z"
-    },
-    {
-      "id": "d9d52cd016",
-      "title": "Rakernas I PB OREMI Siapkan Kompetisi dan Pembinaan Atlet Berjenjang",
-      "description": "Rakernas I PB OREMI membahas sejumlah agenda penting termasuk pembinaan atlet berjenjang.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/43/3258491/rakernas_i_pb_oremi_membahas_sejumlah_agenda_penting_termasuk_pembinaan_atlet_berjenjang-DT25_large.jpeg",
-      "category": "lainnya",
-      "ts": "2026-12-07T10:57:16.000Z"
-    },
-    {
-      "id": "9496d32fb1",
-      "title": "Isenmulang FC pastikan kesiapan tim hadapi pemuncak klasemen Persija",
-      "description": "Isenmulang Kalteng FC memastikan kesiapan mental para pemain maupun taktik yang dijalankan dapat berjalan optimal saat ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/1002063448.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T10:43:58.000Z"
-    },
-    {
-      "id": "37848a0cf0",
-      "title": "Pendaftar calon Exco PSSI undur diri bertambah jadi enam orang",
-      "description": "Komite Pemilihan (KP) Persatuan Sepak Bola Seluruh Indonesia (PSSI) 2027 menyebutkan jumlah pendaftar calon Anggota ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/IMG_20261207_163734.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T09:46:09.000Z"
-    },
-    {
-      "id": "048a2f7e1f",
-      "title": "43 Negara Ramaikan Kejuaraan Dunia di Uzbekistan, Mimpi Pencak Silat ke Olimpiade Menguat!",
-      "description": "Diikuti 43 Negara di Uzbekistan, Dukungan agar Pencak Silat Tembus Panggung Olimpiade Mengalir Deras",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/07/43/3258457/pencak_silat-fA1D_large.JPG",
-      "category": "lainnya",
-      "ts": "2026-12-07T09:27:54.000Z"
-    },
-    {
-      "id": "4b5eaadf34",
-      "title": "Bawa 81 surat dukungan, Erick jadi bakal calon tunggal Ketum PSSI",
-      "description": "Komite Pemilihan (KP) Persatuan Sepak Bola Seluruh Indonesia (PSSI) 2027 mengumumkan Erick Thohir menjadi satu-satunya ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/07/88efaf2e-f6f3-402f-93f3-d1d73fb3b6d6.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-07T09:04:54.000Z"
     }
   ]
 }
