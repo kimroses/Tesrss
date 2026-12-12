@@ -1,11 +1,99 @@
 {
-  "updatedAt": "2026-12-11T17:36:37.187Z",
+  "updatedAt": "2026-12-12T09:09:07.462Z",
   "articles": [
+    {
+      "id": "1c87a21eb8",
+      "title": "Ganda Putra Malaysia Soh Wooi Yik Umumkan Pensiun dari Bulu Tangkis!",
+      "description": "Soh Wooi Yik mengumumkan pensiun dari bulu tangkis dengan alasan kesehatan.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/12/40/3259522/soh_wooi_yik_mengumumkan_pensiun_dari_bulu_tangkis_dengan_alasan_kesehatan-b5Fm_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-12T08:26:58.000Z"
+    },
+    {
+      "id": "4f96b1ad3c",
+      "title": "PSSI terima kasih kepada Michael Sianipar",
+      "description": "Sekretaris Jenderal Persatuan Sepak Bola Seluruh Indonesia (PSSI) Yunus Nusi menyampaikan apresiasi dan terima kasih ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/22762024-a2c9-4280-8a81-d945db7cd322.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-12T07:31:35.000Z"
+    },
+    {
+      "id": "31e83c7500",
+      "title": "Valentino Rossi Penasaran Lihat Marco Simoncelli Duel dengan Marc Marquez",
+      "description": "Valentino Rossi mengaku penasaran melihat seperti apa duel Marco Simoncelli melawan Marc Marquez.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/12/38/3259515/valentino_rossi_mengaku_penasaran_melihat_seperti_apa_duel_marco_simoncelli_melawan_marc_marquez-Uknd_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-12T07:23:25.000Z"
+    },
+    {
+      "id": "d7ee1cb142",
+      "title": "Farazandi jadikan krisis FFI pembelajaran bagi kepengurusan barunya",
+      "description": "Ketua Umum Federasi Futsal Indonesia (FFI) Farazandi Fidinansyah mengatakan dinamika dan krisis dalam tubuh FFI ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/76b31ac3-724a-4ca8-9cfa-cc29bbc6ad24.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-12T06:55:59.000Z"
+    },
+    {
+      "id": "608a136645",
+      "title": "Farazandi terpilih secara aklamasi jadi Ketua Umum FFI 2026-2030",
+      "description": "Farazandi Fidinansyah terpilih secara aklamasi sebagai Ketua Umum Federasi Futsal Indonesia (FFI) periode 2026-2030 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/b0a147ca-7ec1-4338-9ea8-471c56480f4e.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-12T06:37:40.000Z"
+    },
+    {
+      "id": "c58249fffa",
+      "title": "Badai cedera hantui Persebaya",
+      "description": "Persebaya dihantui cedera pemain penting menjelang pertandingan Super League menghadapi Borneo FC esok Minggu di ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/10/Dewa-United-Banten-kalahkan-Persebaya-Surabaya-091226-9.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-12T05:34:27.000Z"
+    },
+    {
+      "id": "16907faa51",
+      "title": "Ze Gomes minta pemain Madura United fleksibel siasati jadwal padat",
+      "description": "Pelatih Madura United Ze Gomes menuntut para pemainnya menyiasati jadwal padat Super League dengan fleksibel bermain ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/26/1001365131.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-12T05:17:47.000Z"
+    },
+    {
+      "id": "35db97f632",
+      "title": "Indonesia Juara Umum Pencak Silat Dunia, IPSI Dorong Standar Olimpiade",
+      "description": "IPSI dorong standar Olimpiade diterapkan di Indonesia setelah sukses menjadi juara umum pencak silat dunia.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/12/43/3259480/iqbal_chandra_pratama_berdiri_di_podium_dengan_khidmat_menyanyikan_lagu_kebangsaan_indonesia_raya_usai_meraih_medali_emas_pada_kejuaraan_dunia_pencak_silat_2026-akj7_large.jpeg",
+      "category": "lainnya",
+      "ts": "2026-12-12T03:11:57.000Z"
+    },
+    {
+      "id": "7e61e02c56",
+      "title": "Penyebab Valentino Rossi Belum Mau Maafkan Marc Marquez",
+      "description": "",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/11/38/3259302/valentino_rossi_bersama_marc_marquez-qeUt_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-11T21:05:10.000Z"
+    },
+    {
+      "id": "7f8ffdb14d",
+      "title": "Hyundai Hillstate Tampil Beringas ketika Megawati Hangestri Absen, Kok Bisa?",
+      "description": "",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/11/43/3259290/megawati_hangestri-IF6B_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-11T19:01:04.000Z"
+    },
+    {
+      "id": "2ec7b287a5",
+      "title": "Pedas! Max Verstappen Sebut George Russell Tak Mampu Beri Perlawanan Berarti untuk Kimi Antonelli di F1 2026",
+      "description": "Verstappen Sindir Pedas Russell Usai Balas Komentar Toto Wolff soal Kimi Antonelli.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/11/37/3259286/george_russell_bersama_kimi_antonelli-7Gow_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-11T18:01:16.000Z"
+    },
     {
       "id": "c367d1ac1f",
       "title": "Krisis bek kiri Persija, Shin sudah dua pekan lebih tak bertemu Shayne",
       "description": "Pelatih Persija Jakarta Shin Tae-yong mengaku sudah lebih dari dua pekan tidak bertemu Shayne Pattynama di tengah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG-20261212-WA0000.jpg",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG-20261212-WA0000_1.jpg",
       "category": "sepakbola",
       "ts": "2026-12-11T17:15:51.000Z"
     },
@@ -69,7 +157,7 @@
       "id": "7e637be4b7",
       "title": "Shin Tae-yong tekankan Persija tak boleh lengah hadapi Bali United",
       "description": "Pelatih kepala Persija Jakarta Shin Tae-yong menekankan timnya tidak boleh lengah saat menghadapi Bali United dalam ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/11/IMG-20261211-WA0018.jpg",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG-20261211-WA0018.jpg",
       "category": "sepakbola",
       "ts": "2026-12-11T13:49:42.000Z"
     },
@@ -392,94 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/10/40/3259181/amallia_cahaya_bersama_siti_fadia-vfun_large.jpg",
       "category": "bulutangkis",
       "ts": "2026-12-10T14:40:40.000Z"
-    },
-    {
-      "id": "df1eb61d4d",
-      "title": "Arema FC dan Gustavo Franca resmi berpisah",
-      "description": "Manajemen Arema FC dan legiun asing asal Brasil Gustavo Franca resmi berpisah setelah saling sepakat mengakhiri kerja ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/10/1001673949.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-10T14:30:41.000Z"
-    },
-    {
-      "id": "159491b121",
-      "title": "Persita merangsek ke posisi pertama usai hancurkan Persijap 3-0",
-      "description": "Persita Tangerang merangsek ke posisi pertama klasemen sementara BRI Super League seusai menghancurkan Persijap Jepara ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/11/Persita-Tangerang-menang-atas-Persijap-Jepara-101226-ND-5.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-10T14:16:17.000Z"
-    },
-    {
-      "id": "8357abd61b",
-      "title": "Kalahkan Liang/Wang, Fajar terinspirasi kemenangan Real Madrid",
-      "description": "Pebulu tangkis ganda putra Indonesia Fajar Alfian mengaku terinspirasi kemenangan Real Madrid atas ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/10/45cad907-d9ba-4452-8ed3-34836e6721f2.jpeg",
-      "category": "bulutangkis",
-      "ts": "2026-12-10T13:26:48.000Z"
-    },
-    {
-      "id": "ae6342d9c4",
-      "title": "Fajar/Fikri jaga asa ke semifinal World Tour Finals 2026",
-      "description": "Ganda putra Indonesia Fajar Alfian/Muhammad Shohibul Fikri menjaga asa ke babak semifinal setelah membungkam ganda ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/11/9573a8b4-ceab-4c2a-b276-133eeda22418.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-10T13:02:26.000Z"
-    },
-    {
-      "id": "2a15b6a6de",
-      "title": "Kata-Kata Alwi Farhan Usai Kalahkan Chou Tien Chen di BWF World Tour Finals 2026",
-      "description": "Kemenangan itu sebagai tanda kebangkitan setelah Alwi Farhan kalah pada pertandingan sebelumnya.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/10/40/3259127/alwi_farhan-iUp4_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-10T12:05:04.000Z"
-    },
-    {
-      "id": "1feb2c56e9",
-      "title": "Maju lagi sebagai calon Ketum PSSI, ini kata Erick Thohir",
-      "description": "Ketua Umum PSSI Erick Thohir periode 2023-2027 Erick Thohir buka suara terkait pencalonan kembali dirinya dalam ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/10/IMG-20261210-WA0026.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-10T11:49:16.000Z"
-    },
-    {
-      "id": "36d9b4be5e",
-      "title": "PSSI akan bahas posisi pelatih Timnas U23 pada 18 Desember",
-      "description": "Ketua Umum PSSI Erick Thohir akan membahas posisi pelatih Timnas U23 Indonesia pada 18 Desember bersama sejumlah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/10/IMG-20261210-WA0028.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-10T11:39:01.000Z"
-    },
-    {
-      "id": "35c6b816ed",
-      "title": "Timnas Indonesia targetkan mainkan FIFA Matchday di kandang pada Maret",
-      "description": "Ketua Umum PSSI Erick Thohir menargetkan Timnas Indonesia dapat memainkan laga FIFA Match Day pada Maret 2027 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/05/Indonesia-raih-juara-FIFA-ASEAN-Cup-2026-051026-Riv-3.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-10T11:12:05.000Z"
-    },
-    {
-      "id": "081cb27d65",
-      "title": "Alwi Farhan akan keluarkan 120 persen kemampuan lawan Christo Popov",
-      "description": "Tunggal putra Indonesia Alwi Farhan akan mengeluarkan 120 persen kemampuannya saat melawan tunggal Prancis Christo ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/10/63e1ed30-3e23-4f76-b27a-4e1ccf30b895.jpeg",
-      "category": "bulutangkis",
-      "ts": "2026-12-10T11:05:38.000Z"
-    },
-    {
-      "id": "23787bfc51",
-      "title": "Usai Sukses Gelar FIA Rallycross World Cup, SARGA.CO Gaspol Siapkan IHR Piala Raja HB X",
-      "description": "Usai Sukses Gelar Rallycross World Cup, SARGA.CO Gaspol Siapkan IHR Piala Raja HB X",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/10/43/3259144/pacuan_kuda-rGma_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-10T11:01:39.000Z"
-    },
-    {
-      "id": "86d7b2ea96",
-      "title": "Hasil BWF World Tour Finals 2026: Fajar/Fikri Bungkam Liang/Wang Dua Gim Langsung!",
-      "description": "Fajar/Fikri sukses kalahkan jagoan China, Liang/Wang di BWF World Tour Finals 2026:",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/10/40/3259141/fajar_alfian_bersama_shohibul_fikri-mNBb_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-10T11:00:01.000Z"
     }
   ]
 }
