@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-13T15:29:30.528Z",
+  "updatedAt": "2026-12-14T06:02:52.702Z",
   "articles": [
+    {
+      "id": "1a95d990a5",
+      "title": "Profil Anders Antonsen, Juara Tunggal BWF World Tour Finals 2026 yang Kalahkan Alwi Farhan",
+      "description": "Berikut Profil Anders Antonsen, Juara Tunggal BWF World Tour Finals 2026 yang Kalahkan Alwi Farhan.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/14/40/3259773/anders_antonsen_bersama_alwi_farhan-upgX_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-14T05:27:26.000Z"
+    },
+    {
+      "id": "97190151a4",
+      "title": "Era Valentino Rossi hingga Marc Marquez Berakhir, Dani Pedrosa Ungkap Rasa Nostalgia",
+      "description": "Era persaingan lima pembalap legendaris MotoGP, Valentino Rossi, Casey Stoner, Jorge Lorenzo, Dani Pedrosa, dan Marc Marquez, resmi berakhir.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/14/38/3259771/marc_marquez_dan_dani_pedrosa-dBIm_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-14T05:13:47.000Z"
+    },
+    {
+      "id": "939922b774",
+      "title": "Fabio Quartararo Tampil Luar Biasa Bersama Honda, Marco Bezzecchi Mengaku Tak Kaget",
+      "description": "Bezzecchi Akui Sudah Prediksi Kecepatan Quartararo Bersama Honda di Tes Valencia.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/14/38/3259753/fabio_quartararo-thTn_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-14T04:13:31.000Z"
+    },
+    {
+      "id": "0b4427d776",
+      "title": "2 Pebulu Tangkis Tunggal Putra Indonesia yang Kalah di Final BWF World Tour Finals, Nomor 1 Alwi Farhan!",
+      "description": "Berikut 2 pebulu tangkis tunggal putra Indonesia yang tumbang di final BWF World Tour Finals.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/14/40/3259736/alwi_farhan_siap_tempur_di_semifinal_kumamoto_masters_2026_pbsi-aFVe_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-14T02:56:21.000Z"
+    },
+    {
+      "id": "2a21b778cc",
+      "title": "Aston Martin Putus Kontrak Sponsor yang Pasok Drone untuk Militer Israel",
+      "description": "Perusahaan tersebut dikabarkan telah menandatangani kesepakatan dengan Aston Martin untuk tiga musim ke depan.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/14/37/3259734/aston_martin-yCMS_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-14T02:48:53.000Z"
+    },
+    {
+      "id": "e05e69d0b7",
+      "title": "Beda Generasi, 2 Nama Kompak Jagokan Persija Juara Super League 2026-2027",
+      "description": "Syayid dan Ismed Sofyan berharap Persija Jakarta juara Super League 2026-2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/14/43/3259708/ismed_sofyan_dia_syadid_harap_persija_juara_super_league_2026_2027_okezone-MrG3_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-13T23:24:12.000Z"
+    },
+    {
+      "id": "051e7b5920",
+      "title": "Erick Thohir Minta Perbakin Tak Cuma Kejar Medali, Industri Olahraga Jadi Sorotan!",
+      "description": "Erick Thohir meminta PB Perbaikin tak hanya mengejar prestasi tapi juga industri olahraga.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/13/43/3259639/erick_thohir_minta_pb_perbakin_sukses_secara_prestasi_dan_industri_pb_perbakin-VnYL_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-13T17:05:15.000Z"
+    },
+    {
+      "id": "3df427497c",
+      "title": "Risto Vidakovic pertahankan komposisi pemain PSIM saat hadapi Arema FC",
+      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic memastikan tidak akan melakukan banyak perombakan pada komposisi ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/06/212616.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-13T16:16:19.000Z"
+    },
+    {
+      "id": "0d3cab3b4f",
+      "title": "Carlos Pena waspadai soliditas baru Bhayangkara Lampung FC",
+      "description": "Pelatih Persita Tangerang Carlos Pena mewaspadai perubahan sistem dan gaya permainan Bhayangkara Presisi Lampung FC ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/02/08/semen-padang-fc-kalahkan-persita-2724754.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-13T15:44:43.000Z"
+    },
     {
       "id": "ea541d560d",
       "title": "Persib tanpa Sandy Walsh dan Mariano Peralta saat jamu PSS Sleman",
@@ -29,7 +101,7 @@
       "id": "f79821ae10",
       "title": "Borneo menang dramatis 1-0 atas Persebaya",
       "description": "Borneo FC Samarinda memetik kemenangan dramatis 1-0 atas Persebaya Surabaya pada laga Super League di Stadion Segiri, ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG_7077.jpeg",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/Borneo-FC-kalahkan-Persebaya-1-0-131226-AP-3.jpg",
       "category": "sepakbola",
       "ts": "2026-12-13T14:46:17.000Z"
     },
@@ -408,78 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG-20261212-WA0000_1.jpg",
       "category": "sepakbola",
       "ts": "2026-12-11T17:15:51.000Z"
-    },
-    {
-      "id": "bf2233683f",
-      "title": "Luruskan Isu Miring, Rafael Nadal Bantah Ragukan Novak Djokovic Raih Gelar Grand Slam Ke-25",
-      "description": "Rafael Nadal Bantah Sebut Novak Djokovic Gagal Raih Gelar Grand Slam Ke-25",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/11/40/3259279/novak_djokovic-QN31_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-11T17:01:42.000Z"
-    },
-    {
-      "id": "4e60389474",
-      "title": "Michael persoalkan keabsahan KLB FFI, Komite Pemilihan buka suara",
-      "description": "Komite Pemilihan Federasi Futsal Indonesia (FFI) menanggapi pernyataan Michael Sianipar yang mempertanyakan keabsahan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/25/e85f51ed-24b0-483a-90be-d4f9e18896fc.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-11T16:51:14.000Z"
-    },
-    {
-      "id": "109280a648",
-      "title": "PSMS Medan sukses dulang tiga poin di kandang Persikad",
-      "description": "PSMS Medan sukses membawa tiga poin di kandang Persikad Depok setelah meraih kemenangan meyakinkan 3-1 pada pekan ke-13 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/11/1000670382.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-11T15:21:22.000Z"
-    },
-    {
-      "id": "74182c6e7f",
-      "title": "Alwi buktikan kapasitas usai taklukkan unggulan pertama di Hangzhou",
-      "description": "Tunggal putra Indonesia Alwi Farhan membuktikan dirinya mampu bersaing di jajaran pemain elite dunia setelah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/14/IMG_2705.jpeg",
-      "category": "bulutangkis",
-      "ts": "2026-12-11T15:03:15.000Z"
-    },
-    {
-      "id": "931a9da863",
-      "title": "Demi Tiket Olimpiade LA 2028, PBSI Siapkan Program Khusus untuk Zaki Ubaidillah",
-      "description": "PBSI Siapkan Program Akselerasi Khusus untuk Antar Ubed Tembus 16 Besar Dunia Menuju Olimpiade LA 2028.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/11/40/3259356/moh_zaki_ubaidillah-9KVv_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-11T14:30:46.000Z"
-    },
-    {
-      "id": "d582d5994c",
-      "title": "Timnas Futsal Putri U16 menang 3-2 atas Filipina",
-      "description": "Timnas Futsal Putri U16 Indonesia mengawali kiprahnya di ASEAN U16 Girls&rsquo; Futsal Championship 2026 dengan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/11/1000097822.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-11T13:57:14.000Z"
-    },
-    {
-      "id": "7c5e3d1da2",
-      "title": "Rizky Ridho berharap Persija terus jaga rekor sempurna di kandang",
-      "description": "Kapten Persija Jakarta Rizky Ridho berharap timnya terus menjaga rekor sempurna di kandang saat timnya akan menghadapi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/11/IMG-20261211-WA0015.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-11T13:51:52.000Z"
-    },
-    {
-      "id": "7e637be4b7",
-      "title": "Shin Tae-yong tekankan Persija tak boleh lengah hadapi Bali United",
-      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong menekankan timnya tidak boleh lengah saat menghadapi Bali United dalam ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG-20261211-WA0018.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-11T13:49:42.000Z"
-    },
-    {
-      "id": "02af39f062",
-      "title": "Marselino Ferdinan direncanakan debut pada babak 12 besar I.League Cup",
-      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong mengungkapkan dirinya berencana memberikan debut untuk Marselino Ferdinan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/07/22/Foto-Terbaik-2024-Timnas-Indonesia-melawan-Arab-Saudi-19112024-aaa-13.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-11T13:08:31.000Z"
     }
   ]
 }
