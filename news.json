@@ -1,11 +1,67 @@
 {
-  "updatedAt": "2026-12-16T13:09:30.509Z",
+  "updatedAt": "2026-12-16T22:01:38.856Z",
   "articles": [
+    {
+      "id": "6d328222b5",
+      "title": "Kerap Nyerang Duluan, Valentino Rossi Diyakini Terobsesi dengan Marc Marquez",
+      "description": "Valentino Rossi dituduh terobsesi dengan Marc Marquez dalam hal negatif.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260233/valentino_rossi_dituduh_terobsesi_dengan_marc_marquez_dalam_hal_negatif-q8U5_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-16T21:15:53.000Z"
+    },
+    {
+      "id": "1e627997ab",
+      "title": "Menpora Erick Thohir Harap Bilal Hasan Promosikan Pencak Silat di UFC",
+      "description": "Menpora RI, Erick Thohir, menerima kunjungan atlet UFC, Bilal Hasan, di Jakarta, Selasa 15 Desember 2026.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/16/43/3260231/bilal_hasan-J0Wc_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-16T20:12:04.000Z"
+    },
+    {
+      "id": "2249e7983f",
+      "title": "Marc Marquez Pembalap Terbaik dalam Sejarah tapi Valentino Rossi Ikonik",
+      "description": "Marc Marquez dan Valentino Rossi adalah sosok yang mirip tetapi berbeda dalam banyak hal.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260229/marc_marquez_dan_valentino_rossi_adalah_sosok_yang_mirip_tetapi_berbeda_dalam_banyak_hal-Ndi1_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-16T18:08:04.000Z"
+    },
+    {
+      "id": "1ed0a719fa",
+      "title": "Nasib Veda Ega Pratama dan Mario Aji Ditentukan Januari 2027!",
+      "description": "Nasib Veda Ega Pratama dan Mario Suryo Aji baru bisa ditentukan Januari 2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260228/nasib_veda_ega_pratama_dan_mario_suryo_aji_baru_bisa_ditentukan_januari_2027-TeGZ_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-16T17:04:02.000Z"
+    },
+    {
+      "id": "1d081a7c55",
+      "title": "Bos Ducati Pastikan Marc Marquez Tak Kena Penalti Kontrak meski Mendadak Pensiun",
+      "description": "Ducati memastikan Marc Marquez tidak kena penalti kontrak meski mendadak pensiun!",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260352/ducati_memastikan_marc_marquez_tidak_kena_penalti_kontrak_meski_mendadak_pensiun-pxJ3_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-16T15:10:22.000Z"
+    },
+    {
+      "id": "9c5f7c0737",
+      "title": "240 Pemain Gairahkan Bulu Tangkis di Jakarta Barat",
+      "description": "Sebanyak 240 pemain menunjukkan antusiasme luar biasa.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/16/40/3260350/sebanyak_240_pemain_menunjukkan_antusiasme_luar_biasa-6duI_large.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-16T14:27:04.000Z"
+    },
+    {
+      "id": "be87c820ef",
+      "title": "Persija incar dua kemenangan tandang tutup Desember dengan sempurna",
+      "description": "Pelatih Persija Jakarta Shin Tae-yong mengincar dua kemenangan pada laga tantang yang akan dihadapi timnya untuk ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/16/persija-jakarta-menang-atas-madura-united-2931515.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-16T13:17:14.000Z"
+    },
     {
       "id": "05c7a6e032",
       "title": "Shin sebut Persija lewati masa sulit usai kalahkan Madura United",
       "description": "Pelatih Persija Jakarta Shin Tae-yong mengatakan tim asuhannya berhasil melewati masa-masa sulit setelah mengalahkan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/16/persija-jakarta-menang-atas-madura-united-2931518.jpg",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/16/persija-jakarta-menang-atas-madura-united-2931503.jpg",
       "category": "sepakbola",
       "ts": "2026-12-16T12:51:31.000Z"
     },
@@ -424,62 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/13/dewa-united-kalahkan-garudayaksa-fc-2929747.jpg",
       "category": "sepakbola",
       "ts": "2026-12-14T20:21:31.000Z"
-    },
-    {
-      "id": "c98a47f39f",
-      "title": "Kisah Brian Uriarte, Rival Veda Ega Pratama yang Diundang Valentino Rossi Ikut Balapan di Tavullia",
-      "description": "Brian Uriarte diundang Valentino Rossi untuk ikut balapan 100 km of Champions di Tavullia!",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/14/38/3259815/brian_uriarte_diundang_valentino_rossi_untuk_ikut_balapan_100_km_of_champions_di_tavullia-kqMl_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-14T20:17:38.000Z"
-    },
-    {
-      "id": "355525455f",
-      "title": "Bhayangkara harus lebih efektif lagi selesaikan peluang gol",
-      "description": "Pelatih Bhayangkara FC Oscar Bruzon menyatakan timnya masih memiliki pekerjaan rumah meningkatkan efektivitas ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/21/1001384559.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-14T20:08:35.000Z"
-    },
-    {
-      "id": "bb9b80ae67",
-      "title": "Persita isyaratkan rekrut pemain baru pada paruh musim",
-      "description": "Pelatih Persita Tangerang Carlos Pena menyatakan timnya bisa saja mendatangkan pemain baru pada bursa transfer paruh ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/08/27/IMG-20260827-WA0004_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-14T19:56:03.000Z"
-    },
-    {
-      "id": "22f77a817a",
-      "title": "Valentino Rossi Komentari Perubahan Format Pekan Balapan MotoGP 2027: Membebani Pembalap!",
-      "description": "Valentino Rossi mengomentari perubahan format pekan balapan MotoGP 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/14/38/3259813/valentino_rossi_mengomentari_perubahan_format_pekan_balapan_motogp_2027-72F4_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-14T18:14:03.000Z"
-    },
-    {
-      "id": "d90ff43500",
-      "title": "Hiroshi Aoyama Sebut Veda Ega Pratama hingga Mario Aji, Kode untuk 2027?",
-      "description": "Hiroshi Aoyama menyebut nama Veda Ega Pratama dan Mario Suryo Aji dalam unggahan di akun Instagram.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/14/38/3259811/hiroshi_aoyama_menyebut_nama_veda_ega_pratama_dan_mario_suryo_aji_dalam_unggahan_di_akun_instagram-aiWo_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-14T17:10:37.000Z"
-    },
-    {
-      "id": "eec9990172",
-      "title": "Osmar Loss sesumbar Dewa United dibangun untuk juara",
-      "description": "Pelatih Dewa United Banten FC Osmar Loss bersesumbar timnya dibangun dengan target besar memuncaki klasemen untuk ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/25/1001580070.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-14T16:59:08.000Z"
-    },
-    {
-      "id": "0906a5fcae",
-      "title": "Penutupan Campus League 2026 Diwarnai Perayaan Prestasi Mahasiswa",
-      "description": "JAKARTA -amp;nbsp;Universitas Pelita Harapan (UPH) menutup rangkaian Campus League Season 1 2026 melalui Closing Ceremony di Kampus Utama UPH, Lippo Village, Karawaci, Tangerang, Banten, Jumat (11/12/2026). Acara tersebut sekaligus menjadi ajang pemberian apresiasi kepada perguruan tinggi peraih gelar Grand Champion Campus League 2026. Perayaan penutupan semakin meriah dengan penampilan HIVI!, Art Band, dan Spirit Dance Company (SDC). amp;nbsp; Selama enam hari penyelenggaraan sejak 6 Desember 2026, UniGames 2026 mempertemukan mahasiswa dari berbagai perguruan tinggi dalam tujuh cabang olahraga, yakni sepak bola putri, biliar, taekwondo, jujitsu, wushu, Shorinji Kempo, dan equestrian. Selain menjadi ajang kompetisi, kegiatan ini juga mendorong kolaborasi dan sportivitas antarmahasiswa. amp;nbsp; Dalam kompetisi tersebut, student-athlete UPH berhasil meraih sejumlah prestasi. Gilberto Farelino Totomone, mahasiswa Psikologi angkatan 2024, meraih medali emas cabang Shorinji Kempo kategori Embu Tandoku Kyu 2/Kyu 1 Putra. Medali perak diraih Joceline Candra Kanti Tara, mahasiswa Biologi angkatan 2023, pada cabang Wushu kategori Taolu Putri. amp;nbsp; UPH juga memperoleh tiga medali perunggu. Christian Ernel Dicto Tamawiwy Taarape dari Program Studi Kedokteran meraih medali pada cabang Wushu kategori Sanda. Irenne Novarianty Syeba Dopongtonung dari Program Studi Keperawatan meraih medali pada cabang Shorinji Kempo kategori Embu Tandoku Kyu 4/Kyu 3 Putri. Sementara itu, Nabila Alsipa dari PJJ Ilmu Komunikasi meraih medali pada cabang Equestrian kategori Dressage. amp;nbsp; Prestasi lainnya datang dari tim basket putra UPH Eagles yang meraih medali emas pada Campus League Basketball Regional Jakarta 2026. Tim putri UPH Eagles atau Eagirls meraih medali perak di babak regional dan medali perunggu pada babak The Nationals. Adapun tim futsal putra UPH menempati posisi runner-up Grup B Campus League Futsal Regional Jabodetabek. amp;nbsp; Associate Vice President of Student Development, Alumni, and Corporate Relations UPH Dr. Andry M. Panjaitan mengapresiasi seluruh mahasiswa yang telah berpartisipasi dan membawa nama universitas. Menurutnya, prestasi olahraga tidak hanya diukur dari medali, tetapi juga dari semangat belajar, disiplin, kerja keras, dan kemauan untuk terus berkembang. amp;nbsp; Salah satu peraih medali emas, Gilberto Farelino Totomone, menyampaikan rasa syukur atas kesempatan dan dukungan UPH selama mengikuti kompetisi. Ia berharap dapat terus mengembangkan kemampuan dan meraih prestasi pada ajang berikutnya. amp;nbsp; Selain kompetisi, rangkaian penutupan UniGames 2026 juga diisi jamuan makan malam bersama perwakilan federasi olahraga dan pimpinan perguruan tinggi. Pertemuan yang digelar bersama Campus League tersebut menjadi ruang untuk memperkuat komunikasi, bertukar gagasan, serta menjajaki kolaborasi dalam pengembangan olahraga di lingkungan perguruan tinggi. amp;nbsp; Melalui UniGames 2026, UPH menegaskan komitmennya mendukung pengembangan mahasiswa secara holistis. Olahraga diharapkan menjadi ruang bagi mahasiswa untuk mengasah potensi, membangun karakter, serta mengembangkan disiplin, integritas, kerja sama, dan sportivitas.",
-      "media": "https://a.okezone.com/okz/400/photos/2026/12/14/106712/467489_medium.jpg",
-      "category": "basket",
-      "ts": "2026-12-14T16:46:21.000Z"
     }
   ]
 }
