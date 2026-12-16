@@ -1,6 +1,246 @@
 {
-  "updatedAt": "2026-12-15T04:27:26.890Z",
+  "updatedAt": "2026-12-16T01:52:34.915Z",
   "articles": [
+    {
+      "id": "69589fcb4f",
+      "title": "Bikin Bangga! Jakarta Bhayangkara Presisi Gasak Al Ahly 3-2 di FIVB Mens Volleyball Club World Championships 2026",
+      "description": "Debut Manis di Pentas Dunia! Jakarta Bhayangkara Presisi Tumbangkan Al Ahly dalam Laga Dramatis Lima Set.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/16/43/3260150/jakarta_bhayangkara_presisi-Huj6_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-16T01:16:27.000Z"
+    },
+    {
+      "id": "19b60d97f1",
+      "title": "NOC Indonesia Hadirkan NFAR untuk Serap Aspirasi Atlet",
+      "description": "",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/16/43/3260142/noc_indonesia_hadirkan_nfar-nCr7_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-16T00:32:36.000Z"
+    },
+    {
+      "id": "c62be19dd7",
+      "title": "Kisah Lucu Marc Marquez, Baru Punya SIM C Setelah Jadi Juara Dunia MotoGP!",
+      "description": "Kisah lucu dialami Marc Marquez yang baru punya SIM C setelah jadi juara dunia MotoGP!",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260017/kisah_lucu_dialami_marc_marquez_yang_baru_punya_sim_c_setelah_jadi_juara_dunia_motogp-cyQr_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-15T21:45:35.000Z"
+    },
+    {
+      "id": "5257b347b9",
+      "title": "Valentino Rossi Akui Kaget Dengar Marc Marquez Pensiun, Singgung soal Cedera",
+      "description": "Valentino Rossi mengaku kaget mendengar Marc Marquez pensiun.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260063/valentino_rossi_mengaku_kaget_mendengar_marc_marquez_pensiun-3HiJ_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-15T20:21:34.000Z"
+    },
+    {
+      "id": "fcc0ad1287",
+      "title": "Profil Wang Zhiyi, Atlet Tunggal Putri China yang Juara BWF World Tour Finals 2026",
+      "description": "Simak profil Wang Zhiyi yang berhasil juara BWF World Tour Finals 2026 di sektor tunggal putri.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/40/3260013/simak_profil_wang_zhiyi_yang_berhasil_juara_bwf_world_tour_finals_2026_di_sektor_tunggal_putri-N8SV_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-15T18:21:40.000Z"
+    },
+    {
+      "id": "cb701da48f",
+      "title": "Yunus ajak klub-klub selesaikan persoalan kompetisi secara internal",
+      "description": "Komisaris Utama I.League Yunus Nusi mengajak seluruh klub peserta kompetisi termasuk Persib Bandung untuk bersama-sama ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/07/1061521e-8e8e-4e92-8b5b-fcd7ab918f69.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T17:35:39.000Z"
+    },
+    {
+      "id": "2a0aabc454",
+      "title": "I.League pastikan hadiah juara Persib telah dibayarkan sebelum somasi",
+      "description": "Operator kompetisi I.League menegaskan bahwa pembayaran uang hadiah juara kepada Persib Bandung telah direalisasikan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/05/23/persib-bandung-juara-bri-super-league-2026-2793335.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T17:32:58.000Z"
+    },
+    {
+      "id": "c33bfc0514",
+      "title": "Sesal Johann Zarco Tak Pernah Jadi Rekan Setim Marc Marquez",
+      "description": "Johann Zarco menyesal tak pernah jadi rekan setim Marc Marquez.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260026/johann_zarco_menyesal_tak_pernah_jadi_rekan_setim_marc_marquez-EOQd_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-15T17:07:13.000Z"
+    },
+    {
+      "id": "85840ead9d",
+      "title": "Claudio Schermi Ingin Bawa Kejuaraan Dunia Perahu Naga ke Indonesia",
+      "description": "IDBF ingin membawa Kejuaraan Dunia Perahu Naga ke Indonesia.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260121/idbf_ingin_membawa_kejuaraan_dunia_perahu_naga_ke_indonesia-1WDP_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-15T15:10:22.000Z"
+    },
+    {
+      "id": "925930c46d",
+      "title": "Jaya Raya Satria sapu bersih laga pembuka Kejurnas PBSI 2026",
+      "description": "Tim Jaya Raya Satria menang 5-0 atas Pancing Sembada Sleman pada laga pembuka Grup A nomor beregu dewasa campuran ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/1001362843.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-15T14:44:56.000Z"
+    },
+    {
+      "id": "be7a09a88e",
+      "title": "Jordi Amat tegaskan siap membantu Persija juara musim ini",
+      "description": "Pemain Persija Jakarta Jordi Amat menegaskan komitmennya untuk membantu Macan Kemayoran meraih gelar juara pada musim ...",
+      "media": "https://img.antaranews.com/cache/800x533/2025/12/29/persija-jakarta-kalahkan-bhayangkara-presisi-2697964.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T13:35:20.000Z"
+    },
+    {
+      "id": "8d79d1192d",
+      "title": "Shin Tae-yong tak ingin paksakan Marselino untuk segera bermain",
+      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong menegaskan tak ingin memaksakan Marselino Ferdinan untuk segera bermain ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0007_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T13:26:50.000Z"
+    },
+    {
+      "id": "8df3bccd4a",
+      "title": "Jordi Amat tak ingin kondisi rumput JIS ganggu fokus Persija",
+      "description": "Pemain Persija Jakarta Jordi Amat tidak ingin kondisi rumput lapangan Jakarta International Stadium (JIS), Jakarta ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0006_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T13:21:47.000Z"
+    },
+    {
+      "id": "f45b13f1b1",
+      "title": "Menpora Erick Thohir Sampaikan Perkembangan soal Penambahan Cabor SEA Games 2027",
+      "description": "Erick Thohir menyampaikan perkembangan soal penambahan cabang olahraga di SEA Games 2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260110/erick_thohir_menyampaikan_perkembangan_soal_penambahan_cabang_olahraga_di_sea_games_2027-jUSr_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-15T13:08:18.000Z"
+    },
+    {
+      "id": "b40ae3c69e",
+      "title": "Shin Tae-yong akui Fabio Calonego tengah alami masa sulit di Persija",
+      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong mengakui bahwa Fabio Calonego tengah mengalami masa sulit pada musim ini, ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0005_2.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T11:34:42.000Z"
+    },
+    {
+      "id": "08f5398408",
+      "title": "Persija bertekad lanjutkan momentum positif kontra Madura United",
+      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong mengatakan timnya bertekad meraih kemenangan kontra Madura United pada ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0003_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T11:28:28.000Z"
+    },
+    {
+      "id": "e6cbbebb98",
+      "title": "Indonesia Jadi Tuan Rumah WEC 2026, Momentum Tampilkan Potensi Esports Global",
+      "description": "Kesempatan menjadi tuan rumah WEC 2026 menjadi momentum Indonesia menampilkan potensi Esports global.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260082/kesempatan_menjadi_tuan_rumah_wec_2026_menjadi_momentum_indonesia_menampilkan_potensi_esports_global-S3oV_large.jpeg",
+      "category": "lainnya",
+      "ts": "2026-12-15T11:05:08.000Z"
+    },
+    {
+      "id": "c0d67a228f",
+      "title": "Misi Besar Petarung Bilal Hasan: Bawa Gelar UFC ke Indonesia!",
+      "description": "Bilal Hasan berambisi membawa gelar UFC ke Indonesia pada 2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260072/bilal_hasan_ingin_bawa_gelar_ufc_ke_indonesia_pada_2027_okezone-WYaT_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-15T10:11:18.000Z"
+    },
+    {
+      "id": "a9047cbed9",
+      "title": "Update Ranking BWF Terbaru: Anders Antonsen Posisi 1 Dunia, Alwi Farhan Melesat 3 Anak Tangga!",
+      "description": "Anders Antonsen resmi menempati peringkat 1 dunia nomor tunggal putra pada hari ini, Selasa (15/12/2026).",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/40/3260069/alwi_farhan_bangga_menembus_peringkat_10_dunia_okezone-Flnu_large.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-15T09:58:39.000Z"
+    },
+    {
+      "id": "461ed4350a",
+      "title": "Indonesia Berpotensi Punya 2 Pembalap di Moto2 2028, Veda Ega Pratama?",
+      "description": "Indonesia berpotensi punya dua pembalap di Moto2 2028.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260067/indonesia_berpotensi_punya_dua_pembalap_di_moto2_2028-N7VW_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-15T09:37:09.000Z"
+    },
+    {
+      "id": "33099f7cfa",
+      "title": "Madura United mengincar kemenangan saat lawan Persija di JIS",
+      "description": "Pelatih kepala Madura United Ze Gomes mengincar kemenangan saat melakoni laga tandang melawan Persija Jakarta pada laga ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/Isenmulang-Kalteng-FC-menang-atas-Madura-United-121226-6.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T08:19:36.000Z"
+    },
+    {
+      "id": "9c8a393d56",
+      "title": "PSIM lakukan perubahan pada posisi manajer tim utama",
+      "description": "Manajemen PSIM Jogja resmi mengumumkan perubahan pada posisi manajer tim utama dari Iksan Mahar kepada Tegar Diokta ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-7a.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T08:13:04.000Z"
+    },
+    {
+      "id": "7d340914d2",
+      "title": "Igor Tolic ungkap sebab Persib kebobolan 2 gol di akhir babak pertama",
+      "description": "Pelatih kepala Persib Bandung Igor Tolic mengungkapkan sebab timnya kebobolan dua gol pada akhir babak pertama dalam ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/persib-bandung-kalahkan-pss-sleman-2930483.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T08:09:54.000Z"
+    },
+    {
+      "id": "9873b5b115",
+      "title": "Tak kunjung raih kemenangan, Persijap Jepara tidak akan menyerah",
+      "description": "Pelatih Persijap Jepara Juan Cortes menegaskan timnya masih tidak akan menyerah meski kini belum meraih satu pun ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/persik-kediri-menang-atas-persijap-jepara-2930487.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T08:06:12.000Z"
+    },
+    {
+      "id": "c18ea332e3",
+      "title": "4 Pembalap Top yang Tidak Masuk Line Up MotoGP 2027, Nomor 1 Runner-up MotoGP 2020!",
+      "description": "Berikut 4 pembalap top yang tidak masuk line up MotoGP 2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260032/maverick_vinales_absen_di_motogp_2027_maverick12official-j49s_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-15T07:46:06.000Z"
+    },
+    {
+      "id": "4bf6f9f809",
+      "title": "Petik dua kemenangan beruntun, pelatih PSIM puji kerja keras pemain",
+      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic memuji kerja keras pemainnya setelah memetik dua kemenangan beruntun di ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-3.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T06:37:58.000Z"
+    },
+    {
+      "id": "7b21299f43",
+      "title": "Pelatih Bhayangkara sebut skor 1-1 lawan Persita hasil yang adil",
+      "description": "Pelatih kepala Bhayangkara Lampung FC Oscar Bruzon menyebut skor 1-1 melawan Persita Tangerang pada laga pekan ke-14 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/Persita-Tangerang-imbang-melawan-Bhayangkara-Lampung-FC-141226-Fhs-5.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T06:34:09.000Z"
+    },
+    {
+      "id": "c631defe45",
+      "title": "Kim Jeffrey akui bahagia pulang ke Bandung dan doakan Persib juara",
+      "description": "Gelandang PSS Sleman Kim Jeffrey Kurniawan mengaku bahagia dapat kembali bermain di Kota Kembang serta mendoakan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2024/08/12/1001182093.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T06:30:16.000Z"
+    },
+    {
+      "id": "f38908fe34",
+      "title": "Dion Markx ungkap suka cita cetak gol debut di Liga Indonesia",
+      "description": "Bek muda Dion Markx mengungkapkan suka cita mencetak gol debut di Liga Indonesia ketika Persita Tangerang ditahan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/01/1001348619_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-15T06:23:45.000Z"
+    },
+    {
+      "id": "590f8fbe29",
+      "title": "Jadi Tuan Rumah Ke-18 IESF World Esports Championship, Indonesia Bidik Juara Umum WEC26 di Banten",
+      "description": "Jadi Tuan Rumah ke-18 IESF World Esports Championship, Indonesia Bidik Juara Umum WEC26 di Banten",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260003/iesf_world_esports_championship_2026-cKts_large.jpg",
+      "category": "lainnya",
+      "ts": "2026-12-15T05:55:42.000Z"
+    },
     {
       "id": "4dfe739371",
       "title": "Penyebab sang Ayah Meminta Valentino Rossi Harus Berdamai dengan Marc Marquez",
@@ -240,246 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/14/43/3259708/ismed_sofyan_dia_syadid_harap_persija_juara_super_league_2026_2027_okezone-MrG3_large.jpg",
       "category": "lainnya",
       "ts": "2026-12-13T23:24:12.000Z"
-    },
-    {
-      "id": "051e7b5920",
-      "title": "Erick Thohir Minta Perbakin Tak Cuma Kejar Medali, Industri Olahraga Jadi Sorotan!",
-      "description": "Erick Thohir meminta PB Perbaikin tak hanya mengejar prestasi tapi juga industri olahraga.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/43/3259639/erick_thohir_minta_pb_perbakin_sukses_secara_prestasi_dan_industri_pb_perbakin-VnYL_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-13T17:05:15.000Z"
-    },
-    {
-      "id": "3df427497c",
-      "title": "Risto Vidakovic pertahankan komposisi pemain PSIM saat hadapi Arema FC",
-      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic memastikan tidak akan melakukan banyak perombakan pada komposisi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/06/212616.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-13T16:16:19.000Z"
-    },
-    {
-      "id": "0d3cab3b4f",
-      "title": "Carlos Pena waspadai soliditas baru Bhayangkara Lampung FC",
-      "description": "Pelatih Persita Tangerang Carlos Pena mewaspadai perubahan sistem dan gaya permainan Bhayangkara Presisi Lampung FC ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/02/08/semen-padang-fc-kalahkan-persita-2724754.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-13T15:44:43.000Z"
-    },
-    {
-      "id": "ea541d560d",
-      "title": "Persib tanpa Sandy Walsh dan Mariano Peralta saat jamu PSS Sleman",
-      "description": "Pelatih Persib Bandung Igor Tolic memastikan Sandy Walsh dan Mariano Peralta harus absen saat menjamu PS Sleman pada ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/06/persib-bandung-kalahkan-persebaya-surabaya-2923579.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-13T15:10:40.000Z"
-    },
-    {
-      "id": "d434705f3e",
-      "title": "Presiden IESF Akui Indonesia Istimewa! 400 Atlet dari 98 Negara Siap Ramaikan WEC 2026",
-      "description": "Presiden IESF mendukung penuh Indonesia sebagai tuan rumah World Esports Championship 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/43/3259706/presiden_international_esports_federation_vlad_marinescu_mengakui_indonesia_memiliki_tempat_istimewa_bagi_komunitas_esports_dunia_okezone-HwmQ_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-13T15:06:38.000Z"
-    },
-    {
-      "id": "3eb7368c7c",
-      "title": "Dewa United pesta enam gol ke gawang Garudayaksa",
-      "description": "Dewa United berpesta enam gol tanpa balas ke gawang tuan rumah Garudayaksa FC pada laga Super League di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/dewa-united-kalahkan-garudayaksa-fc-2929747.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-13T15:04:55.000Z"
-    },
-    {
-      "id": "f79821ae10",
-      "title": "Borneo menang dramatis 1-0 atas Persebaya",
-      "description": "Borneo FC Samarinda memetik kemenangan dramatis 1-0 atas Persebaya Surabaya pada laga Super League di Stadion Segiri, ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/Borneo-FC-kalahkan-Persebaya-1-0-131226-AP-3.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-13T14:46:17.000Z"
-    },
-    {
-      "id": "149db25305",
-      "title": "Indonesia akhiri AFF Futsal Putri U19 di peringkat kedua",
-      "description": "Timnas Futsal Putri U19 Indonesia mengakhiri Piala AFF Futsal Putri U19 2026 di peringkat kedua setelah dikalahkan 4-1 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/Futsal.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-13T14:14:02.000Z"
-    },
-    {
-      "id": "5a2e3f16c3",
-      "title": "Penyebab Alwi Farhan Kalah dari Anders Antonsen di Final BWF World Tour Finals 2026",
-      "description": "Alwi Farhan tumbang 9-21 dan 9-21 dari Anders Antonsen di Final BWF World Tour Finals 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/40/3259697/alwi_farhan_lolos_ke_16_besar_korea_open_2026_inabadminton-BSAX_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-13T13:41:48.000Z"
-    },
-    {
-      "id": "5569926054",
-      "title": "Alwi Farhan runner up BWF World Tour Finals 2026",
-      "description": "Pebulu tangkis tunggal putra Indonesia Alwi Farhan menempati peringkat kedua BWF World Tour Finals 2026 setelah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/Ali-Farhan.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-13T12:41:40.000Z"
-    },
-    {
-      "id": "3267f1a4cc",
-      "title": "Indonesia peringkat kedua Piala AFF Futsal Putri U16",
-      "description": "Timnas futsal putri Indonesia menempati peringkat kedua Piala AFF Futsal Putri U16 2026 setelah takluk 1-3 kepada ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/12/25/Timnas-futsal-Indonesia-melawan-Latvia-210925-Ada-5.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-13T11:38:36.000Z"
-    },
-    {
-      "id": "bfe6ff3e99",
-      "title": "1.641 Peserta dari Lima Kabupaten Ramaikan Athletics Challenge Seri 2 2026",
-      "description": "",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/43/3259667/ribuan_peserta_dari_lima_kabupaten_ramaikan_athletics_challenge_seri_2_2026-NPTo_large.jpeg",
-      "category": "lainnya",
-      "ts": "2026-12-13T09:17:09.000Z"
-    },
-    {
-      "id": "522038a196",
-      "title": "Janice Tjen Mendunia, Menpora Siapkan Langkah Perkuat Tenis Indonesia!",
-      "description": "Janice Tjen menjadi salah satu alasan Menpora Erick Thohir ingin bangkitka prestasi tenis Indonesia.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/40/3259664/janice_tjen_harumkan_nama_indonesia_di_dunia_tenis_internasional_janicetjen-0VTt_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-13T09:08:22.000Z"
-    },
-    {
-      "id": "b0487e1af2",
-      "title": "Profil Soh Wooi Yik, Juara Dunia Bulu Tangkis 2022 Malaysia yang Putuskan Pensiun di Usia 28 Tahun",
-      "description": "Berikut profil Soh Wooi Yik, pebulu tangkis asal Malaysia yang memutuskan pensiun di usia 28 tahun.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/40/3259648/pebulu_tangkis_malaysia_soh_wooi_yik_pensiun_di_usia_28_tahun_sohwooiyik-bNQP_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-13T07:51:38.000Z"
-    },
-    {
-      "id": "505beee36a",
-      "title": "Lawan Anders Antonsen di Final BWF World Tour Finals 2026, Alwi Farhan: Rp5 Miliar Bikin Semangat!",
-      "description": "Alwi Farhan siap menampilkan permainan terbaik di final BWF World Tour Finals 2026 melawan Anders Antonsen.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/40/3259611/alwi_farhan_raup_rp5_miliar_jika_juara_bwf_world_tour_finals_2026_pbsi-6eIH_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-13T04:34:00.000Z"
-    },
-    {
-      "id": "3fc7ab137c",
-      "title": "Jadwal Final BWF World Tour Finals 2026 Hari Ini: Alwi Farhan Siap Juara!",
-      "description": "Berikut jadwal final BWF World Tour Finals 2026 yang berlangsung di Hangzhou, China, Minggu (13/12/2026).",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/40/3259599/alwi_farhan_siap_juara_bwf_world_tour_finals_2026_pbsi-gKBU_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-13T03:30:39.000Z"
-    },
-    {
-      "id": "27926890e6",
-      "title": "Lawan Petenis Thailand di Jakarta, Janice Tjen Raih Kemenangan!",
-      "description": "Petenis kebanggaan Indonesia, Janice Tjen, menghadapi wakil Thailand Mananchaya Sawangkaew dalam laga ekshibisi di Jakarta.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/13/40/3259595/janice_tjen_menantang_mananchaya_sawangkaew_di_laga_ekshibisi_humas_janice_tjen_live_game_set_celebrate-ryUC_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-13T03:00:00.000Z"
-    },
-    {
-      "id": "d30a76779e",
-      "title": "Alwi bersua Andres Antonsen di babak final BWF World Tour Finals 2026",
-      "description": "Pebulu tangkis tunggal putra Indonesia Alwi Farhan akan bersua tunggal Denmark Andres Antonsen di babak final BWF World ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG-20261212-WA0170.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-12T22:03:27.000Z"
-    },
-    {
-      "id": "f7570a2e4e",
-      "title": "Meski terhenti di semifinal, Tiwi/Fadia sebut hasil ini modal berharga",
-      "description": "Meski terhenti di babak semifinal BWF World Tour Finals 2026, ganda putri Indonesia Amallia Cahaya Pratiwi/Siti Fadia ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG-20261212-WA0159.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-12T21:38:19.000Z"
-    },
-    {
-      "id": "5e7e5013db",
-      "title": "Kisah Haru Veda Ega Pratama, Latihan di Pasar Sapi Jelang Hadapi Moto3 2027",
-      "description": "Simak kisah haru Veda Ega Pratama latihan di Pasar Sapi jelang hadapi Moto3 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/12/38/3259491/simak_kisah_haru_veda_ega_pratama_latihan_di_pasar_sapi_jelang_hadapi_moto3_2027-7kNW_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-12T20:25:13.000Z"
-    },
-    {
-      "id": "b6f4e505e4",
-      "title": "Persija belum berencana untuk melengkapi kuota pemain asing",
-      "description": "Pelatih Kepala Persija Jakarta Shin Tae-yong mengatakan belum berencana dan masih akan mempertimbangkan dengan matang ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG-20261213-WA0001.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-12T18:46:15.000Z"
-    },
-    {
-      "id": "9498df71ae",
-      "title": "Modal 4 Emas SEA Games 2025, Judo Indonesia Bidik Prestasi di Olimpiade 2028",
-      "description": "Modal empat medali emas di SEA Games 2025 bikin PB PJSI berani membidik prestasi lebih tinggi.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/12/43/3259485/modal_empat_medali_emas_di_sea_games_2025_bikin_pb_pjsi_berani_membidik_prestasi_lebih_tinggi-HEpz_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-12T18:46:00.000Z"
-    },
-    {
-      "id": "8da1e83f30",
-      "title": "Pelatih Bali United: Rumput JIS sangat buruk",
-      "description": "Pelatih Kepala Bali United Johnny Jansen mengeluhkan kondisi rumput lapangan Jakarta International Stadium (JIS), ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG-20261213-WA0000.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-12T18:40:41.000Z"
-    },
-    {
-      "id": "0fffd6243d",
-      "title": "Pelatih Deltras FC sebut kegagalan manfaatkan peluang picu kekalahan",
-      "description": "Pelatih Deltras FC Widodo Cahyono Putro menyebut bahwa kegagalan memanfaatkan peluang pada babak pertama menjadi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/806968.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-12T16:12:27.000Z"
-    },
-    {
-      "id": "5bd6a71d49",
-      "title": "Pelatih De Red FC nilai \"finishing\" penentu kemenangan atas Deltras",
-      "description": "Pelatih De Red FC Aji Santoso menilai efektivitas penyelesaian akhir atau finishing menjadi penentu kemenangan timnya ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/806964.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-12T16:09:06.000Z"
-    },
-    {
-      "id": "52af782841",
-      "title": "Gol Modou antarkan Isenmulang taklukkan Madura United 1-0",
-      "description": "Gol Modou Manneh mengantarkan Isenmulang Kalteng FC menaklukkan tuan rumah Madura United FC 1-0 pada laga ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/Madura-Isen-Mulang.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-12T16:05:29.000Z"
-    },
-    {
-      "id": "ecdfe5cc21",
-      "title": "Alwi: Saya tidak mau kehadiran saya cuma jadi partisipan saja",
-      "description": "Pebulu tangkis tunggal putra Indonesia Alwi Farhan mengatakan tidak ingin hanya menjadi partisipan saja dalam ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG-20261212-WA0201.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-12T15:54:51.000Z"
-    },
-    {
-      "id": "fe41f14685",
-      "title": "Shin Tae-yong puas dengan penyelesaian akhir Persija saat libas Bali",
-      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong mengaku puas dengan penyelesaian akhir timnya saat melibas Bali United 3-0 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG-20261212-WA0014_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-12T15:38:09.000Z"
-    },
-    {
-      "id": "2dd198f769",
-      "title": "Timnas futsal putri Indonesia U19 tekuk Thailand 2-1",
-      "description": "Tim nasional futsal putri Indonesia U19 menaklukkan tuan rumah Thailand dengan skor tipis 2-1 pada laga pamungkas babak ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/11/28/1000196732.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-12T15:29:58.000Z"
-    },
-    {
-      "id": "8773dbf91a",
-      "title": "Alwi Farhan segel tiket final World Tour Finals 2026",
-      "description": "Pebulu tangkis tunggal putra Indonesia Alwi Farhan menyegel tiket ke babak final World Tour Finals 2026 setelah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/IMG-20261212-WA0175.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-12T15:23:11.000Z"
     }
   ]
 }
