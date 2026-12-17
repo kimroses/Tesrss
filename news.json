@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-16T22:01:38.856Z",
+  "updatedAt": "2026-12-17T04:34:03.715Z",
   "articles": [
+    {
+      "id": "28215d9ac9",
+      "title": "CEO Ducati Bicara Peluang Raul Fernandez Gantikan Marc Marquez di MotoGP 2027!",
+      "description": "Raul Fernandez segera diresmilkan sebagai pembalap anyar Ducati Lenovo di MotoGP 2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/17/38/3260414/raul_fernandez_selangkah_lagi_menjadi_rider_ducati_lenovo_raulfernandez25-PgGR_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-17T04:28:35.000Z"
+    },
+    {
+      "id": "af53ba873c",
+      "title": "Bukan Motor, Jorge Martin Bocorkan Tantangan Utama Francesco Bagnaia di Aprilia Racing",
+      "description": "Jorge Martin Beri Peringatan ke Francesco Bagnaia Jelang Gabung Aprilia di MotoGP 2027.",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/17/38/3260398/francesco_bagnaia_bersama_jorge_martin-PWV8_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-17T03:23:27.000Z"
+    },
+    {
+      "id": "6a9d9d4897",
+      "title": "Paradoks prestasi bulu tangkis Indonesia 2026",
+      "description": "Perjalanan bulu tangkis Indonesia sepanjang 2026 menyimpan dua wajah yang bertolak belakang. Di satu sisi, skuad ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/01/25/Alwi-Farhan-juara-tunggal-putra-Indonesia-Masters-2026-250126-sth-07.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-17T01:52:26.000Z"
+    },
+    {
+      "id": "ac52017a8f",
+      "title": "Disindir Valentino Rossi Lagi, Marc Marquez Beri Jawaban Menohok",
+      "description": "Perseteruan Belum Usai! Ini Balasan Berkelas Marc Marquez untuk Valentino Rossi",
+      "media": "https://img.okezone.com/okz/400/content/2026/12/17/38/3260373/marc_marquez-4K1q_large.jpg",
+      "category": "balap",
+      "ts": "2026-12-17T01:00:31.000Z"
+    },
     {
       "id": "6d328222b5",
       "title": "Kerap Nyerang Duluan, Valentino Rossi Diyakini Terobsesi dengan Marc Marquez",
@@ -448,38 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/15/37/3259952/george_russell-QRr0_large.jpg",
       "category": "balap",
       "ts": "2026-12-15T01:55:01.000Z"
-    },
-    {
-      "id": "f1a513ee3a",
-      "title": "4 Juara Dunia Tersisa di MotoGP 2027 Usai Marc Marquez Pensiun, Nomor 1 Punya Gelar Terbanyak!",
-      "description": "Berikut empat juara dunia yang tersisa di MotoGP 2027 setelah Marc Marquez pensiun.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/14/38/3259820/berikut_empat_juara_dunia_yang_tersisa_di_motogp_2027_setelah_marc_marquez_pensiun-sZO4_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-14T21:21:07.000Z"
-    },
-    {
-      "id": "4b5d0faf9a",
-      "title": "Persib rotasi pemain untuk tetap bugar hadapi jadwal ekstrem",
-      "description": "Pelatih Persib Bandung Igor Tolic mengatakan tim asuhannya merotasi pemain untuk menjaga skuad tetap bugar menghadapi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/06/787455.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-14T20:47:32.000Z"
-    },
-    {
-      "id": "f20e1452b6",
-      "title": "Jadwal Super League: Persija jamu Madura United, Persib jumpa Arema",
-      "description": "Pekan ke-15 Super League akan berlangsung mulai Rabu hingga Minggu pekan ini termasuk Persija menjamu Madura United dan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/persib-bandung-kalahkan-pss-sleman-2930483.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-14T20:33:29.000Z"
-    },
-    {
-      "id": "dad2946c0f",
-      "title": "Klasemen Super League: Dewa United di peringkat teratas",
-      "description": "Dewa United mengambil alih puncak klasemen Super League setelah pekan ke-14 rampung Senin malam ketika tim asuhan Osmar ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/dewa-united-kalahkan-garudayaksa-fc-2929747.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-14T20:21:31.000Z"
     }
   ]
 }
