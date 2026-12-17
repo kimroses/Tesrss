@@ -1,19 +1,83 @@
 {
-  "updatedAt": "2026-12-17T04:34:03.715Z",
+  "updatedAt": "2026-12-17T12:19:38.422Z",
   "articles": [
+    {
+      "id": "c0e2ffba09",
+      "title": "Marc Marquez Disebut Pembalap Terbaik Sepanjang Sejarah, tapi Tak Seikonik Valentino Rossi",
+      "description": "Meski Marc Marquez disebut sebagai yang terbaik, tapi Valentino Rossi dinilai sebagai sosok yang paling ikonik. &#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-17T12:19:37.416Z"
+    },
+    {
+      "id": "ad3d929a86",
+      "title": "Alwi Farhan Salip Jonatan Christie di Ranking BWF, Kini Jadi Tunggal Putra Nomor 1 Indonesia!",
+      "description": "Peringkat Alwi Farhan melesat 3 tingkat hingga menempati ranking 7 BWF usai menjadi runner up pada BWF World Tour Finals 2026.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-17T12:19:37.416Z"
+    },
+    {
+      "id": "85b9c5a615",
+      "title": "Gravel Racing Kian Diminati, Kecepatan dan Kenyamanan Jadi Tantangan",
+      "description": "Gravel racing kian diminati karena kenyamanan dan kecepatan menjadi tantangan tersendiri.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-17T12:19:37.416Z"
+    },
+    {
+      "id": "875922c355",
+      "title": "MSEG Diminta Halangi Raul Fernandez Gabung Ducati di MotoGP 2027!",
+      "description": "MSEG diminta oleh KTM untuk menghalangi Raul Fernandez gabung Ducati Lenovo di MotoGP 2027.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-17T12:19:37.415Z"
+    },
+    {
+      "id": "1cb2e192c4",
+      "title": "Madura United alihkan fokus ke laga berikutnya",
+      "description": "Pelatih kepala Madura United Ze Gomes meninta tim asuhannya mengalihkan fokus ke laga berikutnya setelah dikalahkan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/16/Persija-Jakarta-kalahkan-Madura-United-161226-MRH-4.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-17T11:15:58.000Z"
+    },
+    {
+      "id": "b5521466b3",
+      "title": "Garudayaksa bangkit kalahkan PSM 3-2",
+      "description": "Garudayaksa FC bangkit mengalahkan PSM Makassar 3-2 pada pertandingan Super League pekan ke-15 di Stadion Gelora ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/dewa-united-kalahkan-garudayaksa-fc-2929747.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-17T11:06:45.000Z"
+    },
+    {
+      "id": "afc9b7f12a",
+      "title": "Persib Bandung jumpa BG Pathum United pada babak 16 besar ACL 2",
+      "description": "Wakil Indonesia Persib Bandung dipastikan bertemu klub asal Thailand BG Pathum United pada babak 16 besar AFC Champions ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/15/Persib-Bandung-Menang-Melawan-The-Cong-Viettel-FC-141026-DAN-08.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-17T07:59:48.000Z"
+    },
+    {
+      "id": "d70da517af",
+      "title": "Victor Dethan bersyukur cetak gol kemenangan untuk Persija",
+      "description": "Pemain Persija Jakarta Victor Dethan bersyukur mampu mencetak gol kemenangan saat mengalahkan Madura United 1-0 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/21/Persija-kalahkan-Arema-FC-211026-ryl-4.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-17T05:06:57.000Z"
+    },
     {
       "id": "28215d9ac9",
       "title": "CEO Ducati Bicara Peluang Raul Fernandez Gantikan Marc Marquez di MotoGP 2027!",
-      "description": "Raul Fernandez segera diresmilkan sebagai pembalap anyar Ducati Lenovo di MotoGP 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/17/38/3260414/raul_fernandez_selangkah_lagi_menjadi_rider_ducati_lenovo_raulfernandez25-PgGR_large.jpg",
+      "description": "Raul Fernandez segera diresmilkan sebagai pembalap anyar Ducati Lenovo di MotoGP 2027.&#13;",
+      "media": "",
       "category": "balap",
       "ts": "2026-12-17T04:28:35.000Z"
     },
     {
       "id": "af53ba873c",
       "title": "Bukan Motor, Jorge Martin Bocorkan Tantangan Utama Francesco Bagnaia di Aprilia Racing",
-      "description": "Jorge Martin Beri Peringatan ke Francesco Bagnaia Jelang Gabung Aprilia di MotoGP 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/17/38/3260398/francesco_bagnaia_bersama_jorge_martin-PWV8_large.jpg",
+      "description": "Jorge Martin Beri Peringatan ke Francesco Bagnaia Jelang Gabung Aprilia di MotoGP 2027.&#13;",
+      "media": "",
       "category": "balap",
       "ts": "2026-12-17T03:23:27.000Z"
     },
@@ -28,56 +92,56 @@
     {
       "id": "ac52017a8f",
       "title": "Disindir Valentino Rossi Lagi, Marc Marquez Beri Jawaban Menohok",
-      "description": "Perseteruan Belum Usai! Ini Balasan Berkelas Marc Marquez untuk Valentino Rossi",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/17/38/3260373/marc_marquez-4K1q_large.jpg",
+      "description": "Perseteruan Belum Usai! Ini Balasan Berkelas Marc Marquez untuk Valentino Rossi&#13;",
+      "media": "",
       "category": "balap",
       "ts": "2026-12-17T01:00:31.000Z"
     },
     {
       "id": "6d328222b5",
       "title": "Kerap Nyerang Duluan, Valentino Rossi Diyakini Terobsesi dengan Marc Marquez",
-      "description": "Valentino Rossi dituduh terobsesi dengan Marc Marquez dalam hal negatif.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260233/valentino_rossi_dituduh_terobsesi_dengan_marc_marquez_dalam_hal_negatif-q8U5_large.jpg",
+      "description": "Valentino Rossi dituduh terobsesi dengan Marc Marquez dalam hal negatif.&#13;",
+      "media": "",
       "category": "balap",
       "ts": "2026-12-16T21:15:53.000Z"
     },
     {
       "id": "1e627997ab",
       "title": "Menpora Erick Thohir Harap Bilal Hasan Promosikan Pencak Silat di UFC",
-      "description": "Menpora RI, Erick Thohir, menerima kunjungan atlet UFC, Bilal Hasan, di Jakarta, Selasa 15 Desember 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/43/3260231/bilal_hasan-J0Wc_large.jpg",
+      "description": "Menpora RI, Erick Thohir, menerima kunjungan atlet UFC, Bilal Hasan, di Jakarta, Selasa 15 Desember 2026.&#13;",
+      "media": "",
       "category": "lainnya",
       "ts": "2026-12-16T20:12:04.000Z"
     },
     {
       "id": "2249e7983f",
       "title": "Marc Marquez Pembalap Terbaik dalam Sejarah tapi Valentino Rossi Ikonik",
-      "description": "Marc Marquez dan Valentino Rossi adalah sosok yang mirip tetapi berbeda dalam banyak hal.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260229/marc_marquez_dan_valentino_rossi_adalah_sosok_yang_mirip_tetapi_berbeda_dalam_banyak_hal-Ndi1_large.jpg",
+      "description": "Marc Marquez dan Valentino Rossi adalah sosok yang mirip tetapi berbeda dalam banyak hal.&#13;",
+      "media": "",
       "category": "balap",
       "ts": "2026-12-16T18:08:04.000Z"
     },
     {
       "id": "1ed0a719fa",
       "title": "Nasib Veda Ega Pratama dan Mario Aji Ditentukan Januari 2027!",
-      "description": "Nasib Veda Ega Pratama dan Mario Suryo Aji baru bisa ditentukan Januari 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260228/nasib_veda_ega_pratama_dan_mario_suryo_aji_baru_bisa_ditentukan_januari_2027-TeGZ_large.jpg",
+      "description": "Nasib Veda Ega Pratama dan Mario Suryo Aji baru bisa ditentukan Januari 2027.&#13;",
+      "media": "",
       "category": "balap",
       "ts": "2026-12-16T17:04:02.000Z"
     },
     {
       "id": "1d081a7c55",
       "title": "Bos Ducati Pastikan Marc Marquez Tak Kena Penalti Kontrak meski Mendadak Pensiun",
-      "description": "Ducati memastikan Marc Marquez tidak kena penalti kontrak meski mendadak pensiun!",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260352/ducati_memastikan_marc_marquez_tidak_kena_penalti_kontrak_meski_mendadak_pensiun-pxJ3_large.jpg",
+      "description": "Ducati memastikan Marc Marquez tidak kena penalti kontrak meski mendadak pensiun!&#13;",
+      "media": "",
       "category": "balap",
       "ts": "2026-12-16T15:10:22.000Z"
     },
     {
       "id": "9c5f7c0737",
       "title": "240 Pemain Gairahkan Bulu Tangkis di Jakarta Barat",
-      "description": "Sebanyak 240 pemain menunjukkan antusiasme luar biasa.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/40/3260350/sebanyak_240_pemain_menunjukkan_antusiasme_luar_biasa-6duI_large.jpeg",
+      "description": "Sebanyak 240 pemain menunjukkan antusiasme luar biasa.&#13;",
+      "media": "",
       "category": "bulutangkis",
       "ts": "2026-12-16T14:27:04.000Z"
     },
@@ -100,8 +164,8 @@
     {
       "id": "a2919627b8",
       "title": "Dukung Kelancaran Kejuaraan Dunia WEC 2026, Imigrasi Terbitkan 544 Visa",
-      "description": "Imigrasi menerbitkan 544 visa untuk mendukung kelancaran Kejuaraan Dunia WEC 2026.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/43/3260326/imigrasi_menerbitkan_544_visa_untuk_mendukung_kelancaran_kejuaraan_dunia_wec_2026-6SAI_large.jpg",
+      "description": "Imigrasi menerbitkan 544 visa untuk mendukung kelancaran Kejuaraan Dunia WEC 2026.&#13;",
+      "media": "",
       "category": "lainnya",
       "ts": "2026-12-16T12:45:52.000Z"
     },
@@ -116,8 +180,8 @@
     {
       "id": "ee346cf1e2",
       "title": "Alasan Marc Marquez Ogah Jadi Test Rider Usai Pensiun dari MotoGP",
-      "description": "Marc Marquez tidak mau jadi pembalap tes selepas pensiun dari MotoGP.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/38/3260307/marc_marquez_tidak_mau_jadi_pembalap_tes_selepas_pensiun_dari_motogp-wymK_large.jpg",
+      "description": "Marc Marquez tidak mau jadi pembalap tes selepas pensiun dari MotoGP.&#13;",
+      "media": "",
       "category": "balap",
       "ts": "2026-12-16T11:10:18.000Z"
     },
@@ -416,70 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260032/maverick_vinales_absen_di_motogp_2027_maverick12official-j49s_large.jpg",
       "category": "balap",
       "ts": "2026-12-15T07:46:06.000Z"
-    },
-    {
-      "id": "4bf6f9f809",
-      "title": "Petik dua kemenangan beruntun, pelatih PSIM puji kerja keras pemain",
-      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic memuji kerja keras pemainnya setelah memetik dua kemenangan beruntun di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-3.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T06:37:58.000Z"
-    },
-    {
-      "id": "7b21299f43",
-      "title": "Pelatih Bhayangkara sebut skor 1-1 lawan Persita hasil yang adil",
-      "description": "Pelatih kepala Bhayangkara Lampung FC Oscar Bruzon menyebut skor 1-1 melawan Persita Tangerang pada laga pekan ke-14 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/Persita-Tangerang-imbang-melawan-Bhayangkara-Lampung-FC-141226-Fhs-5.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T06:34:09.000Z"
-    },
-    {
-      "id": "c631defe45",
-      "title": "Kim Jeffrey akui bahagia pulang ke Bandung dan doakan Persib juara",
-      "description": "Gelandang PSS Sleman Kim Jeffrey Kurniawan mengaku bahagia dapat kembali bermain di Kota Kembang serta mendoakan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2024/08/12/1001182093.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T06:30:16.000Z"
-    },
-    {
-      "id": "f38908fe34",
-      "title": "Dion Markx ungkap suka cita cetak gol debut di Liga Indonesia",
-      "description": "Bek muda Dion Markx mengungkapkan suka cita mencetak gol debut di Liga Indonesia ketika Persita Tangerang ditahan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/01/1001348619_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T06:23:45.000Z"
-    },
-    {
-      "id": "590f8fbe29",
-      "title": "Jadi Tuan Rumah Ke-18 IESF World Esports Championship, Indonesia Bidik Juara Umum WEC26 di Banten",
-      "description": "Jadi Tuan Rumah ke-18 IESF World Esports Championship, Indonesia Bidik Juara Umum WEC26 di Banten",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260003/iesf_world_esports_championship_2026-cKts_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-15T05:55:42.000Z"
-    },
-    {
-      "id": "4dfe739371",
-      "title": "Penyebab sang Ayah Meminta Valentino Rossi Harus Berdamai dengan Marc Marquez",
-      "description": "Ayah Valentino Rossi Serukan Perdamaian Putranya dengan Marc Marquez dan Giacomo Agostini.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3259975/valentino_rossi-T3ik_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-15T03:43:30.000Z"
-    },
-    {
-      "id": "bdd28d6a72",
-      "title": "Publik China Terkejut Wang Zhiyi Hentikan Rentetan Kemenangan An Se Young dan Gagalkan Rekornya",
-      "description": "",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/40/3259962/wang_zhiyi-S4on_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-15T02:56:51.000Z"
-    },
-    {
-      "id": "9d4715deb7",
-      "title": "Tak Cuma Sirkuit Sepang, George Russell Ingin Formula 1 Hadirkan Balapan Jalanan di Kuala Lumpur",
-      "description": "George Russell Dorong Formula 1 Gelar Balapan Jalanan di Kuala Lumpur Usai Pesta Gelar Juara Mercedes.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/37/3259952/george_russell-QRr0_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-15T01:55:01.000Z"
     }
   ]
 }
