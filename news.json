@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-17T12:19:38.422Z",
+  "updatedAt": "2026-12-17T18:49:01.098Z",
   "articles": [
+    {
+      "id": "5cdca77a8b",
+      "title": "Jorge Martin Soroti Regulasi 850cc di MotoGP 2027, Ada Apa?",
+      "description": "Jorge Martin menyoroti regulasi 850cc yang berlaku mulai MotoGP 2027.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-17T18:49:00.139Z"
+    },
+    {
+      "id": "7903d98bf4",
+      "title": "Jorge Lorenzo Kembali Sentil Valentino Rossi: Saya Seharusnya Juara Dunia di MotoGP Malaysia 2015",
+      "description": "Jorge Lorenzo kembali menyentil Valentino Rossi soal MotoGP 2015.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-17T18:49:00.139Z"
+    },
+    {
+      "id": "bfaa5de658",
+      "title": "Marc Marquez Layak Disebut GOAT MotoGP? Ini Jawaban Giacomo Agostini",
+      "description": "Giacomo Agostini memberi jawaban soal apakah Marc Marquez layak disebut GOAT MotoGP.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-17T18:49:00.139Z"
+    },
+    {
+      "id": "29411a13f4",
+      "title": "WEC 2026: Indonesia Tetap Bidik Juara Umum meski Persaingan Makin Sengit",
+      "description": "Timnas Esports Indonesia tetap membidik juara umum meski terjadi dinamika pada Kamis (17/12/2026).&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-17T18:49:00.139Z"
+    },
+    {
+      "id": "85f1c08a85",
+      "title": "Tolic soroti penyelesaian akhir Persib usai ditahan imbang JDT",
+      "description": "Pelatih Persib Bandung Igor Tolic menyoroti penyelesaian akhir sebagai salah satu aspek yang perlu diperbaiki setelah ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/17/IMG_5951.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-17T16:58:35.000Z"
+    },
+    {
+      "id": "89044d1296",
+      "title": "Dewa United kembali ke puncak klasemen seusai bekuk Isenmulang FC 2-1",
+      "description": "Dewa United kembali ke puncak klasemen seusai membekuk Isenmulang FC dengan skor 2-1 pada pekan 15 BRI Super League di ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/17/Dewa-United-kalahkan-Isenmulang-Kalteng-FC-171226-Fhs-4.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-17T15:28:07.000Z"
+    },
+    {
+      "id": "956dc92299",
+      "title": "Persib ditahan imbang JDT tanpa gol di Shopee Cup",
+      "description": "Persib Bandung harus puas berbagi satu poin setelah bermain imbang tanpa gol melawan Johor Darul Ta&rsquo;zim (JDT) ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/17/PERSIB.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-17T15:05:14.000Z"
+    },
     {
       "id": "c0e2ffba09",
       "title": "Marc Marquez Disebut Pembalap Terbaik Sepanjang Sejarah, tapi Tak Seikonik Valentino Rossi",
@@ -424,62 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260072/bilal_hasan_ingin_bawa_gelar_ufc_ke_indonesia_pada_2027_okezone-WYaT_large.jpg",
       "category": "lainnya",
       "ts": "2026-12-15T10:11:18.000Z"
-    },
-    {
-      "id": "a9047cbed9",
-      "title": "Update Ranking BWF Terbaru: Anders Antonsen Posisi 1 Dunia, Alwi Farhan Melesat 3 Anak Tangga!",
-      "description": "Anders Antonsen resmi menempati peringkat 1 dunia nomor tunggal putra pada hari ini, Selasa (15/12/2026).",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/40/3260069/alwi_farhan_bangga_menembus_peringkat_10_dunia_okezone-Flnu_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-15T09:58:39.000Z"
-    },
-    {
-      "id": "461ed4350a",
-      "title": "Indonesia Berpotensi Punya 2 Pembalap di Moto2 2028, Veda Ega Pratama?",
-      "description": "Indonesia berpotensi punya dua pembalap di Moto2 2028.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260067/indonesia_berpotensi_punya_dua_pembalap_di_moto2_2028-N7VW_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-15T09:37:09.000Z"
-    },
-    {
-      "id": "33099f7cfa",
-      "title": "Madura United mengincar kemenangan saat lawan Persija di JIS",
-      "description": "Pelatih kepala Madura United Ze Gomes mengincar kemenangan saat melakoni laga tandang melawan Persija Jakarta pada laga ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/12/Isenmulang-Kalteng-FC-menang-atas-Madura-United-121226-6.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T08:19:36.000Z"
-    },
-    {
-      "id": "9c8a393d56",
-      "title": "PSIM lakukan perubahan pada posisi manajer tim utama",
-      "description": "Manajemen PSIM Jogja resmi mengumumkan perubahan pada posisi manajer tim utama dari Iksan Mahar kepada Tegar Diokta ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-7a.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T08:13:04.000Z"
-    },
-    {
-      "id": "7d340914d2",
-      "title": "Igor Tolic ungkap sebab Persib kebobolan 2 gol di akhir babak pertama",
-      "description": "Pelatih kepala Persib Bandung Igor Tolic mengungkapkan sebab timnya kebobolan dua gol pada akhir babak pertama dalam ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/persib-bandung-kalahkan-pss-sleman-2930483.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T08:09:54.000Z"
-    },
-    {
-      "id": "9873b5b115",
-      "title": "Tak kunjung raih kemenangan, Persijap Jepara tidak akan menyerah",
-      "description": "Pelatih Persijap Jepara Juan Cortes menegaskan timnya masih tidak akan menyerah meski kini belum meraih satu pun ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/persik-kediri-menang-atas-persijap-jepara-2930487.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T08:06:12.000Z"
-    },
-    {
-      "id": "c18ea332e3",
-      "title": "4 Pembalap Top yang Tidak Masuk Line Up MotoGP 2027, Nomor 1 Runner-up MotoGP 2020!",
-      "description": "Berikut 4 pembalap top yang tidak masuk line up MotoGP 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260032/maverick_vinales_absen_di_motogp_2027_maverick12official-j49s_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-15T07:46:06.000Z"
     }
   ]
 }
