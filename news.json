@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-17T23:20:11.834Z",
+  "updatedAt": "2026-12-18T03:51:47.834Z",
   "articles": [
+    {
+      "id": "ceda85a4d1",
+      "title": "Ducati Ungkap Alasan Pilih Raul Fernandez sebagai Pengganti Marc Marquez",
+      "description": "Ia menilai Raul Fernandez sebagai pembalap berkualitas&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-18T03:51:47.047Z"
+    },
+    {
+      "id": "cbbaf2bcef",
+      "title": "Raul Fernandez Resmi Gantikan Marc Marquez di Ducati",
+      "description": "Raul Fernandez resmi diumumkan sebagai pembalap Ducati Lenovo usai pindah dari Trackhouse Aprilia&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-18T03:51:47.047Z"
+    },
+    {
+      "id": "58bfbc9a7c",
+      "title": "Timnas Esports Indonesia Incar Juara Umum World Esports Championship 2026. Siap Tempur!",
+      "description": "Timnas Esports Indonesia siap memberikan yang terbaik di World Esports Championship 2026.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-18T03:51:47.046Z"
+    },
+    {
+      "id": "0a3741f93e",
+      "title": "De Red FC dukung Erick Thohir pimpin lagi PSSI",
+      "description": "Manajemen De Red FC mendukung Erick Thohir sebagai calon Ketua Umum Persatuan Sepak Bola Seluruh Indonesia (PSSI) ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/822908.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-18T03:25:48.000Z"
+    },
     {
       "id": "c20070aff1",
       "title": "Jorge Lorenzo Bantah Sekongkol dengan Marc Marquez untuk Jegal Valentino Rossi: Itu Inisiatif Dia",
@@ -448,38 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0007_1.jpg",
       "category": "sepakbola",
       "ts": "2026-12-15T13:26:50.000Z"
-    },
-    {
-      "id": "8df3bccd4a",
-      "title": "Jordi Amat tak ingin kondisi rumput JIS ganggu fokus Persija",
-      "description": "Pemain Persija Jakarta Jordi Amat tidak ingin kondisi rumput lapangan Jakarta International Stadium (JIS), Jakarta ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0006_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T13:21:47.000Z"
-    },
-    {
-      "id": "f45b13f1b1",
-      "title": "Menpora Erick Thohir Sampaikan Perkembangan soal Penambahan Cabor SEA Games 2027",
-      "description": "Erick Thohir menyampaikan perkembangan soal penambahan cabang olahraga di SEA Games 2027.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260110/erick_thohir_menyampaikan_perkembangan_soal_penambahan_cabang_olahraga_di_sea_games_2027-jUSr_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-15T13:08:18.000Z"
-    },
-    {
-      "id": "b40ae3c69e",
-      "title": "Shin Tae-yong akui Fabio Calonego tengah alami masa sulit di Persija",
-      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong mengakui bahwa Fabio Calonego tengah mengalami masa sulit pada musim ini, ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0005_2.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T11:34:42.000Z"
-    },
-    {
-      "id": "08f5398408",
-      "title": "Persija bertekad lanjutkan momentum positif kontra Madura United",
-      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong mengatakan timnya bertekad meraih kemenangan kontra Madura United pada ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0003_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T11:28:28.000Z"
     }
   ]
 }
