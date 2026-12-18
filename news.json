@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-18T03:51:47.834Z",
+  "updatedAt": "2026-12-18T10:18:35.606Z",
   "articles": [
+    {
+      "id": "903cdebecb",
+      "title": "Kimi Antonelli Juara Dunia, Bos Mercedes Prediksi F1 2027 Bakal Lebih Ringan bagi George Russell",
+      "description": "Kimi Antonelli Juara Dunia, Bos Mercedes Prediksi F1 2027 Bakal Lebih Ringan bagi George Russell&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-18T10:18:34.772Z"
+    },
+    {
+      "id": "528cc4f188",
+      "title": "Gagal ke Semifinal Kejuaraan Dunia Klub Voli, Bhayangkara Presisi Justru Dapat Pengakuan dari Klub Raksasa Italia",
+      "description": "Pencapaian tim asal Indonesia tersebut tetap mendapat apresiasi karena mampu bersaing dengan sejumlah klub elite dunia.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-18T10:18:34.772Z"
+    },
+    {
+      "id": "d7fd761d92",
+      "title": "Indonesia Raih 21 Emas di Kejuaraan Dunia Pencak Silat, Pelatih dan Atlet Ungkap Peran Manajer",
+      "description": "Atlet senior Ramaken Sigit mengungkapkan dukungan yang diberikan manajer. &#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-18T10:18:34.772Z"
+    },
+    {
+      "id": "2a3ecd79fb",
+      "title": "Berkat Hal Ini, Peluang Veda Ega Pratama Bertahan di Moto3 2027 Terbuka Lebar",
+      "description": "Berkat Hal Ini, Peluang Veda Ega Pratama Bertahan di Moto3 2027 Terbuka Lebar&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-18T10:18:34.770Z"
+    },
+    {
+      "id": "e69b4a0435",
+      "title": "M Ridwan sebut pemain Persiraja sangat bergairah kalahkan PSMS",
+      "description": "Pelatih Persiraja Banda Aceh M Ridwan menyatakan bahwa para pemainnya sangat bergairah untuk menghadapi pertandingan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/362671.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-18T10:13:07.000Z"
+    },
+    {
+      "id": "a8507bdc06",
+      "title": "PSMS Medan percaya diri hadapi tuan rumah Persiraja Banda Aceh",
+      "description": "PSMS Medan membawa kepercayaan diri yang tinggi menghadapi tuan rumah Persiraja Banda Aceh pada laga pekan ke-14 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/1000676182.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-18T09:42:15.000Z"
+    },
+    {
+      "id": "a8202e6727",
+      "title": "Persib tak akan remehkan PathumUnited",
+      "description": "Perwakilan PT PERSIB Bandung Bermartabat, Adhitia Putra Herawan, tak memandang remeh BG Pathum United setelah undian ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/25/Persib-Bandung-Kalahkan-FC-Seoul-251126-rai-2.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-18T07:26:12.000Z"
+    },
+    {
+      "id": "3e4c4ae0df",
+      "title": "Uston bertekad bawa Persebaya akhiri tren negatif",
+      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi bertekad membawa timnya segera bangkit untuk mengakhiri tren negatif ...",
+      "media": "https://img.antaranews.com/cache/800x533/2025/12/27/646801.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-18T07:05:07.000Z"
+    },
+    {
+      "id": "01d81cd95e",
+      "title": "Persita harus dalam versi terbaiknya, kata Carlos Pena",
+      "description": "Pelatih kepala Persita Tangerang Carlos Pena mengatakan timnya harus berada dalam versi terbaik ketika menjamu ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/08/27/IMG-20260827-WA0004_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-18T06:55:12.000Z"
+    },
+    {
+      "id": "913f332b13",
+      "title": "PSIM bertekad bawa tiga poin dari Bali United",
+      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic membawa misi meraih tiga poin daru laga tandang melawan Bali United di ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-7a.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-18T06:33:32.000Z"
+    },
+    {
+      "id": "e21f9004af",
+      "title": "Bali United akui PSIM lawan yang berat",
+      "description": "Pelatih kepala Bali United Johnny Jansen menyebut laga Super League melawan PSIM Yogyakarta di Stadion Kapten I Wayan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG-20261213-WA0000.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-18T06:22:31.000Z"
+    },
     {
       "id": "ceda85a4d1",
       "title": "Ducati Ungkap Alasan Pilih Raul Fernandez sebagai Pengganti Marc Marquez",
@@ -392,94 +480,6 @@
       "media": "https://img.okezone.com/okz/400/content/2026/12/16/43/3260150/jakarta_bhayangkara_presisi-Huj6_large.jpg",
       "category": "lainnya",
       "ts": "2026-12-16T01:16:27.000Z"
-    },
-    {
-      "id": "19b60d97f1",
-      "title": "NOC Indonesia Hadirkan NFAR untuk Serap Aspirasi Atlet",
-      "description": "",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/16/43/3260142/noc_indonesia_hadirkan_nfar-nCr7_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-16T00:32:36.000Z"
-    },
-    {
-      "id": "c62be19dd7",
-      "title": "Kisah Lucu Marc Marquez, Baru Punya SIM C Setelah Jadi Juara Dunia MotoGP!",
-      "description": "Kisah lucu dialami Marc Marquez yang baru punya SIM C setelah jadi juara dunia MotoGP!",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260017/kisah_lucu_dialami_marc_marquez_yang_baru_punya_sim_c_setelah_jadi_juara_dunia_motogp-cyQr_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-15T21:45:35.000Z"
-    },
-    {
-      "id": "5257b347b9",
-      "title": "Valentino Rossi Akui Kaget Dengar Marc Marquez Pensiun, Singgung soal Cedera",
-      "description": "Valentino Rossi mengaku kaget mendengar Marc Marquez pensiun.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260063/valentino_rossi_mengaku_kaget_mendengar_marc_marquez_pensiun-3HiJ_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-15T20:21:34.000Z"
-    },
-    {
-      "id": "fcc0ad1287",
-      "title": "Profil Wang Zhiyi, Atlet Tunggal Putri China yang Juara BWF World Tour Finals 2026",
-      "description": "Simak profil Wang Zhiyi yang berhasil juara BWF World Tour Finals 2026 di sektor tunggal putri.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/40/3260013/simak_profil_wang_zhiyi_yang_berhasil_juara_bwf_world_tour_finals_2026_di_sektor_tunggal_putri-N8SV_large.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-15T18:21:40.000Z"
-    },
-    {
-      "id": "cb701da48f",
-      "title": "Yunus ajak klub-klub selesaikan persoalan kompetisi secara internal",
-      "description": "Komisaris Utama I.League Yunus Nusi mengajak seluruh klub peserta kompetisi termasuk Persib Bandung untuk bersama-sama ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/07/1061521e-8e8e-4e92-8b5b-fcd7ab918f69.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T17:35:39.000Z"
-    },
-    {
-      "id": "2a0aabc454",
-      "title": "I.League pastikan hadiah juara Persib telah dibayarkan sebelum somasi",
-      "description": "Operator kompetisi I.League menegaskan bahwa pembayaran uang hadiah juara kepada Persib Bandung telah direalisasikan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/05/23/persib-bandung-juara-bri-super-league-2026-2793335.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T17:32:58.000Z"
-    },
-    {
-      "id": "c33bfc0514",
-      "title": "Sesal Johann Zarco Tak Pernah Jadi Rekan Setim Marc Marquez",
-      "description": "Johann Zarco menyesal tak pernah jadi rekan setim Marc Marquez.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/38/3260026/johann_zarco_menyesal_tak_pernah_jadi_rekan_setim_marc_marquez-EOQd_large.jpg",
-      "category": "balap",
-      "ts": "2026-12-15T17:07:13.000Z"
-    },
-    {
-      "id": "85840ead9d",
-      "title": "Claudio Schermi Ingin Bawa Kejuaraan Dunia Perahu Naga ke Indonesia",
-      "description": "IDBF ingin membawa Kejuaraan Dunia Perahu Naga ke Indonesia.",
-      "media": "https://img.okezone.com/okz/400/content/2026/12/15/43/3260121/idbf_ingin_membawa_kejuaraan_dunia_perahu_naga_ke_indonesia-1WDP_large.jpg",
-      "category": "lainnya",
-      "ts": "2026-12-15T15:10:22.000Z"
-    },
-    {
-      "id": "925930c46d",
-      "title": "Jaya Raya Satria sapu bersih laga pembuka Kejurnas PBSI 2026",
-      "description": "Tim Jaya Raya Satria menang 5-0 atas Pancing Sembada Sleman pada laga pembuka Grup A nomor beregu dewasa campuran ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/1001362843.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-15T14:44:56.000Z"
-    },
-    {
-      "id": "be7a09a88e",
-      "title": "Jordi Amat tegaskan siap membantu Persija juara musim ini",
-      "description": "Pemain Persija Jakarta Jordi Amat menegaskan komitmennya untuk membantu Macan Kemayoran meraih gelar juara pada musim ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/12/29/persija-jakarta-kalahkan-bhayangkara-presisi-2697964.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T13:35:20.000Z"
-    },
-    {
-      "id": "8d79d1192d",
-      "title": "Shin Tae-yong tak ingin paksakan Marselino untuk segera bermain",
-      "description": "Pelatih kepala Persija Jakarta Shin Tae-yong menegaskan tak ingin memaksakan Marselino Ferdinan untuk segera bermain ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261215-WA0007_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-15T13:26:50.000Z"
     }
   ]
 }
