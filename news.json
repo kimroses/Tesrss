@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-19T07:25:23.968Z",
+  "updatedAt": "2026-12-19T13:49:30.037Z",
   "articles": [
+    {
+      "id": "e5df2deb74",
+      "title": "Balas Dendam ke Makedonia Utara, Timnas Dota 2 Indonesia Selangkah Lagi Juara Dunia WEC 2026",
+      "description": "Balas Dendam ke Makedonia Utara, Timnas Dota 2 Indonesia Selangkah Lagi Juara Dunia WEC 2026.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-19T13:49:29.135Z"
+    },
+    {
+      "id": "0802363bc2",
+      "title": "Panjat Tebing hingga Voli Pantai Masuk SEA Games 2027, Menpora Erick Thohir Puji Peran KOI",
+      "description": "Panjat Tebing hingga Voli Pantai Masuk SEA Games 2027, Menpora Erick Thohir Puji Peran KOI.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-19T13:49:29.135Z"
+    },
+    {
+      "id": "56e94e8967",
+      "title": "Begini Cara TryHards Kemas Kompetisi CTF Jadi Tontonan Esports yang Seru di WEC26",
+      "description": "Begini Cara TryHards Kemas Kompetisi CTF Jadi Tontonan Esports yang Seru di WEC26&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-19T13:49:29.135Z"
+    },
+    {
+      "id": "885ab6326f",
+      "title": "Bukan Sekadar Kompetisi, Begini Peran Ajang Esports CTF di WEC 2026 bagi Dunia Nyata",
+      "description": "Bukan Sekadar Kompetisi, Begini Peran Ajang Esports CTF di WEC 2026 bagi Dunia Nyata&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-19T13:49:29.134Z"
+    },
+    {
+      "id": "0b26a99a8b",
+      "title": "Kalender pertandingan internasional Timnas Indonesia tahun 2027",
+      "description": "Tim nasional Indonesia menghadap jadwal padat pada tahun 2027 dengan sejumlah pertandingan internasional untuk tim ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/10/pemusatan-latihan-timnas-indonesia-2903999.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-19T10:34:02.000Z"
+    },
+    {
+      "id": "154782bdd9",
+      "title": "Pelatih PSIM ambil sisi positif penampilan tim di babak kedua",
+      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic mengambil sisi positif dalam kekalahan timnya dari Bali United dengan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/Bali-United-Lawan-Psim-181226-fik-7.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-19T10:24:47.000Z"
+    },
+    {
+      "id": "e2841e8aac",
+      "title": "Jeremejeff masih dalam proses adaptasi meski jadi top skor sementara",
+      "description": "Penyerang Persija Jakarta Alexander Jeremejeff mengaku masih dalam proses adaptasi meski dirinya menjadi top skor ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/persija-jakarta-kalahkan-garudayaksa-fc-2917139.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-19T09:15:06.000Z"
+    },
+    {
+      "id": "4e976e92a4",
+      "title": "Ansyari: PSS Sleman bisa lebih baik",
+      "description": "Pelatih caretaker PSS Sleman Ansyari Lubis mengatakan permainan timnya masih bisa bermain lebih baik seusai ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/279382.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-19T09:09:19.000Z"
+    },
+    {
+      "id": "b1a5d861f5",
+      "title": "Frisca Adelia wakil Jateng lolos ke final Kejurnas PBSI 2026",
+      "description": "Pebulu tangkis tunggal taruna putri Jawa Tengah, Frisca Adelia Arifah, berhasil ke final Kejuaraan Nasional (Kejurnas) ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/19/frisca.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-19T09:03:35.000Z"
+    },
+    {
+      "id": "a4e76b4c06",
+      "title": "Indonesia fokus hadapi Belarusia di final Dota 2 IESF WEC 2026",
+      "description": "Tim nasional Dota 2 Indonesia fokus menghadapi Belarusia pada final International Esports ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/19/1000632027.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-19T08:44:13.000Z"
+    },
+    {
+      "id": "7de503eaac",
+      "title": "Kalah dari Persita, Uston Nawawi soroti penyelesaian akhir Persebaya",
+      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi menyoroti penyelesaian akhir timnya saat menelan kekalahan 0-1 dari ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/persita-tangerang-kalahkan-persebaya-surabaya-2932979.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-19T08:40:05.000Z"
+    },
+    {
+      "id": "c17427479d",
+      "title": "Pena: Kemenangan atas Persebaya sangat penting untuk Persita",
+      "description": "Pelatih Persita Tangerang Carlos Pena menyebut kemenangan 1-0 timnya atas Persebaya Surabaya pada laga ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/persita-tangerang-kalahkan-persebaya-surabaya-2932982.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-19T08:17:10.000Z"
+    },
     {
       "id": "83961afce8",
       "title": "Usung Misi Balas Dendam, Indonesia Patriot Tantang Wisdom Owls di Semifinal Pattaya Winter Cup 2026",
@@ -384,102 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-17T04:28:35.000Z"
-    },
-    {
-      "id": "af53ba873c",
-      "title": "Bukan Motor, Jorge Martin Bocorkan Tantangan Utama Francesco Bagnaia di Aprilia Racing",
-      "description": "Jorge Martin Beri Peringatan ke Francesco Bagnaia Jelang Gabung Aprilia di MotoGP 2027.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-17T03:23:27.000Z"
-    },
-    {
-      "id": "6a9d9d4897",
-      "title": "Paradoks prestasi bulu tangkis Indonesia 2026",
-      "description": "Perjalanan bulu tangkis Indonesia sepanjang 2026 menyimpan dua wajah yang bertolak belakang. Di satu sisi, skuad ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/01/25/Alwi-Farhan-juara-tunggal-putra-Indonesia-Masters-2026-250126-sth-07.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-17T01:52:26.000Z"
-    },
-    {
-      "id": "ac52017a8f",
-      "title": "Disindir Valentino Rossi Lagi, Marc Marquez Beri Jawaban Menohok",
-      "description": "Perseteruan Belum Usai! Ini Balasan Berkelas Marc Marquez untuk Valentino Rossi&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-17T01:00:31.000Z"
-    },
-    {
-      "id": "6d328222b5",
-      "title": "Kerap Nyerang Duluan, Valentino Rossi Diyakini Terobsesi dengan Marc Marquez",
-      "description": "Valentino Rossi dituduh terobsesi dengan Marc Marquez dalam hal negatif.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-16T21:15:53.000Z"
-    },
-    {
-      "id": "1e627997ab",
-      "title": "Menpora Erick Thohir Harap Bilal Hasan Promosikan Pencak Silat di UFC",
-      "description": "Menpora RI, Erick Thohir, menerima kunjungan atlet UFC, Bilal Hasan, di Jakarta, Selasa 15 Desember 2026.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-16T20:12:04.000Z"
-    },
-    {
-      "id": "2249e7983f",
-      "title": "Marc Marquez Pembalap Terbaik dalam Sejarah tapi Valentino Rossi Ikonik",
-      "description": "Marc Marquez dan Valentino Rossi adalah sosok yang mirip tetapi berbeda dalam banyak hal.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-16T18:08:04.000Z"
-    },
-    {
-      "id": "1ed0a719fa",
-      "title": "Nasib Veda Ega Pratama dan Mario Aji Ditentukan Januari 2027!",
-      "description": "Nasib Veda Ega Pratama dan Mario Suryo Aji baru bisa ditentukan Januari 2027.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-16T17:04:02.000Z"
-    },
-    {
-      "id": "1d081a7c55",
-      "title": "Bos Ducati Pastikan Marc Marquez Tak Kena Penalti Kontrak meski Mendadak Pensiun",
-      "description": "Ducati memastikan Marc Marquez tidak kena penalti kontrak meski mendadak pensiun!&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-16T15:10:22.000Z"
-    },
-    {
-      "id": "9c5f7c0737",
-      "title": "240 Pemain Gairahkan Bulu Tangkis di Jakarta Barat",
-      "description": "Sebanyak 240 pemain menunjukkan antusiasme luar biasa.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-16T14:27:04.000Z"
-    },
-    {
-      "id": "be87c820ef",
-      "title": "Persija incar dua kemenangan tandang tutup Desember dengan sempurna",
-      "description": "Pelatih Persija Jakarta Shin Tae-yong mengincar dua kemenangan pada laga tantang yang akan dihadapi timnya untuk ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/16/persija-jakarta-menang-atas-madura-united-2931515.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-16T13:17:14.000Z"
-    },
-    {
-      "id": "05c7a6e032",
-      "title": "Shin sebut Persija lewati masa sulit usai kalahkan Madura United",
-      "description": "Pelatih Persija Jakarta Shin Tae-yong mengatakan tim asuhannya berhasil melewati masa-masa sulit setelah mengalahkan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/16/persija-jakarta-menang-atas-madura-united-2931503.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-16T12:51:31.000Z"
-    },
-    {
-      "id": "a2919627b8",
-      "title": "Dukung Kelancaran Kejuaraan Dunia WEC 2026, Imigrasi Terbitkan 544 Visa",
-      "description": "Imigrasi menerbitkan 544 visa untuk mendukung kelancaran Kejuaraan Dunia WEC 2026.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-16T12:45:52.000Z"
     }
   ]
 }
