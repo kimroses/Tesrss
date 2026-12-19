@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T21:34:06.775Z",
+  "updatedAt": "2026-12-19T01:00:07.949Z",
   "articles": [
+    {
+      "id": "7da9ef01d8",
+      "title": "Raih Trofi Ketiga Beruntun, Timnas Putri MLBB Indonesia Juara Dunia WEC 2026",
+      "description": "Raih Trofi Ketiga Beruntun, Timnas Putri MLBB Indonesia Juara Dunia WEC 2026&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-19T01:00:07.007Z"
+    },
     {
       "id": "f0d391cd5f",
       "title": "Termasuk Irwansyah, 3 Pelatih Indonesia Diincar Asosiasi Bulu Tangkis Malaysia!",
@@ -472,14 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/16/persija-jakarta-menang-atas-madura-united-2931509.jpg",
       "category": "sepakbola",
       "ts": "2026-12-16T11:08:24.000Z"
-    },
-    {
-      "id": "c922611807",
-      "title": "KP PSSI sebut dua dukungan untuk paket Erick Thohir tidak sah",
-      "description": "Komisi Pemilihan (KP) Persatuan Sepak Bola Seluruh Indonesia (PSSI) menyebutkan dua surat dukungan untuk paket calon ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/IMG-20261128-WA0008_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-16T10:02:43.000Z"
     }
   ]
 }
