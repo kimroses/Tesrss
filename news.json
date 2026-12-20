@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-20T03:33:45.822Z",
+  "updatedAt": "2026-12-20T09:54:10.657Z",
   "articles": [
+    {
+      "id": "72a88bb09c",
+      "title": "Timnas DOTA 2 Indonesia Juara WEC 2026!",
+      "description": "Timnas DOTA 2 Indonesia berhasil jadi juara di WEC 2026.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-20T09:54:09.820Z"
+    },
+    {
+      "id": "ca9969b82b",
+      "title": "Faza/Mubarrok antar Jateng juarai ganda taruna putra Kejurnas PBSI",
+      "description": "Pasangan Jawa Tengah Faza Iwadh Kurnia Ramdhan/Muhammad Rizki Mubarrok menjuarai nomor ganda taruna putra Divisi 1 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/munarrak.jpg.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-20T09:27:22.000Z"
+    },
     {
       "id": "3ace29d939",
       "title": "Marc Marquez Pamer Trofi Juara Dunia MotoGP 2026 Jelang Barcelona vs Real Sociedad",
@@ -69,7 +85,7 @@
       "id": "6c3f8ca3e8",
       "title": "Derbi Kalimantan Timur tersaji di final Divisi 2 Kejurnas PBSI",
       "description": "Derbi Kalimantan Timur bakal tersaji di laga final Hydroplus Kejuaraan Nasional PBSI 2026 nomor beregu dewasa campuran ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/19/pupuk-kaltim.jpg",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/pupuk-kaltim-a.jpg",
       "category": "bulutangkis",
       "ts": "2026-12-19T13:51:58.000Z"
     },
@@ -464,22 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/17/IMG_5951.jpeg",
       "category": "sepakbola",
       "ts": "2026-12-17T16:58:35.000Z"
-    },
-    {
-      "id": "89044d1296",
-      "title": "Dewa United kembali ke puncak klasemen seusai bekuk Isenmulang FC 2-1",
-      "description": "Dewa United kembali ke puncak klasemen seusai membekuk Isenmulang FC dengan skor 2-1 pada pekan 15 BRI Super League di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/17/Dewa-United-kalahkan-Isenmulang-Kalteng-FC-171226-Fhs-4.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-17T15:28:07.000Z"
-    },
-    {
-      "id": "956dc92299",
-      "title": "Persib ditahan imbang JDT tanpa gol di Shopee Cup",
-      "description": "Persib Bandung harus puas berbagi satu poin setelah bermain imbang tanpa gol melawan Johor Darul Ta&rsquo;zim (JDT) ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/17/PERSIB.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-17T15:05:14.000Z"
     }
   ]
 }
