@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-20T15:32:16.640Z",
+  "updatedAt": "2026-12-20T19:46:11.331Z",
   "articles": [
+    {
+      "id": "519dd8b691",
+      "title": "Kisah Pebulu Tangkis Shi Yu Qi Menang Lawan Robot meski Sempat Terbantai!",
+      "description": "Aksi heroik dilakukan Shi Yuqi yang berhasil mengalahkan robot dalam laga eksibisi.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-20T19:46:10.350Z"
+    },
+    {
+      "id": "9be64651c7",
+      "title": "Persija perpanjang kontrak Arlyansyah Abdulmanan sampai 2028",
+      "description": "Persija Jakarta resmi mengumumkan memperpanjang kontrak pemain mudanya Arlyansyah Abdulmanan sampai 2028 dalam sebuah ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/Persija-Jakarta-kalahkan-Bali-United-121226-MRH-11_2.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T18:30:59.000Z"
+    },
+    {
+      "id": "ee608d3de8",
+      "title": "Beckham Putra: Alhamdulillah, Persib berhasil dapatkan tiga poin",
+      "description": "Pemain Persib Bandung Beckham Putra Nugraha mensyukuri keberhasilan timnya membawa pulang tiga poin dari kandang Arema ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/persita-tangerang-menang-atas-persib-bandung-2917559.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T18:28:58.000Z"
+    },
+    {
+      "id": "2c3c764024",
+      "title": "Tolic sangat senang Persib akhiri drama sembilan gol dengan kemenangan",
+      "description": "Pelatih kepala Persib Bandung Igor Tolic mengaku sangat senang setelah timnya mengakhiri drama sembilan gol di Stadion ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-3.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T18:26:23.000Z"
+    },
+    {
+      "id": "2720d2fd19",
+      "title": "Klasemen Super League: Dewa United masih kokoh di peringkat pertama",
+      "description": "Dewa United tetap memimpin puncak klasemen sementara Super League selepas rampungnya rangkaian pekan ke-15 pada Minggu ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-5.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T18:24:15.000Z"
+    },
+    {
+      "id": "3d30669f59",
+      "title": "Jadwal Super League: Dewa United vs Bali United, Persija vs Persijap",
+      "description": "Pekan ke-16 BRI Super League akan berlangsung mulai Senin hingga Kamis pekan ini termasuk Dewa United menjamu Bali ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/05/22/Bali-United-kalahkan-Dewa-United-220526-bk-5A.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T18:08:43.000Z"
+    },
+    {
+      "id": "9c32f34369",
+      "title": "Moussa Sidibe jadi pahlawan, Bhayangkara kalahkan Borneo 1-0",
+      "description": "Pemain Bhayangkara Lampung FC Moussa Sidibe menjadi pahlawan kemenangan timnya setelah satu golnya mengalahkan Borneo ...",
+      "media": "https://img.antaranews.com/cache/800x533/2025/08/08/borneo-fc-samarinda-kalahkan-bhayangkara-presisi-fc-2593637.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T17:44:01.000Z"
+    },
     {
       "id": "9fbc91130d",
       "title": "Diikuti 200 Peserta, Nika Junior Swimming Championships 2026 Jadi Wadah Pembinaan Atlet Muda",
@@ -424,62 +480,6 @@
       "media": "",
       "category": "lainnya",
       "ts": "2026-12-18T10:18:34.772Z"
-    },
-    {
-      "id": "d7fd761d92",
-      "title": "Indonesia Raih 21 Emas di Kejuaraan Dunia Pencak Silat, Pelatih dan Atlet Ungkap Peran Manajer",
-      "description": "Atlet senior Ramaken Sigit mengungkapkan dukungan yang diberikan manajer. &#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-18T10:18:34.772Z"
-    },
-    {
-      "id": "2a3ecd79fb",
-      "title": "Berkat Hal Ini, Peluang Veda Ega Pratama Bertahan di Moto3 2027 Terbuka Lebar",
-      "description": "Berkat Hal Ini, Peluang Veda Ega Pratama Bertahan di Moto3 2027 Terbuka Lebar&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-18T10:18:34.770Z"
-    },
-    {
-      "id": "e69b4a0435",
-      "title": "M Ridwan sebut pemain Persiraja sangat bergairah kalahkan PSMS",
-      "description": "Pelatih Persiraja Banda Aceh M Ridwan menyatakan bahwa para pemainnya sangat bergairah untuk menghadapi pertandingan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/362671.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T10:13:07.000Z"
-    },
-    {
-      "id": "a8507bdc06",
-      "title": "PSMS Medan percaya diri hadapi tuan rumah Persiraja Banda Aceh",
-      "description": "PSMS Medan membawa kepercayaan diri yang tinggi menghadapi tuan rumah Persiraja Banda Aceh pada laga pekan ke-14 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/1000676182.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T09:42:15.000Z"
-    },
-    {
-      "id": "a8202e6727",
-      "title": "Persib tak akan remehkan PathumUnited",
-      "description": "Perwakilan PT PERSIB Bandung Bermartabat, Adhitia Putra Herawan, tak memandang remeh BG Pathum United setelah undian ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/25/Persib-Bandung-Kalahkan-FC-Seoul-251126-rai-2.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T07:26:12.000Z"
-    },
-    {
-      "id": "3e4c4ae0df",
-      "title": "Uston bertekad bawa Persebaya akhiri tren negatif",
-      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi bertekad membawa timnya segera bangkit untuk mengakhiri tren negatif ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/12/27/646801.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T07:05:07.000Z"
-    },
-    {
-      "id": "01d81cd95e",
-      "title": "Persita harus dalam versi terbaiknya, kata Carlos Pena",
-      "description": "Pelatih kepala Persita Tangerang Carlos Pena mengatakan timnya harus berada dalam versi terbaik ketika menjamu ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/08/27/IMG-20260827-WA0004_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T06:55:12.000Z"
     }
   ]
 }
