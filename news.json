@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-20T09:54:10.657Z",
+  "updatedAt": "2026-12-20T15:32:16.640Z",
   "articles": [
+    {
+      "id": "9fbc91130d",
+      "title": "Diikuti 200 Peserta, Nika Junior Swimming Championships 2026 Jadi Wadah Pembinaan Atlet Muda",
+      "description": "Nika Junior Swimming Championships 2026 menjadi wadah pembinaan sekaligus pencarian bibit atlet renang sejak usia dini.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-20T15:32:15.729Z"
+    },
+    {
+      "id": "0e356485cf",
+      "title": "Triathlon Resmi Masuk SEA Games 2027, Indonesia Bidik Prestasi Maksimal",
+      "description": "Triathlon resmi masuk SEA Games 2027.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-20T15:32:15.729Z"
+    },
+    {
+      "id": "9b8b36de9b",
+      "title": "PB Jaya Raya Jadi Kampiun Kejurnas PBSI 2026!",
+      "description": "PB Jaya Raya jadi kampiun Kejurnas PBSI 2026!&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-20T15:32:15.728Z"
+    },
+    {
+      "id": "c68e2a5e78",
+      "title": "Pelatih Persib sebut Arema FC tim tangguh dan menyulitkan",
+      "description": "Pelatih Persib Bandung Igor Tolic mengakui Arema FC merupakan tim tangguh sekaligus menyulitkan, meski klub yang ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/1001689596.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T15:27:12.000Z"
+    },
+    {
+      "id": "199171130d",
+      "title": "Arema kalah 3-6 dari Persib, Andre Caldas putuskan hengkang",
+      "description": "Pelatih Arema FC Andre Caldas memutuskan meninggalkan klub berjuluk Singo Edan tersebut setelah menjalani pertandingan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/1001689534.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T14:30:07.000Z"
+    },
+    {
+      "id": "2e48b51067",
+      "title": "Taklukkan Djarum, Jaya Raya juarai beregu campuran Kejurnas PBSI",
+      "description": "PB Jaya Raya Jakarta menjuarai nomor beregu dewasa campuran Divisi 1 Hydroplus Kejuaraan Nasional PBSI 2026 setelah ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/jaya-raya-seti.jpg.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-20T14:22:22.000Z"
+    },
+    {
+      "id": "49d5310636",
+      "title": "Skuad nyaris lengkap, Isenmulang bidik tiga poin atas PSM",
+      "description": "Isenmulang Kalteng FC membidik kemenangan atas PSM Makassar dengan kekuatan skuad yang nyaris lengkap untuk memperbaiki ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/1002092150.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T13:43:04.000Z"
+    },
+    {
+      "id": "3ec0b7bfee",
+      "title": "Hadapi Persekat, Persikota bidik kemenangan demi posisi kedua",
+      "description": "Persikota Tangerang membidik kemenangan atas Persekat Tegal pada pertandingan pekan ke-10 Liga Nusantara 2026/2027 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/WhatsApp-Image-2026-12-20-at-19.06.12.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T12:55:38.000Z"
+    },
+    {
+      "id": "cc1324347b",
+      "title": "Persinab buru gol cepat demi jaga asa tiga besar Liga Nusantara",
+      "description": "Persinab FC membidik gol cepat saat menghadapi PS Ngada untuk menjaga peluang menembus tiga besar klasemen Grup C Liga ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/1001120665.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T12:50:52.000Z"
+    },
+    {
+      "id": "6f0bd31eb5",
+      "title": "Drama sembilan gol, Persib bangkit dan hajar Arema 6-3",
+      "description": "Persib Bandung bangkit dari ketertinggalan dengan mencetak empat gol pada pengujung pertandingan untuk mengalahkan tuan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-3.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T12:40:03.000Z"
+    },
+    {
+      "id": "7bb4680f44",
+      "title": "Trigol Bagus Kahfi warnai pesta enam gol Barito atas PSBS Biak",
+      "description": "Barito Putera meraih kemenangan telak 6-0 atas PSBS Biak berkat tiga gol Bagus Kahfi pada pertandingan pekan ke-14 Grup ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/IMG_7491.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T12:03:53.000Z"
+    },
+    {
+      "id": "68858c5374",
+      "title": "Bungkam Sumsel United 1-0, PSPS gusur PSMS dari puncak klasemen",
+      "description": "PSPS Pekanbaru merebut puncak klasemen Grup A Pegadaian Championship 2026/2027 setelah mengalahkan Sumsel United dengan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/PSPSPekanbaru.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-20T11:23:15.000Z"
+    },
+    {
+      "id": "6a00b351f7",
+      "title": "Debut manis Hevindo Balikpapan, langsung juara Kejurnas PBSI",
+      "description": "Tim PB Hevindo Balikpapan menjuarai nomor beregu dewasa campuran Divisi 2 Hydroplus Kejuaraan Nasional (Kejurnas) PBSI ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/pb-herviindo.jpg.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-20T11:10:31.000Z"
+    },
     {
       "id": "72a88bb09c",
       "title": "Timnas DOTA 2 Indonesia Juara WEC 2026!",
@@ -376,110 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/08/27/IMG-20260827-WA0004_1.jpg",
       "category": "sepakbola",
       "ts": "2026-12-18T06:55:12.000Z"
-    },
-    {
-      "id": "913f332b13",
-      "title": "PSIM bertekad bawa tiga poin dari Bali United",
-      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic membawa misi meraih tiga poin daru laga tandang melawan Bali United di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-7a.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T06:33:32.000Z"
-    },
-    {
-      "id": "e21f9004af",
-      "title": "Bali United akui PSIM lawan yang berat",
-      "description": "Pelatih kepala Bali United Johnny Jansen menyebut laga Super League melawan PSIM Yogyakarta di Stadion Kapten I Wayan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG-20261213-WA0000.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T06:22:31.000Z"
-    },
-    {
-      "id": "ceda85a4d1",
-      "title": "Ducati Ungkap Alasan Pilih Raul Fernandez sebagai Pengganti Marc Marquez",
-      "description": "Ia menilai Raul Fernandez sebagai pembalap berkualitas&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-18T03:51:47.047Z"
-    },
-    {
-      "id": "cbbaf2bcef",
-      "title": "Raul Fernandez Resmi Gantikan Marc Marquez di Ducati",
-      "description": "Raul Fernandez resmi diumumkan sebagai pembalap Ducati Lenovo usai pindah dari Trackhouse Aprilia&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-18T03:51:47.047Z"
-    },
-    {
-      "id": "58bfbc9a7c",
-      "title": "Timnas Esports Indonesia Incar Juara Umum World Esports Championship 2026. Siap Tempur!",
-      "description": "Timnas Esports Indonesia siap memberikan yang terbaik di World Esports Championship 2026.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-18T03:51:47.046Z"
-    },
-    {
-      "id": "0a3741f93e",
-      "title": "De Red FC dukung Erick Thohir pimpin lagi PSSI",
-      "description": "Manajemen De Red FC mendukung Erick Thohir sebagai calon Ketua Umum Persatuan Sepak Bola Seluruh Indonesia (PSSI) ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/822908.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T03:25:48.000Z"
-    },
-    {
-      "id": "c20070aff1",
-      "title": "Jorge Lorenzo Bantah Sekongkol dengan Marc Marquez untuk Jegal Valentino Rossi: Itu Inisiatif Dia",
-      "description": "Jorge Lorenzo bantah bersekongkol dengan Marc Marquez untuk menjegal Valentino Rossi.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-17T23:20:10.949Z"
-    },
-    {
-      "id": "283e273fe4",
-      "title": "Honda Resmi Gandeng MSi Racing, Veda Ega Pratama dan Hakim Danish Jadi Rekan Setim?",
-      "description": "Keputusan Honda menggandeng MSi Racing berpotensi menyatukan Veda Ega Pratama dan Hakim Danish dalam satu tim.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-17T23:20:10.948Z"
-    },
-    {
-      "id": "5cdca77a8b",
-      "title": "Jorge Martin Soroti Regulasi 850cc di MotoGP 2027, Ada Apa?",
-      "description": "Jorge Martin menyoroti regulasi 850cc yang berlaku mulai MotoGP 2027.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-17T18:49:00.139Z"
-    },
-    {
-      "id": "7903d98bf4",
-      "title": "Jorge Lorenzo Kembali Sentil Valentino Rossi: Saya Seharusnya Juara Dunia di MotoGP Malaysia 2015",
-      "description": "Jorge Lorenzo kembali menyentil Valentino Rossi soal MotoGP 2015.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-17T18:49:00.139Z"
-    },
-    {
-      "id": "bfaa5de658",
-      "title": "Marc Marquez Layak Disebut GOAT MotoGP? Ini Jawaban Giacomo Agostini",
-      "description": "Giacomo Agostini memberi jawaban soal apakah Marc Marquez layak disebut GOAT MotoGP.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-17T18:49:00.139Z"
-    },
-    {
-      "id": "29411a13f4",
-      "title": "WEC 2026: Indonesia Tetap Bidik Juara Umum meski Persaingan Makin Sengit",
-      "description": "Timnas Esports Indonesia tetap membidik juara umum meski terjadi dinamika pada Kamis (17/12/2026).&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-17T18:49:00.139Z"
-    },
-    {
-      "id": "85f1c08a85",
-      "title": "Tolic soroti penyelesaian akhir Persib usai ditahan imbang JDT",
-      "description": "Pelatih Persib Bandung Igor Tolic menyoroti penyelesaian akhir sebagai salah satu aspek yang perlu diperbaiki setelah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/17/IMG_5951.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-17T16:58:35.000Z"
     }
   ]
 }
