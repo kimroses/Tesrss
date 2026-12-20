@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-19T22:45:13.819Z",
+  "updatedAt": "2026-12-20T03:33:45.822Z",
   "articles": [
+    {
+      "id": "3ace29d939",
+      "title": "Marc Marquez Pamer Trofi Juara Dunia MotoGP 2026 Jelang Barcelona vs Real Sociedad",
+      "description": "Marc Marquez memamerkan trofi juara dunia MotoGP 2026 jelang Barcelona vs Real Sociedad!&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-20T03:33:44.795Z"
+    },
+    {
+      "id": "64e2122855",
+      "title": "Antusiasme Meningkat, Archery Challenge 2026 Bidik Gelaran Skala Nasional",
+      "description": "Antusiasme Meningkat, Archery Challenge 2026 Bidik Gelaran Skala Nasional.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-20T03:33:44.795Z"
+    },
     {
       "id": "d76a4806ec",
       "title": "Era 850cc Jadi Peluang Bangkit, Honda Tetap Waspadai Laju Rival di MotoGP 2027",
@@ -464,22 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/17/PERSIB.jpg",
       "category": "sepakbola",
       "ts": "2026-12-17T15:05:14.000Z"
-    },
-    {
-      "id": "c0e2ffba09",
-      "title": "Marc Marquez Disebut Pembalap Terbaik Sepanjang Sejarah, tapi Tak Seikonik Valentino Rossi",
-      "description": "Meski Marc Marquez disebut sebagai yang terbaik, tapi Valentino Rossi dinilai sebagai sosok yang paling ikonik. &#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-17T12:19:37.416Z"
-    },
-    {
-      "id": "ad3d929a86",
-      "title": "Alwi Farhan Salip Jonatan Christie di Ranking BWF, Kini Jadi Tunggal Putra Nomor 1 Indonesia!",
-      "description": "Peringkat Alwi Farhan melesat 3 tingkat hingga menempati ranking 7 BWF usai menjadi runner up pada BWF World Tour Finals 2026.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-17T12:19:37.416Z"
     }
   ]
 }
