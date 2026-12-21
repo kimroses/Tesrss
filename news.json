@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-21T11:30:13.673Z",
+  "updatedAt": "2026-12-21T20:45:45.413Z",
   "articles": [
+    {
+      "id": "80ee8c29d5",
+      "title": "Kata Pebulu Tangkis Shi Yu Qi Usai Menang Susah Payah Lawan Robot",
+      "description": "Simak kata-kata Shi Yu Qi usai menang susah payah melawan robot.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-21T20:45:44.637Z"
+    },
+    {
+      "id": "af2496224a",
+      "title": "Bukan Baru-Baru Ini, Ducati Sudah Incar Raul Fernandez sejak 2021!",
+      "description": "Ducati Corse ternyata sudah tertarik menggaet Raul Fernandez sejak lama.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-21T20:45:44.637Z"
+    },
+    {
+      "id": "6cdad39ab8",
+      "title": "Makin Dekat dengan Masyarakat Ibu Kota, Persija Jakarta Hadirkan Terobosan Baru",
+      "description": "Persija Jakarta hadirkan terobosan baru demi mendekatkan diri dengan masyarakat Ibu Kota.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-21T20:45:44.637Z"
+    },
+    {
+      "id": "6fc913a503",
+      "title": "Targetkan Prestasi di Olimpiade 2028, Indonesia Jadikan SEA Games 2027 Ajang Evaluasi",
+      "description": "Indonesia ingin menjadikan SEA Games 2027 sebagai ajang evaluasi.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-21T20:45:44.637Z"
+    },
+    {
+      "id": "87501d3176",
+      "title": "BNI dan PBSI Perkuat Pembinaan Atlet Muda, Alwi Farhan Tembus 7 Besar Dunia",
+      "description": "BNI turut mendukung penguatan ekosistem pembinaan dan regenerasi atlet bulu tangkis Indonesia.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-21T20:45:44.637Z"
+    },
+    {
+      "id": "6cb938c6de",
+      "title": "Cara Gresini Racing Akali Gaji Selangit Marc Marquez di MotoGP 2024",
+      "description": "Gresini Racing punya cara mengakali gaji Marc Marquez yang selangit itu.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-21T20:45:44.636Z"
+    },
+    {
+      "id": "2e3873823a",
+      "title": "PSIM Yogyakarta bidik kemenangan ketika jamu Garudayaksa FC",
+      "description": "Pelatih PSIM Yogyakarta Risto Vidakovic menegaskan timnya membidik kemenangan ketika menjamu Garudayaksa FC pada pekan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2024/03/03/1000827299.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T14:48:35.000Z"
+    },
+    {
+      "id": "a79df131de",
+      "title": "Ansyari Lubis tekankan pentingnya kebersamaan dan kerja keras",
+      "description": "Pelatih interim PSS Sleman Ansyari Lubis menekankan pentingnya kebersamaan dan kerja keras seluruh elemen tim dalam ...",
+      "media": "https://img.antaranews.com/cache/800x533/2022/03/28/IMG_20220328_215510.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T14:41:29.000Z"
+    },
+    {
+      "id": "361ae3f07a",
+      "title": "Persib Bandung tunjuk Goran Brasnic sebagai pelatih kiper baru",
+      "description": "Klub BRI Super League Persib Bandung resmi menunjuk pelatih asal Kroasia Goran Brasnic sebagai pelatih penjaga gawang ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/wilujeng-sumping-goran-web_jpg_1797856939865708336.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T14:33:36.000Z"
+    },
+    {
+      "id": "7c419eb59e",
+      "title": "Isenmulang FC berbagi poin dengan PSM Makassar usai bermain imbang 2-2",
+      "description": "Isenmulang Kalteng FC harus rela berbagi poin dengan PSM Makassar usai bermain imbang 2-2 pada matchday ke-16 BRI Super ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/1002094385.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T12:56:10.000Z"
+    },
+    {
+      "id": "6357d5b618",
+      "title": "Persik Kediri jaga momentum kemenangan hadapi Persebaya",
+      "description": "Persik Kediri bertekad menjaga momentum kemenangan saat menghadapi Persebaya Surabaya pada pertandingan pekan ke-16 BRI ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/833910.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T11:40:32.000Z"
+    },
+    {
+      "id": "0da4d82d20",
+      "title": "Persebaya bidik tiga poin pada laga kandang terakhir putaran pertama",
+      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi membidik tiga poin pada laga kandang terakhir putaran pertama saat ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/833885.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T11:39:02.000Z"
+    },
     {
       "id": "b48e4cf0b2",
       "title": "Lisyo Sigit Tersangka Makar, ICF Tunjuk Wakapolri Jadi Plt Ketua Umum",
@@ -384,102 +480,6 @@
       "media": "",
       "category": "lainnya",
       "ts": "2026-12-19T13:49:29.135Z"
-    },
-    {
-      "id": "56e94e8967",
-      "title": "Begini Cara TryHards Kemas Kompetisi CTF Jadi Tontonan Esports yang Seru di WEC26",
-      "description": "Begini Cara TryHards Kemas Kompetisi CTF Jadi Tontonan Esports yang Seru di WEC26&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-19T13:49:29.135Z"
-    },
-    {
-      "id": "885ab6326f",
-      "title": "Bukan Sekadar Kompetisi, Begini Peran Ajang Esports CTF di WEC 2026 bagi Dunia Nyata",
-      "description": "Bukan Sekadar Kompetisi, Begini Peran Ajang Esports CTF di WEC 2026 bagi Dunia Nyata&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-19T13:49:29.134Z"
-    },
-    {
-      "id": "0b26a99a8b",
-      "title": "Kalender pertandingan internasional Timnas Indonesia tahun 2027",
-      "description": "Tim nasional Indonesia menghadap jadwal padat pada tahun 2027 dengan sejumlah pertandingan internasional untuk tim ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/10/pemusatan-latihan-timnas-indonesia-2903999.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-19T10:34:02.000Z"
-    },
-    {
-      "id": "154782bdd9",
-      "title": "Pelatih PSIM ambil sisi positif penampilan tim di babak kedua",
-      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic mengambil sisi positif dalam kekalahan timnya dari Bali United dengan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/Bali-United-Lawan-Psim-181226-fik-7.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-19T10:24:47.000Z"
-    },
-    {
-      "id": "e2841e8aac",
-      "title": "Jeremejeff masih dalam proses adaptasi meski jadi top skor sementara",
-      "description": "Penyerang Persija Jakarta Alexander Jeremejeff mengaku masih dalam proses adaptasi meski dirinya menjadi top skor ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/28/persija-jakarta-kalahkan-garudayaksa-fc-2917139.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-19T09:15:06.000Z"
-    },
-    {
-      "id": "4e976e92a4",
-      "title": "Ansyari: PSS Sleman bisa lebih baik",
-      "description": "Pelatih caretaker PSS Sleman Ansyari Lubis mengatakan permainan timnya masih bisa bermain lebih baik seusai ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/09/279382.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-19T09:09:19.000Z"
-    },
-    {
-      "id": "b1a5d861f5",
-      "title": "Frisca Adelia wakil Jateng lolos ke final Kejurnas PBSI 2026",
-      "description": "Pebulu tangkis tunggal taruna putri Jawa Tengah, Frisca Adelia Arifah, berhasil ke final Kejuaraan Nasional (Kejurnas) ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/19/frisca.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-19T09:03:35.000Z"
-    },
-    {
-      "id": "a4e76b4c06",
-      "title": "Indonesia fokus hadapi Belarusia di final Dota 2 IESF WEC 2026",
-      "description": "Tim nasional Dota 2 Indonesia fokus menghadapi Belarusia pada final International Esports ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/19/1000632027.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-19T08:44:13.000Z"
-    },
-    {
-      "id": "7de503eaac",
-      "title": "Kalah dari Persita, Uston Nawawi soroti penyelesaian akhir Persebaya",
-      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi menyoroti penyelesaian akhir timnya saat menelan kekalahan 0-1 dari ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/persita-tangerang-kalahkan-persebaya-surabaya-2932979.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-19T08:40:05.000Z"
-    },
-    {
-      "id": "c17427479d",
-      "title": "Pena: Kemenangan atas Persebaya sangat penting untuk Persita",
-      "description": "Pelatih Persita Tangerang Carlos Pena menyebut kemenangan 1-0 timnya atas Persebaya Surabaya pada laga ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/persita-tangerang-kalahkan-persebaya-surabaya-2932982.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-19T08:17:10.000Z"
-    },
-    {
-      "id": "83961afce8",
-      "title": "Usung Misi Balas Dendam, Indonesia Patriot Tantang Wisdom Owls di Semifinal Pattaya Winter Cup 2026",
-      "description": "Usung Misi Balas Dendam, Indonesia Patriot Tantang Wisdom Owls di Semifinal Pattaya Winter Cup 2026.&#13;",
-      "media": "",
-      "category": "basket",
-      "ts": "2026-12-19T07:25:23.190Z"
-    },
-    {
-      "id": "961564e1a9",
-      "title": "Usai Juarai World Esports Championship 2026, Timnas Putri MLBB Indonesia Incar Quattrick Tahun Depan!",
-      "description": "Usai Juarai World Esports Championship 2026, Timnas Putri MLBB Indonesia Incar Quattrick Tahun Depan!&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-19T07:25:23.189Z"
     }
   ]
 }
