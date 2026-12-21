@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-21T03:52:17.883Z",
+  "updatedAt": "2026-12-21T11:30:13.673Z",
   "articles": [
+    {
+      "id": "b48e4cf0b2",
+      "title": "Lisyo Sigit Tersangka Makar, ICF Tunjuk Wakapolri Jadi Plt Ketua Umum",
+      "description": "ICF resmi menunjuk Wakapolri Komjen Wahyu Hadiningrat sebagai pelaksana tugas (Plt) Ketua Umum.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-21T11:30:12.675Z"
+    },
+    {
+      "id": "64453241dd",
+      "title": "Era MotoGP 1.000 Cc Berakhir, Ini Motor yang Paling Banyak Raih Kemenangan",
+      "description": "Dari 14 tahun era 1.000 cc MotoGP, motor pabrikan mana yang paling sering menang? &#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-21T11:30:12.675Z"
+    },
+    {
+      "id": "044e6d6e58",
+      "title": "Pelatih Hyundai Hillstate Pusing Cari Pengganti Megawati Hangestri, Terungkap Alasannya!",
+      "description": "Dalam 2 pertandingan terakhir, Hyundai Hillstate selalu kalah. &#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-21T11:30:12.675Z"
+    },
+    {
+      "id": "1d397eb014",
+      "title": "Bukan Sepihak, Penambahan Cabor SEA Games 2027 Sudah Disetujui Negara Lain",
+      "description": "Penambahan cabor di SEA Games 2027 sudah disetujui negara-negara lain.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-21T11:30:12.674Z"
+    },
+    {
+      "id": "4d423d2785",
+      "title": "Marc Marquez Soroti Jadwal MotoGP 2027 Makin Padat, Ingatkan Kondisi Pembalap",
+      "description": "Marc Marquez setuju jika MotoGP terus dikembangkan, tapi harus jangan sampail mengorbankan kondisi pembalap.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-21T11:30:12.674Z"
+    },
+    {
+      "id": "cb424f6afd",
+      "title": "CEO Ducati Menyesal Gagal Bantu Valentino Rossi Jadi Juara Dunia MotoGP",
+      "description": "Claudio Domenicali menyesal gagal bantu Valentino Rossi jadi juara dunia MotoGP.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-21T11:30:12.674Z"
+    },
+    {
+      "id": "a56fe78dad",
+      "title": "Persija pastikan Fabio Calonego bertahan hingga 2028",
+      "description": "Manajemen Persija Jakarta memastikan pemain asing Fabio Calonego tetap menjadi bagian dari tim tersebut hingga masa ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/09/12/persija-jakarta-kalahkan-persib-bandung-2862256.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T10:28:53.000Z"
+    },
+    {
+      "id": "5ba925652a",
+      "title": "Arema FC rekrut Mauricio Souza sebagai pelatih kepala",
+      "description": "Manajemen Arema FC merekrut Mauricio Souza untuk mengisi kursi pelatih kepala yang kosong setelah hengkangnya Andre ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/1001690728.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T10:02:47.000Z"
+    },
+    {
+      "id": "2506c40b8f",
+      "title": "Persija yakin Shin bawa komposisi terbaik menangkan dua laga tandang",
+      "description": "Manajemen Persija Jakarta meyakini pelatih Shin Tae-Yong akan membawa komposisi terbaik tim untuk memenangkan dua laga ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/ab588aac-326e-4176-a087-ce642b37d3aa.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T09:44:24.000Z"
+    },
+    {
+      "id": "ae6f5c8c2d",
+      "title": "Persija gandeng Jak TV perkuat ekosistem sepak bola",
+      "description": "Persija Jakarta menggandeng stasiun televisi swasta Jak TV untuk memperkuat ekosistem industri sepak bola klub ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/f5d2f5db-5812-480b-9967-e6cd573dd3fa.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-21T09:04:05.000Z"
+    },
+    {
+      "id": "eaac4b2218",
+      "title": "PBSI dorong pemerataan pembinaan bulu tangkis melalui Kejurnas",
+      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) terus mendorong pemerataan pembinaan atlet bulu tangkis melalui ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/pvsi.jpg.jpeg",
+      "category": "bulutangkis",
+      "ts": "2026-12-21T07:43:43.000Z"
+    },
     {
       "id": "d7cfe1636a",
       "title": "Timnas Esports Indonesia Juara Umum World Esports Championship 2026, Herindra: Luar Biasa!",
@@ -392,94 +480,6 @@
       "media": "",
       "category": "lainnya",
       "ts": "2026-12-19T07:25:23.189Z"
-    },
-    {
-      "id": "1beb2901d6",
-      "title": "PSSI Temanggung fokus pembinaan sepakbola usia dini",
-      "description": "ANTARA - Persatuan Sepakbola Seluruh Indonesia (PSSI) Kabupaten Temanggung, Jawa Tengah berkomitmen melakukan pembinaan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/PSSI-TEMANGGUNG-FOKUS-PEMBINAAN-SEPAKBOLA-USIA-DINI_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-19T07:17:04.000Z"
-    },
-    {
-      "id": "7da9ef01d8",
-      "title": "Raih Trofi Ketiga Beruntun, Timnas Putri MLBB Indonesia Juara Dunia WEC 2026",
-      "description": "Raih Trofi Ketiga Beruntun, Timnas Putri MLBB Indonesia Juara Dunia WEC 2026&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-19T01:00:07.007Z"
-    },
-    {
-      "id": "f0d391cd5f",
-      "title": "Termasuk Irwansyah, 3 Pelatih Indonesia Diincar Asosiasi Bulu Tangkis Malaysia!",
-      "description": "Bursa Pelatih Tunggal BAM Memanas, Irwansyah Ramaikan Persaingan Bersama Hendrawan dan Rony Agustinus.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-18T21:34:05.962Z"
-    },
-    {
-      "id": "af0ea69d06",
-      "title": "Kabar Bahagia Pasangan Bulu Tangkis Ong Yew Sin dan Aya Ohori, Resmi Sambut Kelahiran Anak Kembar",
-      "description": "Kabar Bahagia Pasangan Bulu Tangkis Ong Yew Sin dan Aya Ohori, Resmi Sambut Kelahiran Anak Kembar.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-18T21:34:05.962Z"
-    },
-    {
-      "id": "e011188726",
-      "title": "Bos MotoGP Tak Takut Ditinggal Pensiun Marc Marquez, Yakin Peminat Tak Akan Merosot di 2027",
-      "description": "Bos MotoGP Tak Takut Ditinggal Pensiun Marc Marquez, Yakin Peminat Tak Akan Merosot di 2027&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-18T21:34:05.961Z"
-    },
-    {
-      "id": "e98a66cf99",
-      "title": "Kisah Pitchamon Opatniputh, Pebulu Tangkis Cantik Thailand yang Bertekad Bangkit Usai Kena Kasus Doping",
-      "description": "Kisah Pitchamon Opatniputh, Pebulu Tangkis Cantik Thailand yang Bertekad Bangkit Usai Kena Kasus Doping&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-18T17:21:20.299Z"
-    },
-    {
-      "id": "fea905d046",
-      "title": "Singkirkan Argentina 2-0, Timnas Dota 2 Indonesia Siap Balas Dendam ke Makedonia Utara di Semifinal WEC 2026",
-      "description": "Singkirkan Argentina 2-0, Timnas Dota 2 Indonesia Siap Balas Dendam ke Makedonia Utara di Semifinal WEC 2026&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-18T17:21:20.299Z"
-    },
-    {
-      "id": "fda0b2399d",
-      "title": "Perasaan Elga Cahya Usai Indonesia Kalah 0-2 dari Yordania di Perempatfinal World Esports Championship 2026",
-      "description": "Tumbang 0-2 dari Wakil Yordania di Perempatfinal WEC 2026, Begini Pengakuan Jujur Elga Cahya Putra.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-18T17:21:20.299Z"
-    },
-    {
-      "id": "4ea1bae778",
-      "title": "Bali United kalahkan PSIM Yogyakarta dengan skor 3-2",
-      "description": "Pesepak bola Bali United Remco Balk (kanan) berebut bola dengan pesepak bola PSIM Yogyakarta Yusaku Yamadera (tengah) ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/Bali-United-Lawan-Psim-181226-fik-7.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T14:37:06.000Z"
-    },
-    {
-      "id": "dec0d5ab69",
-      "title": "Jaya Raya Jakarta siap hadapi Djarum Kudus pada laga penentuan",
-      "description": "Tim bulu tangkis Jaya Raya Jakarta bakal menghadapi Djarum Kudus pada laga penentuan gelar juara nomor beregu dewasa ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/dhinda-kadek.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-18T14:35:15.000Z"
-    },
-    {
-      "id": "47572601a1",
-      "title": "Luquinhas antar Persita Tangerang kalahkan Persebaya Surabaya 1-0",
-      "description": "Gol tunggal Luquinhas mengantarkan Persita Tangerang mengalahkan Persebaya Surabaya dengan skor 1-0 pada pekan ke-15 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/05/18/Afrika.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T14:13:29.000Z"
     }
   ]
 }
