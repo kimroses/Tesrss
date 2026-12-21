@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-20T23:02:27.945Z",
+  "updatedAt": "2026-12-21T03:52:17.883Z",
   "articles": [
+    {
+      "id": "d7cfe1636a",
+      "title": "Timnas Esports Indonesia Juara Umum World Esports Championship 2026, Herindra: Luar Biasa!",
+      "description": "Timnas Esports Indonesia menjadi juara umum setelah mengoleksi tiga medali emas dan satu perunggu&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-21T03:52:17.098Z"
+    },
+    {
+      "id": "dceed86c7d",
+      "title": "Valentino Rossi Murka kepada Agostini soal Marc Marquez: Sebaiknya Tutup Mulut!",
+      "description": "Valentino Rossi kesal dengan Giacomo Agostini yang meminta dirinya makan malam dengan Marc Marquez.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-21T03:52:17.098Z"
+    },
+    {
+      "id": "4c92801785",
+      "title": "SEA Games 2027 Pertandingkan Voli Pantai, Kontingen Indonesia Berpeluang Sabet Emas!",
+      "description": "Malaysia akhirnya memutuskan Voli Pantai tetap dipertandingkan di SEA Games 2027&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-21T03:52:17.097Z"
+    },
     {
       "id": "39b979c454",
       "title": "Raul Fernandez Gantikan Marc Marquez di Ducati, Aleix Espargaro: Aprilia Semakin Lemah!",
@@ -456,30 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/05/18/Afrika.jpg",
       "category": "sepakbola",
       "ts": "2026-12-18T14:13:29.000Z"
-    },
-    {
-      "id": "3aecc318e9",
-      "title": "Persik Kediri tundukkan Java United 2-1",
-      "description": "Persik Kediri menundukkan tim tamu Java United FC dengan skor 2-1 dalam lanjutan kompetisi sepak bola Super League ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/18/persik-kediri-menang-atas-java-united-fc-2932814.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T14:06:52.000Z"
-    },
-    {
-      "id": "7c9318537a",
-      "title": "Carlos Pena nilai skorsing dua laga untuk Ryuji Utomo mengejutkan",
-      "description": "Pelatih Persita Tangerang Carlos Pena menilai hukuman larangan bermain dua pertandingan untuk Ryuji Utomo sebagai ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/05/03/Persita-Tangerang-dikalahkan-PSBS-Biak-03042025-gp-5.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-18T11:17:48.000Z"
-    },
-    {
-      "id": "903cdebecb",
-      "title": "Kimi Antonelli Juara Dunia, Bos Mercedes Prediksi F1 2027 Bakal Lebih Ringan bagi George Russell",
-      "description": "Kimi Antonelli Juara Dunia, Bos Mercedes Prediksi F1 2027 Bakal Lebih Ringan bagi George Russell&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-18T10:18:34.772Z"
     }
   ]
 }
