@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T20:45:45.413Z",
+  "updatedAt": "2026-12-22T02:59:33.879Z",
   "articles": [
+    {
+      "id": "7a2423444d",
+      "title": "Eks Bos Yamaha Akui Jorge Lorenzo Direkrut untuk Gantikan Valentino Rossi",
+      "description": "Eks bos Yamaha, Lin Jarvis, mengakui Jorge Lorenzo direkrut untuk menggantikan Valentino Rossi.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-22T02:59:33.044Z"
+    },
+    {
+      "id": "9bfa5ec4dc",
+      "title": "Persib akan sangat sulit dikalahkan Pathum United",
+      "description": "Total 15 pertandingan akan dijalani Persib Bandung dan BG Pathum United sebelum kedua klub Asia Tenggara ini berhadapan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/persib-menang-atas-arema-fc-2933699.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T02:57:26.000Z"
+    },
     {
       "id": "80ee8c29d5",
       "title": "Kata Pebulu Tangkis Shi Yu Qi Usai Menang Susah Payah Lawan Robot",
@@ -464,22 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/20/pupuk-kaltim-a.jpg",
       "category": "bulutangkis",
       "ts": "2026-12-19T13:51:58.000Z"
-    },
-    {
-      "id": "e5df2deb74",
-      "title": "Balas Dendam ke Makedonia Utara, Timnas Dota 2 Indonesia Selangkah Lagi Juara Dunia WEC 2026",
-      "description": "Balas Dendam ke Makedonia Utara, Timnas Dota 2 Indonesia Selangkah Lagi Juara Dunia WEC 2026.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-19T13:49:29.135Z"
-    },
-    {
-      "id": "0802363bc2",
-      "title": "Panjat Tebing hingga Voli Pantai Masuk SEA Games 2027, Menpora Erick Thohir Puji Peran KOI",
-      "description": "Panjat Tebing hingga Voli Pantai Masuk SEA Games 2027, Menpora Erick Thohir Puji Peran KOI.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-19T13:49:29.135Z"
     }
   ]
 }
