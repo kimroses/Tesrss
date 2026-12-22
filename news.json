@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-22T10:58:32.309Z",
+  "updatedAt": "2026-12-22T18:43:19.109Z",
   "articles": [
+    {
+      "id": "e431154e4e",
+      "title": "Narantraya Jeihan Widjaya Sabet Emas Kejurnas Pordasi 2026 Kelas Jumping U14",
+      "description": "Narantraya Jeihan Widjaya kembali tampil gemilang di Kejuaraan Nasional Pordasi 2026.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-22T18:43:18.115Z"
+    },
+    {
+      "id": "72e861ebfe",
+      "title": "Gara-Gara Cedera, Megawati Hangestri Gagal Masuk Skuad All-Star Liga Voli Korea Selatan 2026-2027",
+      "description": "Megawati Hangestri Absen dari All-Star Liga Voli Korea 2026-2027, Hyundai Hillstate Tetap Kirim Dua Wakil.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-22T18:43:18.115Z"
+    },
+    {
+      "id": "36854ac36f",
+      "title": "Ribuan Pesepak Bola Muda Ikuti Road to MILO National Football Championship 2027",
+      "description": "Pemain sepak bola muda mengikuti kompetisi Road to MILO National Football Championship 2027 di On Pitch Sports Hub, Palembang, Minggu (21/12/2026).Kompetisi yang diselenggarakan Nestle MILO melalui gerakan MILO ACTIV Indonesia bersama Yayasan Garuda Anak Nusantara (GAN) tersebut melibatkan lebih dari 11.500 pesepak bola muda kategori U-9 dan U-11 di 30 kota di Indonesia. &nbsp; Kegiatan ini bertujuan memberikan kesempatan bagi anak-anak untuk mengembangkan potensi dan keterampilan sepak bola, memperoleh pengalaman bertanding, serta menanamkan nilai-nilai sportivitas sejak dini.",
+      "media": "",
+      "category": "sepakbola",
+      "ts": "2026-12-22T18:43:18.114Z"
+    },
+    {
+      "id": "f940d7e36d",
+      "title": "Sosok Ini Diduga Penyebab Hubungan Valentino Rossi dengan Marc Marquez Rusak sejak 2015",
+      "description": "Sosok satu ini diduga jadi penyebab hubungan Valentino Rossi dengan Marc Marquez rusak sejak 2015.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-22T18:43:18.113Z"
+    },
+    {
+      "id": "c01e64902c",
+      "title": "Persija naik ke peringkat pertama seusai hajar Persijap 4-1",
+      "description": "Persija Jakarta naik ke peringkat pertama klasemen sementara BRI Super League seusai menghajar Persijap Jepara dengan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/Persija-Jakarta-kalahkan-Bali-United-121226-MRH-2_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T14:49:39.000Z"
+    },
+    {
+      "id": "57e0dc8498",
+      "title": "Persik Kediri permalukan tuan rumah Persebaya 2-0",
+      "description": "Persik Kediri mempermalukan tuan rumah Persebaya Surabaya dengan skor 2-0 dalam pertandingan pekan ke-16 BRI Super ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/838052.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T14:40:10.000Z"
+    },
+    {
+      "id": "3b4d1865ac",
+      "title": "Tolic pastikan seluruh pemain Persib siap hadapi Bhayangkara FC",
+      "description": "Pelatih Persib Bandung Igor Tolic memastikan seluruh pemainnya dalam kondisi siap untuk menghadapi Bhayangkara FC pada ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/IMG_6388.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T13:45:38.000Z"
+    },
+    {
+      "id": "1f8a1b23b6",
+      "title": "Mitchell Baker dikabarkan diminati klub Ligue 1 Toulouse",
+      "description": "Striker muda Timnas Indonesia Mitchell Baker dikabarkan diminati klub Ligue 1 atau Liga Prancis, Toulouse, berdasarkan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/07/27/Piala-AFF-Indonesia-Lawan-Kamboja-270726-bay-7_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T13:10:45.000Z"
+    },
+    {
+      "id": "8f5de563cb",
+      "title": "Indonesia masuk Grup C Piala Asia U17 Putri 2027 bersama Jepang",
+      "description": "Timnas Putri U17 Indonesia resmi masuk ke Grup C bersama Jepang, Australia, dan Vietnam pada Piala Asia Putri U17 2027 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/05/02/Latihan-Timnas-Putri-U17-020526-Ada-1A.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T13:04:23.000Z"
+    },
+    {
+      "id": "9dc8b52cb0",
+      "title": "Victor Lai ingin ikuti jejak kejayaan Viktor Axelsen",
+      "description": "Tunggal putra Kanada Victor Lai ingin mengikuti jejak kejayaan Viktor Axelsen setelah untuk pertama kalinya bertemu ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/Viktor-Axelsen-Victor-Lai.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-22T12:47:19.000Z"
+    },
+    {
+      "id": "3b0dff04c0",
+      "title": "PSIM Yogyakarta tekuk Garudayaksa FC 3-1 di Stadion Sultan Agung",
+      "description": "PSIM Yogyakarta mengalahkan Garudayaksa FC dengan skor 3-1 dalam pertandingan pekan ke-16 BRI Super League 2026/2027 di ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/302660.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T12:12:39.000Z"
+    },
+    {
+      "id": "6f91911a57",
+      "title": "PSS menolak menyerah, paksa Java United bermain imbang 3-3",
+      "description": "PSS Sleman menunjukkan semangat menolak menyerah setelah berhasil memaksa tim tuan rumah Java United untuk bermain ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/java-united-imbang-lawan-pss-sleman-2935139.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T12:05:36.000Z"
+    },
+    {
+      "id": "c5cc88c365",
+      "title": "Ditahan imbang Bali, Dewa United gagal menjauh di puncak klasemen",
+      "description": "Dewa United Banten FC gagal menjauh di puncak klasemen BRI Super League 2026/27 setelah ditahan imbang Bali United ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/17/Dewa-United-kalahkan-Isenmulang-Kalteng-FC-171226-Fhs-7A.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-22T11:59:49.000Z"
+    },
     {
       "id": "4e9d681399",
       "title": "Hasil Drawing Badminton Asia Mixed Team Championship 2027: Indonesia Segrup dengan Malaysia!",
@@ -376,110 +480,6 @@
       "media": "",
       "category": "lainnya",
       "ts": "2026-12-20T15:32:15.729Z"
-    },
-    {
-      "id": "0e356485cf",
-      "title": "Triathlon Resmi Masuk SEA Games 2027, Indonesia Bidik Prestasi Maksimal",
-      "description": "Triathlon resmi masuk SEA Games 2027.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-20T15:32:15.729Z"
-    },
-    {
-      "id": "9b8b36de9b",
-      "title": "PB Jaya Raya Jadi Kampiun Kejurnas PBSI 2026!",
-      "description": "PB Jaya Raya jadi kampiun Kejurnas PBSI 2026!&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-20T15:32:15.728Z"
-    },
-    {
-      "id": "c68e2a5e78",
-      "title": "Pelatih Persib sebut Arema FC tim tangguh dan menyulitkan",
-      "description": "Pelatih Persib Bandung Igor Tolic mengakui Arema FC merupakan tim tangguh sekaligus menyulitkan, meski klub yang ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/1001689596.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-20T15:27:12.000Z"
-    },
-    {
-      "id": "199171130d",
-      "title": "Arema kalah 3-6 dari Persib, Andre Caldas putuskan hengkang",
-      "description": "Pelatih Arema FC Andre Caldas memutuskan meninggalkan klub berjuluk Singo Edan tersebut setelah menjalani pertandingan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/1001689534.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-20T14:30:07.000Z"
-    },
-    {
-      "id": "2e48b51067",
-      "title": "Taklukkan Djarum, Jaya Raya juarai beregu campuran Kejurnas PBSI",
-      "description": "PB Jaya Raya Jakarta menjuarai nomor beregu dewasa campuran Divisi 1 Hydroplus Kejuaraan Nasional PBSI 2026 setelah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/jaya-raya-seti.jpg.jpeg",
-      "category": "bulutangkis",
-      "ts": "2026-12-20T14:22:22.000Z"
-    },
-    {
-      "id": "49d5310636",
-      "title": "Skuad nyaris lengkap, Isenmulang bidik tiga poin atas PSM",
-      "description": "Isenmulang Kalteng FC membidik kemenangan atas PSM Makassar dengan kekuatan skuad yang nyaris lengkap untuk memperbaiki ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/1002092150.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-20T13:43:04.000Z"
-    },
-    {
-      "id": "3ec0b7bfee",
-      "title": "Hadapi Persekat, Persikota bidik kemenangan demi posisi kedua",
-      "description": "Persikota Tangerang membidik kemenangan atas Persekat Tegal pada pertandingan pekan ke-10 Liga Nusantara 2026/2027 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/WhatsApp-Image-2026-12-20-at-19.06.12.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-20T12:55:38.000Z"
-    },
-    {
-      "id": "cc1324347b",
-      "title": "Persinab buru gol cepat demi jaga asa tiga besar Liga Nusantara",
-      "description": "Persinab FC membidik gol cepat saat menghadapi PS Ngada untuk menjaga peluang menembus tiga besar klasemen Grup C Liga ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/1001120665.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-20T12:50:52.000Z"
-    },
-    {
-      "id": "6f0bd31eb5",
-      "title": "Drama sembilan gol, Persib bangkit dan hajar Arema 6-3",
-      "description": "Persib Bandung bangkit dari ketertinggalan dengan mencetak empat gol pada pengujung pertandingan untuk mengalahkan tuan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-3.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-20T12:40:03.000Z"
-    },
-    {
-      "id": "7bb4680f44",
-      "title": "Trigol Bagus Kahfi warnai pesta enam gol Barito atas PSBS Biak",
-      "description": "Barito Putera meraih kemenangan telak 6-0 atas PSBS Biak berkat tiga gol Bagus Kahfi pada pertandingan pekan ke-14 Grup ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/IMG_7491.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-20T12:03:53.000Z"
-    },
-    {
-      "id": "68858c5374",
-      "title": "Bungkam Sumsel United 1-0, PSPS gusur PSMS dari puncak klasemen",
-      "description": "PSPS Pekanbaru merebut puncak klasemen Grup A Pegadaian Championship 2026/2027 setelah mengalahkan Sumsel United dengan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/PSPSPekanbaru.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-20T11:23:15.000Z"
-    },
-    {
-      "id": "6a00b351f7",
-      "title": "Debut manis Hevindo Balikpapan, langsung juara Kejurnas PBSI",
-      "description": "Tim PB Hevindo Balikpapan menjuarai nomor beregu dewasa campuran Divisi 2 Hydroplus Kejuaraan Nasional (Kejurnas) PBSI ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/pb-herviindo.jpg.jpeg",
-      "category": "bulutangkis",
-      "ts": "2026-12-20T11:10:31.000Z"
-    },
-    {
-      "id": "72a88bb09c",
-      "title": "Timnas DOTA 2 Indonesia Juara WEC 2026!",
-      "description": "Timnas DOTA 2 Indonesia berhasil jadi juara di WEC 2026.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-20T09:54:09.820Z"
     }
   ]
 }
