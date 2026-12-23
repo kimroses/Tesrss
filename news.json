@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-23T08:17:23.509Z",
+  "updatedAt": "2026-12-23T17:00:12.139Z",
   "articles": [
+    {
+      "id": "2dd4fa8632",
+      "title": "Bangun Ekosistem Bermain Sehat, Higgs Games Island Beberkan Lima Karakteristik",
+      "description": "Bangun Ekosistem Bermain Sehat, Higgs Games Island Beberkan Lima Karakteristik.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-23T17:00:11.235Z"
+    },
+    {
+      "id": "29bacff409",
+      "title": "PSSI Beri Beasiswa 3 Tahun untuk Pesepakbola Muda dari Keluarga Kurang Mampu",
+      "description": "PSSI akan memberi beasiswa untuk pesepakbola muda dari keluarga kurang mampu.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-23T17:00:11.235Z"
+    },
+    {
+      "id": "e0461bcb39",
+      "title": "Soh Wooi Yik Pensiun, Herry IP Butuh Waktu Cari Partner Baru Aaron Chia",
+      "description": "Herry IP masih butuh waktu untuk mencari partner baru bagi Aaron Chia.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-23T17:00:11.235Z"
+    },
+    {
+      "id": "9dfe6d5a28",
+      "title": "Media Malaysia Ketar-ketir, Sebut Indonesia Jadi Ancaman Terbesar di Badminton Asian Mixed Team Championship 2027",
+      "description": "Media Malaysia Ketar-ketir, Sebut Indonesia Jadi Ancaman Terbesar di Badminton Asian Mixed Team Championship 2027&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-23T17:00:11.235Z"
+    },
+    {
+      "id": "918587d04f",
+      "title": "BWF Pakai Teknologi ALCS Mulai 2027, PBSI Harap Penerapan Berjalan Baik",
+      "description": "PBSI berharap BWF mengawal penerapan ALCS dengan baik.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-23T17:00:11.234Z"
+    },
+    {
+      "id": "7f7f70f84a",
+      "title": "Persib Bandung ditahan imbang Bhayangkara FC tanpa gol",
+      "description": "Persib Bandung harus puas bermain imbang tanpa gol saat menjamu Bhayangkara FC pada lanjutan BRI Super League 2026/2027 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/fxn-2026-12-23-2035256564BCF120EC.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T14:07:44.000Z"
+    },
+    {
+      "id": "2b2bc63eb7",
+      "title": "Madura United tahan imbang Persita Tangerang 1-1",
+      "description": "Madura United FC menahan imbang Persita Tangerang dengan skor akhir 1-1 pada laga lanjutan BRI Super League 2026/2027 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/Madura-Vs-Persita.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T11:19:53.000Z"
+    },
+    {
+      "id": "f946c98ff0",
+      "title": "Menakar peluang Indonesia di Kejuaraan Beregu Campuran Asia 2027",
+      "description": "Qingdao menyimpan kenangan manis bagi bulu tangkis Indonesia. Di kota yang terletak di pesisir timur China itu, skuad ...",
+      "media": "https://img.antaranews.com/cache/800x533/2025/02/18/1000021568.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-23T10:15:29.000Z"
+    },
+    {
+      "id": "e5890fc9e1",
+      "title": "PBSI siapkan atlet hadapi sistem garis otomatis BWF",
+      "description": "Pengurus Pusat Persatuan Bulu Tangkis Seluruh Indonesia (PP PBSI) menyiapkan langkah adaptasi atlet dan pelatih ...",
+      "media": "https://img.antaranews.com/cache/800x533/2025/10/29/Piala-Sudirman-250513-2.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-23T08:29:00.000Z"
+    },
     {
       "id": "aac8b9615b",
       "title": "3 Perubahan Aturan di Malaysia Open 2027, Nomor 1 Bikin Capek Pebulu Tangkis?",
@@ -408,78 +480,6 @@
       "media": "",
       "category": "lainnya",
       "ts": "2026-12-21T11:30:12.675Z"
-    },
-    {
-      "id": "64453241dd",
-      "title": "Era MotoGP 1.000 Cc Berakhir, Ini Motor yang Paling Banyak Raih Kemenangan",
-      "description": "Dari 14 tahun era 1.000 cc MotoGP, motor pabrikan mana yang paling sering menang? &#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-21T11:30:12.675Z"
-    },
-    {
-      "id": "044e6d6e58",
-      "title": "Pelatih Hyundai Hillstate Pusing Cari Pengganti Megawati Hangestri, Terungkap Alasannya!",
-      "description": "Dalam 2 pertandingan terakhir, Hyundai Hillstate selalu kalah. &#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-21T11:30:12.675Z"
-    },
-    {
-      "id": "1d397eb014",
-      "title": "Bukan Sepihak, Penambahan Cabor SEA Games 2027 Sudah Disetujui Negara Lain",
-      "description": "Penambahan cabor di SEA Games 2027 sudah disetujui negara-negara lain.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-21T11:30:12.674Z"
-    },
-    {
-      "id": "4d423d2785",
-      "title": "Marc Marquez Soroti Jadwal MotoGP 2027 Makin Padat, Ingatkan Kondisi Pembalap",
-      "description": "Marc Marquez setuju jika MotoGP terus dikembangkan, tapi harus jangan sampail mengorbankan kondisi pembalap.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-21T11:30:12.674Z"
-    },
-    {
-      "id": "cb424f6afd",
-      "title": "CEO Ducati Menyesal Gagal Bantu Valentino Rossi Jadi Juara Dunia MotoGP",
-      "description": "Claudio Domenicali menyesal gagal bantu Valentino Rossi jadi juara dunia MotoGP.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-21T11:30:12.674Z"
-    },
-    {
-      "id": "a56fe78dad",
-      "title": "Persija pastikan Fabio Calonego bertahan hingga 2028",
-      "description": "Manajemen Persija Jakarta memastikan pemain asing Fabio Calonego tetap menjadi bagian dari tim tersebut hingga masa ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/09/12/persija-jakarta-kalahkan-persib-bandung-2862256.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T10:28:53.000Z"
-    },
-    {
-      "id": "5ba925652a",
-      "title": "Arema FC rekrut Mauricio Souza sebagai pelatih kepala",
-      "description": "Manajemen Arema FC merekrut Mauricio Souza untuk mengisi kursi pelatih kepala yang kosong setelah hengkangnya Andre ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/1001690728.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T10:02:47.000Z"
-    },
-    {
-      "id": "2506c40b8f",
-      "title": "Persija yakin Shin bawa komposisi terbaik menangkan dua laga tandang",
-      "description": "Manajemen Persija Jakarta meyakini pelatih Shin Tae-Yong akan membawa komposisi terbaik tim untuk memenangkan dua laga ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/ab588aac-326e-4176-a087-ce642b37d3aa.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T09:44:24.000Z"
-    },
-    {
-      "id": "ae6f5c8c2d",
-      "title": "Persija gandeng Jak TV perkuat ekosistem sepak bola",
-      "description": "Persija Jakarta menggandeng stasiun televisi swasta Jak TV untuk memperkuat ekosistem industri sepak bola klub ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/f5d2f5db-5812-480b-9967-e6cd573dd3fa.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T09:04:05.000Z"
     }
   ]
 }
