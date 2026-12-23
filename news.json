@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-23T17:00:12.139Z",
+  "updatedAt": "2026-12-23T22:32:51.538Z",
   "articles": [
+    {
+      "id": "5946bd8af0",
+      "title": "Pilih Resign, Fred Vasseur Disebut Menyesal Rekrut Lewis Hamilton ke Ferrari!",
+      "description": "Fred Vasseur diyakini menyesal telah merekrut Lewis Hamilton ke Ferrari.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-23T22:32:50.490Z"
+    },
+    {
+      "id": "5bb2c60120",
+      "title": "Disindir Aprilia Kurang Italia, Bos Ducati Lenovo Beri Data Menohok!",
+      "description": "Davide Tardozzi menjawab tuduhan Ducati kurang Italia dari Aprilia.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-23T22:32:50.490Z"
+    },
+    {
+      "id": "144048dae2",
+      "title": "Alasan Ducati Tidak Bajak Pembalap VR46 untuk Gantikan Marc Marquez",
+      "description": "Ducati memilih tidak merekrut pembalap VR46 untuk gantikan Marc Marquez.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-23T22:32:50.489Z"
+    },
+    {
+      "id": "7261363358",
+      "title": "Menang Duel Lawan Robot, Shi Yu Qi: Bagus untuk Bulu Tangkis!",
+      "description": "Shi Yu Qi yakin jika teknologi itu terus berkembang, justru bakal bagus buat bulu tangkis.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-23T22:32:50.488Z"
+    },
+    {
+      "id": "d221c734f7",
+      "title": "Persita Tangerang fokus pemulihan fisik jelang hadapi Arema FC",
+      "description": "Pelatih Persita Tangerang Carlos Pena menjelaskan tim asuhannya fokus melakukan pemulihan fisik menjelang laga ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/madura-united-imbang-lawan-persita-tangerang-2935823.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T20:08:20.000Z"
+    },
+    {
+      "id": "2ac21dc86e",
+      "title": "Arema FC percaya diri bisa sulitkan Borneo FC",
+      "description": "Pelatih Arema FC Mauricio Souza percaya diri tim asuhannya bisa menyulitkan Borneo FC pada pekan ke-16 BRI Super League ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-2.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T19:51:31.000Z"
+    },
+    {
+      "id": "5b52af79ba",
+      "title": "Adam Alis masih optimistis Persib dapat pertahankan gelar juara",
+      "description": "Pemain Persib Bandung Adam Alis mengaku masih optimistis timnya dapat mempertahankan gelar kompetisi sepak bola teratas ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/04/30/20260430_211900_Gallery.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T19:43:03.000Z"
+    },
+    {
+      "id": "8cd546c11f",
+      "title": "Igor apresiasi perjuangan Persib Bandung saat diimbangi Bhayangkara FC",
+      "description": "Pelatih Persib Bandung Igor Tolic mengapresiasi perjuangan tim asuhannya saat ditahan imbang 0-0 oleh Bhayangkara FC ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/persib-bandung-imbang-melawan-bhayangkara-lampung-2936018.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T19:36:35.000Z"
+    },
+    {
+      "id": "016b1ff3db",
+      "title": "PSIM ingin terus menjauh dari zona degradasi",
+      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic menegaskan timnya ingin terus menjauh dari zona degradasi setelah kini ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/psim-yogyakarta-menang-atas-garudayaksa-fc-2935184.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T19:26:06.000Z"
+    },
+    {
+      "id": "a79e930010",
+      "title": "Ze Gomes puas Madura United amankan satu poin kontra Persita Tangerang",
+      "description": "Pelatih Madura United Ze Gomes mengaku puas tim asuhannya bisa mengamankan satu poin kontra Persita Tangerang pada ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/madura-united-imbang-lawan-persita-tangerang-2935829.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T19:23:17.000Z"
+    },
+    {
+      "id": "26ef564731",
+      "title": "Carlos Pena cukup puas dengan satu poin melawan Madura United",
+      "description": "Pelatih kepala Persita Tangerang Carlos Pena mengaku cukup puas dengan hasil imbang atau satu poin melawan Madura ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/madura-united-imbang-lawan-persita-tangerang-2935832.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-23T19:19:05.000Z"
+    },
     {
       "id": "2dd4fa8632",
       "title": "Bangun Ekosistem Bermain Sehat, Higgs Games Island Beberkan Lima Karakteristik",
@@ -392,94 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-21T20:45:44.637Z"
-    },
-    {
-      "id": "6cdad39ab8",
-      "title": "Makin Dekat dengan Masyarakat Ibu Kota, Persija Jakarta Hadirkan Terobosan Baru",
-      "description": "Persija Jakarta hadirkan terobosan baru demi mendekatkan diri dengan masyarakat Ibu Kota.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-21T20:45:44.637Z"
-    },
-    {
-      "id": "6fc913a503",
-      "title": "Targetkan Prestasi di Olimpiade 2028, Indonesia Jadikan SEA Games 2027 Ajang Evaluasi",
-      "description": "Indonesia ingin menjadikan SEA Games 2027 sebagai ajang evaluasi.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-21T20:45:44.637Z"
-    },
-    {
-      "id": "87501d3176",
-      "title": "BNI dan PBSI Perkuat Pembinaan Atlet Muda, Alwi Farhan Tembus 7 Besar Dunia",
-      "description": "BNI turut mendukung penguatan ekosistem pembinaan dan regenerasi atlet bulu tangkis Indonesia.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-21T20:45:44.637Z"
-    },
-    {
-      "id": "6cb938c6de",
-      "title": "Cara Gresini Racing Akali Gaji Selangit Marc Marquez di MotoGP 2024",
-      "description": "Gresini Racing punya cara mengakali gaji Marc Marquez yang selangit itu.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-21T20:45:44.636Z"
-    },
-    {
-      "id": "2e3873823a",
-      "title": "PSIM Yogyakarta bidik kemenangan ketika jamu Garudayaksa FC",
-      "description": "Pelatih PSIM Yogyakarta Risto Vidakovic menegaskan timnya membidik kemenangan ketika menjamu Garudayaksa FC pada pekan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2024/03/03/1000827299.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T14:48:35.000Z"
-    },
-    {
-      "id": "a79df131de",
-      "title": "Ansyari Lubis tekankan pentingnya kebersamaan dan kerja keras",
-      "description": "Pelatih interim PSS Sleman Ansyari Lubis menekankan pentingnya kebersamaan dan kerja keras seluruh elemen tim dalam ...",
-      "media": "https://img.antaranews.com/cache/800x533/2022/03/28/IMG_20220328_215510.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T14:41:29.000Z"
-    },
-    {
-      "id": "361ae3f07a",
-      "title": "Persib Bandung tunjuk Goran Brasnic sebagai pelatih kiper baru",
-      "description": "Klub BRI Super League Persib Bandung resmi menunjuk pelatih asal Kroasia Goran Brasnic sebagai pelatih penjaga gawang ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/wilujeng-sumping-goran-web_jpg_1797856939865708336.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T14:33:36.000Z"
-    },
-    {
-      "id": "7c419eb59e",
-      "title": "Isenmulang FC berbagi poin dengan PSM Makassar usai bermain imbang 2-2",
-      "description": "Isenmulang Kalteng FC harus rela berbagi poin dengan PSM Makassar usai bermain imbang 2-2 pada matchday ke-16 BRI Super ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/1002094385.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T12:56:10.000Z"
-    },
-    {
-      "id": "6357d5b618",
-      "title": "Persik Kediri jaga momentum kemenangan hadapi Persebaya",
-      "description": "Persik Kediri bertekad menjaga momentum kemenangan saat menghadapi Persebaya Surabaya pada pertandingan pekan ke-16 BRI ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/833910.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T11:40:32.000Z"
-    },
-    {
-      "id": "0da4d82d20",
-      "title": "Persebaya bidik tiga poin pada laga kandang terakhir putaran pertama",
-      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi membidik tiga poin pada laga kandang terakhir putaran pertama saat ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/21/833885.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-21T11:39:02.000Z"
-    },
-    {
-      "id": "b48e4cf0b2",
-      "title": "Lisyo Sigit Tersangka Makar, ICF Tunjuk Wakapolri Jadi Plt Ketua Umum",
-      "description": "ICF resmi menunjuk Wakapolri Komjen Wahyu Hadiningrat sebagai pelaksana tugas (Plt) Ketua Umum.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-21T11:30:12.675Z"
     }
   ]
 }
