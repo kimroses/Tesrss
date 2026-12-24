@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-23T22:32:51.538Z",
+  "updatedAt": "2026-12-24T04:48:10.343Z",
   "articles": [
+    {
+      "id": "a6cb427a31",
+      "title": "Kalah Saing dari Kimi Antonelli, George Russell Disarankan Tinggalkan Mercedes",
+      "description": "Mantan kepala tim Haas, Guenther Steiner, menyarankan George Russell mempertimbangkan masa depan di F1 bersama tim lain.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-24T04:48:09.402Z"
+    },
+    {
+      "id": "c2386f8f8e",
+      "title": "Megawati Hangestri Segera Diganti, Pelatih Hyundai Hillstate Incar Pemain dengan Posisi Tak Terduga",
+      "description": "Pelatih Hyundai Hillstate akan mencari pemain kuota Asia baru untuk menggantikan Megawati Hangestri. &#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-24T04:48:09.402Z"
+    },
+    {
+      "id": "34c27b9958",
+      "title": "Profil Manu Gonzalez, Juara Moto2 2026 yang Gantikan Raul Fernandez di Tim Satelit Aprilia",
+      "description": "Pada 2016, Manu Gonzalez mengikuti Red Bull MotoGP Rookies Cup sebelum meraih gelar European Cup pada 2017. &#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-24T04:48:09.402Z"
+    },
+    {
+      "id": "4f4dba25fb",
+      "title": "Kaleidoskop 2026: Dari Luka Piala Thomas, Tim Bulu Tangkis Beregu Putra Indonesia Cetak Emas Bersejarah di Asian Games 2026",
+      "description": "Kaleidoskop 2026: Dari Luka Piala Thomas, Tim Bulu Tangkis Beregu Putra Indonesia Cetak Emas Bersejarah di Asian Games 2026&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-24T04:48:09.402Z"
+    },
     {
       "id": "5946bd8af0",
       "title": "Pilih Resign, Fred Vasseur Disebut Menyesal Rekrut Lewis Hamilton ke Ferrari!",
@@ -448,38 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/17/Tay-Yung.jpg",
       "category": "sepakbola",
       "ts": "2026-12-22T06:04:52.000Z"
-    },
-    {
-      "id": "7a2423444d",
-      "title": "Eks Bos Yamaha Akui Jorge Lorenzo Direkrut untuk Gantikan Valentino Rossi",
-      "description": "Eks bos Yamaha, Lin Jarvis, mengakui Jorge Lorenzo direkrut untuk menggantikan Valentino Rossi.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-22T02:59:33.044Z"
-    },
-    {
-      "id": "9bfa5ec4dc",
-      "title": "Persib akan sangat sulit dikalahkan Pathum United",
-      "description": "Total 15 pertandingan akan dijalani Persib Bandung dan BG Pathum United sebelum kedua klub Asia Tenggara ini berhadapan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/persib-menang-atas-arema-fc-2933699.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T02:57:26.000Z"
-    },
-    {
-      "id": "80ee8c29d5",
-      "title": "Kata Pebulu Tangkis Shi Yu Qi Usai Menang Susah Payah Lawan Robot",
-      "description": "Simak kata-kata Shi Yu Qi usai menang susah payah melawan robot.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-21T20:45:44.637Z"
-    },
-    {
-      "id": "af2496224a",
-      "title": "Bukan Baru-Baru Ini, Ducati Sudah Incar Raul Fernandez sejak 2021!",
-      "description": "Ducati Corse ternyata sudah tertarik menggaet Raul Fernandez sejak lama.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-21T20:45:44.637Z"
     }
   ]
 }
