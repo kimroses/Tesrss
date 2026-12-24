@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T19:45:59.732Z",
+  "updatedAt": "2026-12-24T23:53:16.204Z",
   "articles": [
+    {
+      "id": "33053b161a",
+      "title": "Kabar Terkini Chiharu Shida, Pebulu Tangkis Cantik Jepang yang Sempat Dijodohkan dengan Ganda Putra Indonesia",
+      "description": "Kabar Terkini Chiharu Shida, Pebulu Tangkis Cantik Jepang yang Sempat Dijodohkan dengan Ganda Putra Indonesia&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-24T23:53:15.223Z"
+    },
     {
       "id": "6ca93595a6",
       "title": "Penyebab George Russell Harus Tinggalkan Mercedes di F1 2028",
@@ -472,14 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/22/302660.jpg",
       "category": "sepakbola",
       "ts": "2026-12-22T12:12:39.000Z"
-    },
-    {
-      "id": "6f91911a57",
-      "title": "PSS menolak menyerah, paksa Java United bermain imbang 3-3",
-      "description": "PSS Sleman menunjukkan semangat menolak menyerah setelah berhasil memaksa tim tuan rumah Java United untuk bermain ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/java-united-imbang-lawan-pss-sleman-2935139.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T12:05:36.000Z"
     }
   ]
 }
