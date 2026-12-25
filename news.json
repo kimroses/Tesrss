@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-25T04:32:43.101Z",
+  "updatedAt": "2026-12-25T13:00:28.958Z",
   "articles": [
+    {
+      "id": "50da25332a",
+      "title": "Terinspirasi Lewis Hamilton, Lando Norris Mulai Bangun Kehidupan di Luar F1",
+      "description": "Lando Norris meluncur program yang membantu para pembalap muda berbakat untuk menembus dunia balap serta membuat tim sendiri.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-25T13:00:28.008Z"
+    },
+    {
+      "id": "2b0a8df153",
+      "title": "5 Pembalap Terbaik di MotoGP 2026, Nomor 1 Bikin Kejutan di Akhir Musim!",
+      "description": "Berikut 5 Pembalap Terbaik di MotoGP 2026.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-25T13:00:28.007Z"
+    },
+    {
+      "id": "9af97215b1",
+      "title": "Bukan karena Gelar Juara Dunia Ke-10, Ini Momen Sederhana yang Bikin Marc Marquez Sadar Jadi Panutan",
+      "description": "Satu Kalimat Seorang Bocah yang Mengubah Cara Pandang Marc Marquez sebagai Panutan&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-25T13:00:28.007Z"
+    },
+    {
+      "id": "3e95cab2a4",
+      "title": "Penyebab Marc Marquez Tetap Latihan bak Pembalap Aktif meski Sudah Pensiun dari MotoGP",
+      "description": "Sudah Pensiun dari MotoGP, Ini Alasan Marc Marquez Tetap Latihan bak Pembalap Aktif.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-25T13:00:28.007Z"
+    },
+    {
+      "id": "e1ecb9bedd",
+      "title": "Jonatan Christie petik makna kebersamaan dalam Natal tahun ini",
+      "description": "Pebulu tangkis tunggal putra Indonesia Jonatan Christie memaknai Natal 2026 sebagai momentum untuk mensyukuri ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/06/07/Jonatan-Christie-runner-up-Indonesia-Open-2026-070626-fzn-10.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-25T09:11:31.000Z"
+    },
     {
       "id": "984d425599",
       "title": "Boy Arnez Absen karena Cedera, KB Insurance Stars Akhirnya Putus Rentetan 4 Kekalahan!",
@@ -440,46 +480,6 @@
       "media": "",
       "category": "sepakbola",
       "ts": "2026-12-22T18:43:18.114Z"
-    },
-    {
-      "id": "f940d7e36d",
-      "title": "Sosok Ini Diduga Penyebab Hubungan Valentino Rossi dengan Marc Marquez Rusak sejak 2015",
-      "description": "Sosok satu ini diduga jadi penyebab hubungan Valentino Rossi dengan Marc Marquez rusak sejak 2015.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-22T18:43:18.113Z"
-    },
-    {
-      "id": "c01e64902c",
-      "title": "Persija naik ke peringkat pertama seusai hajar Persijap 4-1",
-      "description": "Persija Jakarta naik ke peringkat pertama klasemen sementara BRI Super League seusai menghajar Persijap Jepara dengan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/13/Persija-Jakarta-kalahkan-Bali-United-121226-MRH-2_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T14:49:39.000Z"
-    },
-    {
-      "id": "57e0dc8498",
-      "title": "Persik Kediri permalukan tuan rumah Persebaya 2-0",
-      "description": "Persik Kediri mempermalukan tuan rumah Persebaya Surabaya dengan skor 2-0 dalam pertandingan pekan ke-16 BRI Super ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/838052.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T14:40:10.000Z"
-    },
-    {
-      "id": "3b4d1865ac",
-      "title": "Tolic pastikan seluruh pemain Persib siap hadapi Bhayangkara FC",
-      "description": "Pelatih Persib Bandung Igor Tolic memastikan seluruh pemainnya dalam kondisi siap untuk menghadapi Bhayangkara FC pada ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/IMG_6388.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T13:45:38.000Z"
-    },
-    {
-      "id": "1f8a1b23b6",
-      "title": "Mitchell Baker dikabarkan diminati klub Ligue 1 Toulouse",
-      "description": "Striker muda Timnas Indonesia Mitchell Baker dikabarkan diminati klub Ligue 1 atau Liga Prancis, Toulouse, berdasarkan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/07/27/Piala-AFF-Indonesia-Lawan-Kamboja-270726-bay-7_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T13:10:45.000Z"
     }
   ]
 }
