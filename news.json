@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-25T13:00:28.958Z",
+  "updatedAt": "2026-12-25T19:33:04.873Z",
   "articles": [
+    {
+      "id": "8ba1b9e8fd",
+      "title": "5 Pembalap Terbaik di F1 2026, Nomor 1 Bukan sang Juara Dunia Kimi Antonelli!",
+      "description": "Berikut 5 Pembalap Terbaik di F1 2026.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-25T19:33:03.878Z"
+    },
+    {
+      "id": "8a86879e6e",
+      "title": "Kisah Rachel/Febi, Ganda Putri Indonesia yang Melesat dari Peringkat 59 ke Delapan Besar Dunia Sepanjang 2026",
+      "description": "Kisah Febi/Rachel, Ganda Putri Indonesia Peringkat 59 yang Kini Melesat ke Delapan Besar Dunia di 2026&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-25T19:33:03.877Z"
+    },
+    {
+      "id": "8f62c716e9",
+      "title": "Format Baru Piala Thomas dan Uber Dipangkas Jadi Tiga Partai, Mantan Ratu Bulu Tangkis Mengaku Bingung",
+      "description": "Format Baru Piala Thomas dan Uber Dipangkas Jadi Tiga Partai, Mantan Ratu Bulu Tangkis Mengaku Bingung&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-25T19:33:03.877Z"
+    },
+    {
+      "id": "6e24e63fab",
+      "title": "Kisah Tony Gunawan, Legenda Bulu Tangkis yang Jadi Juara Dunia Bersama Indonesia dan Amerika Serikat",
+      "description": "Kisah Tony Gunawan, Legenda Bulu Tangkis yang Jadi Juara Dunia Bersama Indonesia dan Amerika Serikat&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-25T19:33:03.876Z"
+    },
+    {
+      "id": "156f50a2f1",
+      "title": "Andres Garcia usung misi bangkit bersama Persijap Jepara",
+      "description": "Pelatih baru Persijap Jepara Andres Garcia mengusung misi bangkit untuk mengangkat Laskar Kalinyamat keluar dari posisi ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/persija-jakarta-menang-atas-persijap-jepara-2935370.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-25T14:08:01.000Z"
+    },
+    {
+      "id": "559c625589",
+      "title": "Bali United bidik kemenangan ketika jamu Persebaya Surabaya",
+      "description": "Pelatih Bali United Johnny Jansen membidik kemenangan saat timnya menjamu Persebaya Surabaya pada pertandingan pekan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/Dewa-United-imbang-melawan-Bali-United-221226-Fhs-6_1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-25T13:40:39.000Z"
+    },
+    {
+      "id": "505e13e0f5",
+      "title": "Risto enggan bahas bursa transfer jelang PSIM tandang ke Bandung",
+      "description": "Pelatih PSIM Yogyakarta Risto Vidakovic enggan membahas rencana pergerakan tim pada bursa transfer paruh musim ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-7a.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-25T13:30:46.000Z"
+    },
+    {
+      "id": "ed5b7b707b",
+      "title": "Persik Kediri waspadai kekuatan lini serang Bhayangkara Lampung FC",
+      "description": "Persik Kediri mewaspadai kekuatan lini serang Bhayangkara Lampung FC dalam laga terakhir putaran pertama kompetisi ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/25/1001125946.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-25T13:27:15.000Z"
+    },
+    {
+      "id": "4b522e53da",
+      "title": "Ansyari Lubis tekankan kesiapan mental PSS Sleman jelang jamu Persija",
+      "description": "Pelatih interim PSS Sleman Ansyari Lubis menekankan pentingnya kesiapan mental skuad asuhannya menjelang pertandingan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/24/garudayaksa-fc-kalahkan-pss-sleman-2913499.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-25T13:21:56.000Z"
+    },
+    {
+      "id": "71d9d45af0",
+      "title": "Teja Paku Alam lampaui rekor penampilan I Made Wirawan di Persib",
+      "description": "Penjaga gawang Persib Bandung Teja Paku Alam menorehkan catatan istimewa dalam perjalanan kariernya setelah resmi ...",
+      "media": "https://img.antaranews.com/cache/800x533/2023/03/13/98.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-25T13:18:44.000Z"
+    },
+    {
+      "id": "0321361029",
+      "title": "Jadwal Super League: Persija Jakarta bidik juara paruh musim",
+      "description": "Persija Jakarta membidik predikat juara paruh musim BRI Super League 2025/2026 ketika bertandang ke markas PSS Sleman ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/Tae-Yong.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-25T13:09:04.000Z"
+    },
     {
       "id": "50da25332a",
       "title": "Terinspirasi Lewis Hamilton, Lando Norris Mulai Bangun Kehidupan di Luar F1",
@@ -392,94 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/10/26/625329.jpg",
       "category": "sepakbola",
       "ts": "2026-12-23T06:06:06.000Z"
-    },
-    {
-      "id": "2f74384215",
-      "title": "Persita fokus pulihkan fisik untuk hadapi Madura United",
-      "description": "Pelatih Persita Carlos Pena mengatakan timnya memprioritaskan pemulihan kondisi fisik untuk menghadapi Madura ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/08/27/IMG-20260827-WA0003_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T05:37:17.000Z"
-    },
-    {
-      "id": "4a18d0d3a3",
-      "title": "Kisah Haru Race Engineer Max Verstappen, Hampir Menyerah Kejar Gelar Juara Dunia F1 2021",
-      "description": "Race Engineer Max Verstappen, Gianpiero Lambiase, hampir menyerah di seri terakhir F1 2021.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-23T00:08:51.243Z"
-    },
-    {
-      "id": "ac13c19137",
-      "title": "Indonesia Juara Umum WEC 2026, Menpora Erick Bidik Prestasi di SEA Games 2027",
-      "description": "Menpora Erick Thohir membidik prestasi terbaik dari cabor esports di SEA Games 2027.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-23T00:08:51.243Z"
-    },
-    {
-      "id": "f72b2f0312",
-      "title": "Marc Marquez Akui Ilmu Berharga dari Valentino Rossi Bantu Jadi Juara Dunia MotoGP 2026",
-      "description": "Marc Marquez mengaku mencuri ilmu berharga dari Valentino Rossi yang membantunya jadi juara dunia MotoGP 2026.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-23T00:08:51.242Z"
-    },
-    {
-      "id": "77c840da28",
-      "title": "Macan Kemayoran di puncak klasemen usai tundukkan Persijap Jepara",
-      "description": "Pesepak bola Persijap Jepara Sergio Chica Villares (kiri) berebut bola dengan pesepak bola Persija Jakarta Victor ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/Persija-Jakarta-menang-atas-Persijap-Jepara-221226-6.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T23:49:48.000Z"
-    },
-    {
-      "id": "5b8268f68e",
-      "title": "Tahun 2026, tahun spesial untuk Timnas Indonesia",
-      "description": "Tahun 2026 menjadi momen spesial bagi sepak bola Indonesia berkat pencapaian membanggakan yang dicatatkan tim Garuda, ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/12/Indonesia-juara-FIFA-ASEAN-Cup-2026-051026-Riv-5.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T22:11:51.000Z"
-    },
-    {
-      "id": "f68dba4fd3",
-      "title": "Marcos Reina: Persik tampil solid saat kalahkan Persebaya",
-      "description": "Pelatih Persik Kediri Marcos Reina Torres mengatakan, timnya tampil solid saat mengalahkan tuan rumah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/838299.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T21:34:59.000Z"
-    },
-    {
-      "id": "6786fe20b1",
-      "title": "Persebaya ditumbangkan Persik, Uston sebut cedera jadi penyebab",
-      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi mengatakan, cedera pemain yang terjadi secara bergantian menjadi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/838298.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T21:11:41.000Z"
-    },
-    {
-      "id": "e431154e4e",
-      "title": "Narantraya Jeihan Widjaya Sabet Emas Kejurnas Pordasi 2026 Kelas Jumping U14",
-      "description": "Narantraya Jeihan Widjaya kembali tampil gemilang di Kejuaraan Nasional Pordasi 2026.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-22T18:43:18.115Z"
-    },
-    {
-      "id": "72e861ebfe",
-      "title": "Gara-Gara Cedera, Megawati Hangestri Gagal Masuk Skuad All-Star Liga Voli Korea Selatan 2026-2027",
-      "description": "Megawati Hangestri Absen dari All-Star Liga Voli Korea 2026-2027, Hyundai Hillstate Tetap Kirim Dua Wakil.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-22T18:43:18.115Z"
-    },
-    {
-      "id": "36854ac36f",
-      "title": "Ribuan Pesepak Bola Muda Ikuti Road to MILO National Football Championship 2027",
-      "description": "Pemain sepak bola muda mengikuti kompetisi Road to MILO National Football Championship 2027 di On Pitch Sports Hub, Palembang, Minggu (21/12/2026).Kompetisi yang diselenggarakan Nestle MILO melalui gerakan MILO ACTIV Indonesia bersama Yayasan Garuda Anak Nusantara (GAN) tersebut melibatkan lebih dari 11.500 pesepak bola muda kategori U-9 dan U-11 di 30 kota di Indonesia. &nbsp; Kegiatan ini bertujuan memberikan kesempatan bagi anak-anak untuk mengembangkan potensi dan keterampilan sepak bola, memperoleh pengalaman bertanding, serta menanamkan nilai-nilai sportivitas sejak dini.",
-      "media": "",
-      "category": "sepakbola",
-      "ts": "2026-12-22T18:43:18.114Z"
     }
   ]
 }
