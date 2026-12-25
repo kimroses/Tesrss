@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T23:53:16.204Z",
+  "updatedAt": "2026-12-25T04:32:43.101Z",
   "articles": [
+    {
+      "id": "984d425599",
+      "title": "Boy Arnez Absen karena Cedera, KB Insurance Stars Akhirnya Putus Rentetan 4 Kekalahan!",
+      "description": "Tanpa Boy Arnez, KB Insurance Stars berhasil memetik kemenangan sekaligus mengakhiri rentetan 4 kekalahan beruntun. &#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-25T04:32:42.313Z"
+    },
+    {
+      "id": "acd9454454",
+      "title": "Dani Pedrosa Ungkap Hal Mustahil yang Bisa Dilakukan Marc Marquez: Jatuh 5 Kali tapi Tetap Menang!",
+      "description": "Marc Marquez bisa saja menghancurkan sejumlah motor saat sesi sebelum balapan, tapi ujung-ujungnya berhasil podium hingga menang lomba. &#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-25T04:32:42.313Z"
+    },
+    {
+      "id": "c8522608ac",
+      "title": "Pernah Hajar Conor McGregor 2 Kali, Mantan Petarung UFC Ini Ungkap Kerusakan Otak Permanen",
+      "description": "Mantan petarung UFC Dustin Poirier mengaku mengalami kerusakan otak permanen setelah pensiun dari mixed martial arts (MMA).&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-25T04:32:42.312Z"
+    },
     {
       "id": "33053b161a",
       "title": "Kabar Terkini Chiharu Shida, Pebulu Tangkis Cantik Jepang yang Sempat Dijodohkan dengan Ganda Putra Indonesia",
@@ -456,30 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/07/27/Piala-AFF-Indonesia-Lawan-Kamboja-270726-bay-7_1.jpg",
       "category": "sepakbola",
       "ts": "2026-12-22T13:10:45.000Z"
-    },
-    {
-      "id": "8f5de563cb",
-      "title": "Indonesia masuk Grup C Piala Asia U17 Putri 2027 bersama Jepang",
-      "description": "Timnas Putri U17 Indonesia resmi masuk ke Grup C bersama Jepang, Australia, dan Vietnam pada Piala Asia Putri U17 2027 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/05/02/Latihan-Timnas-Putri-U17-020526-Ada-1A.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T13:04:23.000Z"
-    },
-    {
-      "id": "9dc8b52cb0",
-      "title": "Victor Lai ingin ikuti jejak kejayaan Viktor Axelsen",
-      "description": "Tunggal putra Kanada Victor Lai ingin mengikuti jejak kejayaan Viktor Axelsen setelah untuk pertama kalinya bertemu ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/Viktor-Axelsen-Victor-Lai.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-22T12:47:19.000Z"
-    },
-    {
-      "id": "3b0dff04c0",
-      "title": "PSIM Yogyakarta tekuk Garudayaksa FC 3-1 di Stadion Sultan Agung",
-      "description": "PSIM Yogyakarta mengalahkan Garudayaksa FC dengan skor 3-1 dalam pertandingan pekan ke-16 BRI Super League 2026/2027 di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/302660.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-22T12:12:39.000Z"
     }
   ]
 }
