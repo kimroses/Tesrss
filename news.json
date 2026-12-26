@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-26T18:37:36.943Z",
+  "updatedAt": "2026-12-26T23:22:47.170Z",
   "articles": [
+    {
+      "id": "750bae61a5",
+      "title": "Pedro Acosta Punya Cara Unik Redakan Stres sebelum Balapan MotoGP, Sampai Usil ke Mekanik",
+      "description": "Pedro Acosta lebih memilih bercanda dengan timnya untuk mengurangi tekanan jelang balapan. &#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T23:22:46.124Z"
+    },
+    {
+      "id": "16be8c165f",
+      "title": "Francesco Bagnaia Terpuruk di Ducati, Aprilia Siap Kembalikan Pecco ke Performa Terbaik?",
+      "description": "Direktur Teknis Aprilia, Fabiano Sterlacchini, yakin timnya bisa menjadi tempat sempurna bagi Francesco Bagnaia untuk menemukan kembali kepercayaan dirinya.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T23:22:46.124Z"
+    },
+    {
+      "id": "f512132bad",
+      "title": "Mantan Pemain Real Madrid Beri Nasihat kepada Arda Guler, Singgung Disiplin dan Mentalitas",
+      "description": "Arda Guler menjadi salah satu pemain andalan Jose Mourinho di Real Madrid pada musim ini.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-26T23:22:46.124Z"
+    },
     {
       "id": "c6289d0af1",
       "title": "Francesco Bagnaia Ungkap Momen Paling Menegangkan bagi Pembalap MotoGP, Ternyata Sebelum Balapan!",
@@ -456,30 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-23T22:32:50.489Z"
-    },
-    {
-      "id": "7261363358",
-      "title": "Menang Duel Lawan Robot, Shi Yu Qi: Bagus untuk Bulu Tangkis!",
-      "description": "Shi Yu Qi yakin jika teknologi itu terus berkembang, justru bakal bagus buat bulu tangkis.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T22:32:50.488Z"
-    },
-    {
-      "id": "d221c734f7",
-      "title": "Persita Tangerang fokus pemulihan fisik jelang hadapi Arema FC",
-      "description": "Pelatih Persita Tangerang Carlos Pena menjelaskan tim asuhannya fokus melakukan pemulihan fisik menjelang laga ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/24/14471.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T20:08:20.000Z"
-    },
-    {
-      "id": "2ac21dc86e",
-      "title": "Arema FC percaya diri bisa sulitkan Borneo FC",
-      "description": "Pelatih Arema FC Mauricio Souza percaya diri tim asuhannya bisa menyulitkan Borneo FC pada pekan ke-16 BRI Super League ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-2.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T19:51:31.000Z"
     }
   ]
 }
