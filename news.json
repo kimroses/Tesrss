@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-26T12:23:52.471Z",
+  "updatedAt": "2026-12-26T18:37:36.943Z",
   "articles": [
+    {
+      "id": "c6289d0af1",
+      "title": "Francesco Bagnaia Ungkap Momen Paling Menegangkan bagi Pembalap MotoGP, Ternyata Sebelum Balapan!",
+      "description": "Francesco Bagnaia mengungkap salah satu momen paling menegangkan bagi para pembalap MotoGP.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T18:37:36.057Z"
+    },
+    {
+      "id": "8afc146176",
+      "title": "Kabar Bahagia, Pebulu Tangkis Indonesia Nita Violina Marwah Resmi Menikah!",
+      "description": "Ia menikah dengan Ahdial Octa Khairulloh. &#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-26T18:37:36.057Z"
+    },
+    {
+      "id": "570e163e2b",
+      "title": "Fernando Alonso Beri Sinyal Pensiun Usai F1 2027",
+      "description": "Pada musim 2027, ia akan menginjak usia 46 tahun.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T18:37:36.056Z"
+    },
+    {
+      "id": "d4720e4919",
+      "title": "PSM tutup putaran pertama dengan kalahkan Persijap",
+      "description": "PSM Makassar menutup putaran pertama Super League musim ini dengan mengalahkan Persijap Jepara 2-1 di Stadion ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/26/psm-makasar-menang-atas-persijap-jepara-2937632.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-26T15:52:30.000Z"
+    },
+    {
+      "id": "0fd6f99e96",
+      "title": "PSS tahan imbang Persija 2-2 di Stadion Maguwoharjo",
+      "description": "PSS Sleman menahan imbang Persija Jakarta dengan skor 2-2 pada laga lanjutan Super League 2026/2027 di Stadion ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/26/pss-sleman-imbang-melawan-persija-jakarta-2937650.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-26T15:46:36.000Z"
+    },
+    {
+      "id": "375331470a",
+      "title": "Dewa United ke puncak klasemen usai menang 5-0 atas Java United",
+      "description": "Dewa United Banten FC mengambil alih puncak klasemen sementara Super League 2026/2027 dari Persija Jakarta seusai ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/26/dewa-united-menang-atas-java-united-2937533.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-26T12:42:03.000Z"
+    },
+    {
+      "id": "b5c2a81503",
+      "title": "Bali United tumbangkan Persebaya 4-0",
+      "description": "Bali United tumbangkan Persebaya Surabaya dengan skor 4-0 pada laga pekan ke-17 Super League 2026/2027 di Stadion ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/26/Bali-United-Kalahkan-Persebaya-Surabaya-261226-fik-4.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-26T12:39:27.000Z"
+    },
     {
       "id": "281c76c0b8",
       "title": "Fernando Alonso Ungkap 4 Pembalap Terbaik, Kimi Antonelli Justru Tak Masuk!",
@@ -424,62 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-2.jpg",
       "category": "sepakbola",
       "ts": "2026-12-23T19:51:31.000Z"
-    },
-    {
-      "id": "5b52af79ba",
-      "title": "Adam Alis masih optimistis Persib dapat pertahankan gelar juara",
-      "description": "Pemain Persib Bandung Adam Alis mengaku masih optimistis timnya dapat mempertahankan gelar kompetisi sepak bola teratas ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/04/30/20260430_211900_Gallery.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T19:43:03.000Z"
-    },
-    {
-      "id": "8cd546c11f",
-      "title": "Igor apresiasi perjuangan Persib Bandung saat diimbangi Bhayangkara FC",
-      "description": "Pelatih Persib Bandung Igor Tolic mengapresiasi perjuangan tim asuhannya saat ditahan imbang 0-0 oleh Bhayangkara FC ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/persib-bandung-imbang-melawan-bhayangkara-lampung-2936018.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T19:36:35.000Z"
-    },
-    {
-      "id": "016b1ff3db",
-      "title": "PSIM ingin terus menjauh dari zona degradasi",
-      "description": "Pelatih kepala PSIM Yogyakarta Risto Vidakovic menegaskan timnya ingin terus menjauh dari zona degradasi setelah kini ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/psim-yogyakarta-menang-atas-garudayaksa-fc-2935184.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T19:26:06.000Z"
-    },
-    {
-      "id": "a79e930010",
-      "title": "Ze Gomes puas Madura United amankan satu poin kontra Persita Tangerang",
-      "description": "Pelatih Madura United Ze Gomes mengaku puas tim asuhannya bisa mengamankan satu poin kontra Persita Tangerang pada ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/madura-united-imbang-lawan-persita-tangerang-2935829.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T19:23:17.000Z"
-    },
-    {
-      "id": "26ef564731",
-      "title": "Carlos Pena cukup puas dengan satu poin melawan Madura United",
-      "description": "Pelatih kepala Persita Tangerang Carlos Pena mengaku cukup puas dengan hasil imbang atau satu poin melawan Madura ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/madura-united-imbang-lawan-persita-tangerang-2935832.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T19:19:05.000Z"
-    },
-    {
-      "id": "2dd4fa8632",
-      "title": "Bangun Ekosistem Bermain Sehat, Higgs Games Island Beberkan Lima Karakteristik",
-      "description": "Bangun Ekosistem Bermain Sehat, Higgs Games Island Beberkan Lima Karakteristik.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-23T17:00:11.235Z"
-    },
-    {
-      "id": "29bacff409",
-      "title": "PSSI Beri Beasiswa 3 Tahun untuk Pesepakbola Muda dari Keluarga Kurang Mampu",
-      "description": "PSSI akan memberi beasiswa untuk pesepakbola muda dari keluarga kurang mampu.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-23T17:00:11.235Z"
     }
   ]
 }
