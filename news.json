@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-26T04:29:56.952Z",
+  "updatedAt": "2026-12-26T12:23:52.471Z",
   "articles": [
+    {
+      "id": "281c76c0b8",
+      "title": "Fernando Alonso Ungkap 4 Pembalap Terbaik, Kimi Antonelli Justru Tak Masuk!",
+      "description": "Fernando Alonso mengungkapkan 4 pembalap F1 terbaik yang ada di grid saat ini.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T12:23:51.669Z"
+    },
+    {
+      "id": "f7a954caa3",
+      "title": "Unik! Pembalap MotoGP Ini Selalu Pakai Pakaian Dalam yang Sama sebelum Balapan",
+      "description": "Fermin Aldeguer memiliki ritual unit sebelum balapan yakni memakai pakaian dalam yang sama, selain bangun dan makan di jam yang selalu sama. &#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T12:23:51.669Z"
+    },
+    {
+      "id": "0d0afa2864",
+      "title": "Bagaimana jika Veda Ega Pratama Balapan di Moto2 2027?",
+      "description": "Pembalap Indonesia Veda Ega Pratama berpeluang balapan di Moto2 2027.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T12:23:51.669Z"
+    },
+    {
+      "id": "8972e75817",
+      "title": "10 Pembalap Terbaik MotoGP 2026, Nomor 2 Bukan Marco Bezzecchi",
+      "description": "Pembalap Ducati Lenovo, Marc Marquez, keluar sebagai juara sekaligus menyamai rekor Giacomo Agostini dengan torehan delapan kali juara dunia. &#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T12:23:51.669Z"
+    },
+    {
+      "id": "096840f686",
+      "title": "Profil Manuel Gonzalez, Juara Dunia Moto2 2026 yang Resmi Direkrut Trackhouse Racing untuk MotoGP 2027",
+      "description": "Manuel Gonzales promosi ke MotoGP 2027 setelah direkrut Trackhouse Racing menggantikan Raul Fernandez.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T12:23:51.669Z"
+    },
+    {
+      "id": "d4fa97005b",
+      "title": "3 Pebulu Tangkis Indonesia Paling Banyak Raih Gelar Juara BWF pada 2026",
+      "description": "Sejumlah pebulu tangkis Indonesia berhasil mengukir prestasi membanggakan sepanjang 2026.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-26T12:23:51.668Z"
+    },
+    {
+      "id": "a4da794099",
+      "title": "Persija targetkan kemenangan atas PSS untuk kunci juara paruh musim",
+      "description": "Persija Jakarta menargetkan kemenangan atas PSS Sleman untuk mengunci juara paruh musim BRI Super League ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/Tae-Yong.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-26T06:25:31.000Z"
+    },
+    {
+      "id": "248683799c",
+      "title": "Arhan: Sebagai pemain sepak bola, saya harus siap menerima kritik",
+      "description": "Bek kiri Persija Jakarta Pratama Arhan mengatakan menerima kritikan yang belakangan ini dilayangkan kepadanya ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/08/29/persija-jakarta-kalahkan-brisbane-roar-fc-2853064.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-26T06:20:35.000Z"
+    },
     {
       "id": "7c508e116a",
       "title": "Ramalan Mantan Manajer Pembalap MotoGP soal Marc Marquez Selalu Tepat",
@@ -416,70 +480,6 @@
       "media": "",
       "category": "lainnya",
       "ts": "2026-12-23T17:00:11.235Z"
-    },
-    {
-      "id": "e0461bcb39",
-      "title": "Soh Wooi Yik Pensiun, Herry IP Butuh Waktu Cari Partner Baru Aaron Chia",
-      "description": "Herry IP masih butuh waktu untuk mencari partner baru bagi Aaron Chia.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T17:00:11.235Z"
-    },
-    {
-      "id": "9dfe6d5a28",
-      "title": "Media Malaysia Ketar-ketir, Sebut Indonesia Jadi Ancaman Terbesar di Badminton Asian Mixed Team Championship 2027",
-      "description": "Media Malaysia Ketar-ketir, Sebut Indonesia Jadi Ancaman Terbesar di Badminton Asian Mixed Team Championship 2027&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T17:00:11.235Z"
-    },
-    {
-      "id": "918587d04f",
-      "title": "BWF Pakai Teknologi ALCS Mulai 2027, PBSI Harap Penerapan Berjalan Baik",
-      "description": "PBSI berharap BWF mengawal penerapan ALCS dengan baik.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T17:00:11.234Z"
-    },
-    {
-      "id": "7f7f70f84a",
-      "title": "Persib Bandung ditahan imbang Bhayangkara FC tanpa gol",
-      "description": "Persib Bandung harus puas bermain imbang tanpa gol saat menjamu Bhayangkara FC pada lanjutan BRI Super League 2026/2027 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/fxn-2026-12-23-2035256564BCF120EC.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T14:07:44.000Z"
-    },
-    {
-      "id": "2b2bc63eb7",
-      "title": "Madura United tahan imbang Persita Tangerang 1-1",
-      "description": "Madura United FC menahan imbang Persita Tangerang dengan skor akhir 1-1 pada laga lanjutan BRI Super League 2026/2027 ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/Madura-Vs-Persita.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-23T11:19:53.000Z"
-    },
-    {
-      "id": "f946c98ff0",
-      "title": "Menakar peluang Indonesia di Kejuaraan Beregu Campuran Asia 2027",
-      "description": "Qingdao menyimpan kenangan manis bagi bulu tangkis Indonesia. Di kota yang terletak di pesisir timur China itu, skuad ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/02/18/1000021568.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T10:15:29.000Z"
-    },
-    {
-      "id": "e5890fc9e1",
-      "title": "PBSI siapkan atlet hadapi sistem garis otomatis BWF",
-      "description": "Pengurus Pusat Persatuan Bulu Tangkis Seluruh Indonesia (PP PBSI) menyiapkan langkah adaptasi atlet dan pelatih ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/10/29/Piala-Sudirman-250513-2.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T08:29:00.000Z"
-    },
-    {
-      "id": "aac8b9615b",
-      "title": "3 Perubahan Aturan di Malaysia Open 2027, Nomor 1 Bikin Capek Pebulu Tangkis?",
-      "description": "Berikut 3 perubahan aturan yang berlaku di Malaysia Open 2027.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T08:17:22.521Z"
     }
   ]
 }
