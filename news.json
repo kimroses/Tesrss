@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T23:41:32.638Z",
+  "updatedAt": "2026-12-26T04:29:56.952Z",
   "articles": [
+    {
+      "id": "7c508e116a",
+      "title": "Ramalan Mantan Manajer Pembalap MotoGP soal Marc Marquez Selalu Tepat",
+      "description": "Alberto Vergani sering memberikan prediksi soal Marc Marquez yang terbukti tepat.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T04:29:55.990Z"
+    },
+    {
+      "id": "6665003a4a",
+      "title": "Bukan Pedro Acosta, Marco Bezzecchi Dijagokan Juara MotoGP 2027!",
+      "description": "Marco Bezzecchi diprediksi juara MotoGP 2027 alih-alih rider anyar Ducati Lenovo, Pedro Acosta.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-26T04:29:55.989Z"
+    },
+    {
+      "id": "ebe6225f70",
+      "title": "Persebaya bidik \"happy ending\" melawan Bali United",
+      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi membidik &ldquo;happy ending&rdquo; pada laga penutup putaran ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/persik-kediri-kalahkan-persebaya-surabaya-2935379.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-26T02:41:38.000Z"
+    },
     {
       "id": "87396090e9",
       "title": "6 Pebulu Tangkis Top Dunia yang Pensiun Sepanjang 2026, Nomor 1 Mantan Raja Tunggal Putra Dunia!",
@@ -456,30 +480,6 @@
       "media": "",
       "category": "bulutangkis",
       "ts": "2026-12-23T08:17:22.521Z"
-    },
-    {
-      "id": "17f79f9eba",
-      "title": "Penyebab Malaysia Open 2027 Digelar 11 Hari: Pebulu Tangkis Indonesia Berjaya?",
-      "description": "Malaysia Open 2027 akan digelar pada 21-31 Januari 2027 di Unifi Arena, Kuala Lumpur, Malaysia.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T08:17:22.521Z"
-    },
-    {
-      "id": "5c6f4117c1",
-      "title": "Bukti Nyata Kehebatan Veda Ega Pratama, Unggul Jauh atas sang Rekan Setim Zen Mitani!",
-      "description": "Veda Ega Pratama menampilkan performa luar biasa di Moto3 2026 bersama Honda Team Asia.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-23T08:17:22.521Z"
-    },
-    {
-      "id": "344b5ab08f",
-      "title": "BWF Terapkan Teknologi Baru pada 2027, PBSI Minta Atlet Indonesia Segera Beradaptasi",
-      "description": "Penggunaan teknologi Automated Line Call System &#40;ALCS&#41; diharapkan mampu meningkatkan akurasi dan objektivitas dalam memutuskan bola masuk atau keluar saat pertandingan.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-23T08:17:22.520Z"
     }
   ]
 }
