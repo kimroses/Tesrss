@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-26T23:22:47.170Z",
+  "updatedAt": "2026-12-27T12:38:08.813Z",
   "articles": [
+    {
+      "id": "48bca31ad7",
+      "title": "Kontrak Megawati Hangestri Belum Diputus, Hyundai Hillstate Kesulitan Cari Pengganti?",
+      "description": "Hyundai Hillstate sudah memberi tahu akan memutus kontrak Megawati Hangestri Pertiwi karena cedera.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-27T12:38:07.857Z"
+    },
+    {
+      "id": "d5d7e11282",
+      "title": "Jual Raul Fernandez ke Ducati Seharga Rp118 Miliar, Trackhouse Racing Dipuji Cerdas",
+      "description": "Trackhouse Racing dipuji cerdas karena sudah menjual Raul Fernandez ke Ducati Lenovo!&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-27T12:38:07.856Z"
+    },
+    {
+      "id": "d453dfc3ac",
+      "title": "Dua gol Brenes bungkam Persik, Bhayangkara dekati empat besar",
+      "description": "Dua gol Jefferson Brenes membawa Bhayangkara Lampung FC menundukkan Persik Kediri dengan skor 2-0 pada pekan ke-17 BRI ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/persib-bandung-imbang-melawan-bhayangkara-lampung-2936018.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T11:58:51.000Z"
+    },
     {
       "id": "750bae61a5",
       "title": "Pedro Acosta Punya Cara Unik Redakan Stres sebelum Balapan MotoGP, Sampai Usil ke Mekanik",
@@ -456,30 +480,6 @@
       "media": "",
       "category": "bulutangkis",
       "ts": "2026-12-24T04:48:09.402Z"
-    },
-    {
-      "id": "5946bd8af0",
-      "title": "Pilih Resign, Fred Vasseur Disebut Menyesal Rekrut Lewis Hamilton ke Ferrari!",
-      "description": "Fred Vasseur diyakini menyesal telah merekrut Lewis Hamilton ke Ferrari.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-23T22:32:50.490Z"
-    },
-    {
-      "id": "5bb2c60120",
-      "title": "Disindir Aprilia Kurang Italia, Bos Ducati Lenovo Beri Data Menohok!",
-      "description": "Davide Tardozzi menjawab tuduhan Ducati kurang Italia dari Aprilia.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-23T22:32:50.490Z"
-    },
-    {
-      "id": "144048dae2",
-      "title": "Alasan Ducati Tidak Bajak Pembalap VR46 untuk Gantikan Marc Marquez",
-      "description": "Ducati memilih tidak merekrut pembalap VR46 untuk gantikan Marc Marquez.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-23T22:32:50.489Z"
     }
   ]
 }
