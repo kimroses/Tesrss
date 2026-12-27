@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-27T12:38:08.813Z",
+  "updatedAt": "2026-12-27T18:42:06.600Z",
   "articles": [
+    {
+      "id": "2bded1c830",
+      "title": "Angkat Potensi Daerah, Higgs Games Island Kembangkan Wisata Domino Sidrap",
+      "description": "Higgs Games Island kembali menggelar turnamen domino di Sidrap.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-27T18:42:05.800Z"
+    },
+    {
+      "id": "bc948a9eb5",
+      "title": "Valentino Rossi Jagokan Marco Bezzecchi hingga Francesco Bagnaia Jadi Juara MotoGP 2027",
+      "description": "Valentino Rossi menjagokan Marco Bezzecchi hingga Francesco Bagnaia menjadi juara dunia MotoGP 2027.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-27T18:42:05.799Z"
+    },
+    {
+      "id": "6c4e010a91",
+      "title": "Mario Jardel pastikan Persita Tangerang siap tempur hadapi Arema FC",
+      "description": "Bek Persita Tangerang Mario Jardel memastikan seluruh pemain berada dalam kondisi bugar dan siap tempur menghadapi tuan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/persita-tangerang-menang-atas-persib-bandung-2917551.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T17:38:21.000Z"
+    },
+    {
+      "id": "af4fb9f370",
+      "title": "Igor Tolic pastikan evaluasi penyelesaian akhir Persib Bandung",
+      "description": "Pelatih Persib Bandung Igor Tolic memastikan akan melakukan evaluasi menyeluruh terhadap lini serang timnya, terutama ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-5.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T17:33:49.000Z"
+    },
+    {
+      "id": "84eeea4c4c",
+      "title": "Pelatih Persita ingin pemain pertahankan konsistensi saat hadapi Arema",
+      "description": "Pelatih Persita Tangerang Carlos Pena menginginkan pemain di tim yang dia latih mempertahankan konsistensi permainan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/IMG-20261227-WA0013.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T15:54:49.000Z"
+    },
+    {
+      "id": "010739bfaf",
+      "title": "Arema usung misi bangkit dan bidik kemenangan lawan Persita",
+      "description": "Arema FC mengusung misi bangkit dari kekalahan di beberapa pertandingan dengan membidik kemenangan melawan Persita ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/IMG-20261227-WA0011_3.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T15:52:37.000Z"
+    },
+    {
+      "id": "249fae927c",
+      "title": "Cahya Supriadi miliki keinginan gabung Persib Bandung",
+      "description": "Kiper PSIM Yogyakarta Cahya Supriadi mengungkapkan keinginannya untuk suatu saat bergabung dengan Persib Bandung karena ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/IMG_6779.jpeg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T15:30:45.000Z"
+    },
+    {
+      "id": "2fd35dfb36",
+      "title": "Persib Bandung gagal raih poin penuh di kandang setelah imbang tanpa gol melawan PSIM Yogyakarta",
+      "description": "Pesepak bola Persib Bandung Sandy Walsh (kiri) berebut bola dengan pesepak bola PSIM Yogyakarta Ze Valente (kanan) pada ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/Persib-Bandung-Imbang-Melawan-PSIM-Yogyakarta-271226-rai-5.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T15:16:10.000Z"
+    },
+    {
+      "id": "21ad57c460",
+      "title": "Liga Wanita Indonesia: Garudayaksa FC gasak Persita Tangerang 3-0",
+      "description": "Pesepak bola Garudayaksa FC Women Carla Bio Pattinasarany (kiri) berusaha melewati adangan pesepak bola Persita ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/Liga-Wanita-Indonesia-Garudayaksa-FC-kalahkan-Persita-Tangerang-271226-pma-1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T15:12:08.000Z"
+    },
+    {
+      "id": "d1d67b4287",
+      "title": "Persib tutup 2026 tanpa gol dalam dua laga kandang beruntun",
+      "description": "Persib Bandung ditahan imbang PSIM Yogyakarta dengan skor 0-0 pada pekan ke-17 BRI Super League 2026/2027 di Stadion ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/Persib-Bandung-Imbang-Melawan-Bhayangkara-FC-231226-rai-7.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-27T14:32:53.000Z"
+    },
     {
       "id": "48bca31ad7",
       "title": "Kontrak Megawati Hangestri Belum Diputus, Hyundai Hillstate Kesulitan Cari Pengganti?",
@@ -400,86 +480,6 @@
       "media": "",
       "category": "bulutangkis",
       "ts": "2026-12-24T19:45:58.734Z"
-    },
-    {
-      "id": "05fbf37850",
-      "title": "Tiba-Tiba Unggah Foto Lawas Bareng Fajar Alfian, Rian Ardianto Bikin Fans Bulu Tangkis Indonesia Terharu",
-      "description": "Tiba-Tiba Unggah Foto Lawas Bareng Fajar Alfian, Rian Ardianto Bikin Fans Bulu Tangkis Indonesia Terharu&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-24T13:12:24.680Z"
-    },
-    {
-      "id": "a9fe1992da",
-      "title": "Lin Jarvis: Yamaha Tak Bisa Juara MotoGP Tanpa Valentino Rossi!",
-      "description": "Valentino Rossi diambil Yamaha dari Honda pada akhir MotoGP 2003.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-24T13:12:24.680Z"
-    },
-    {
-      "id": "8ef15f8e83",
-      "title": "Kaleidoskop 2026: Marc Marquez Pensiun di Puncak, Layak Disebut GOAT?",
-      "description": "Kaleidoskop 2026 Okezone akan mengulas momen Marc Marquez pensiun di puncak.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-24T13:12:24.680Z"
-    },
-    {
-      "id": "1234ba3246",
-      "title": "Belum Banyak Berkontribusi, Megawati Hangestri Minta Maaf ke Hyundai Hillstate",
-      "description": "Cedera Jari Bikin Perjalanan Terhenti, Megawati Hangestri Minta Maaf ke Hyundai Hillstate di Tengah Nasib Kontrak Menggantung&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-24T13:12:24.679Z"
-    },
-    {
-      "id": "b22de1b3c9",
-      "title": "Borneo cukur Arema 4-0",
-      "description": "Borneo FC Samarinda menang telak 4-0 atas tamunya Arema FC dalam laga Super League di Stadion Segiri, Samarinda, ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/24/IMG_7260.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-24T11:14:42.000Z"
-    },
-    {
-      "id": "d4192a8c2b",
-      "title": "Pelatih Persib ungkap alasan tak masukkan Haye saat jamu Bhayangkara",
-      "description": "Pelatih Persib Bandung Igor Tolic mengungkapkan alasan tidak memasukkan gelandang Thom Haye ke dalam daftar susunan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/24/IMG_6469.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-24T08:24:29.000Z"
-    },
-    {
-      "id": "a6cb427a31",
-      "title": "Kalah Saing dari Kimi Antonelli, George Russell Disarankan Tinggalkan Mercedes",
-      "description": "Mantan kepala tim Haas, Guenther Steiner, menyarankan George Russell mempertimbangkan masa depan di F1 bersama tim lain.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-24T04:48:09.402Z"
-    },
-    {
-      "id": "c2386f8f8e",
-      "title": "Megawati Hangestri Segera Diganti, Pelatih Hyundai Hillstate Incar Pemain dengan Posisi Tak Terduga",
-      "description": "Pelatih Hyundai Hillstate akan mencari pemain kuota Asia baru untuk menggantikan Megawati Hangestri. &#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-24T04:48:09.402Z"
-    },
-    {
-      "id": "34c27b9958",
-      "title": "Profil Manu Gonzalez, Juara Moto2 2026 yang Gantikan Raul Fernandez di Tim Satelit Aprilia",
-      "description": "Pada 2016, Manu Gonzalez mengikuti Red Bull MotoGP Rookies Cup sebelum meraih gelar European Cup pada 2017. &#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-24T04:48:09.402Z"
-    },
-    {
-      "id": "4f4dba25fb",
-      "title": "Kaleidoskop 2026: Dari Luka Piala Thomas, Tim Bulu Tangkis Beregu Putra Indonesia Cetak Emas Bersejarah di Asian Games 2026",
-      "description": "Kaleidoskop 2026: Dari Luka Piala Thomas, Tim Bulu Tangkis Beregu Putra Indonesia Cetak Emas Bersejarah di Asian Games 2026&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-24T04:48:09.402Z"
     }
   ]
 }
