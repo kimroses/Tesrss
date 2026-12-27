@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-27T18:42:06.600Z",
+  "updatedAt": "2026-12-27T23:27:59.820Z",
   "articles": [
+    {
+      "id": "f84db470cd",
+      "title": "Daftar Lengkap 22 Pembalap MotoGP 2027 Setelah Marc Marquez Pensiun",
+      "description": "Berikut daftar lengkap 22 pembalap MotoGP 2027 setelah Marc Marquez pensiun.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-27T23:27:58.921Z"
+    },
     {
       "id": "2bded1c830",
       "title": "Angkat Potensi Daerah, Higgs Games Island Kembangkan Wisata Domino Sidrap",
@@ -472,14 +480,6 @@
       "media": "",
       "category": "bulutangkis",
       "ts": "2026-12-24T19:45:58.735Z"
-    },
-    {
-      "id": "d42cb12109",
-      "title": "Kisah Pahit Akira Santillan, Petenis Jepang yang Dijatuhi Skorsing 7 Tahun Gara-Gara Jejak Ponsel 2019",
-      "description": "Kisah Pahit Akira Santillan, Petenis Jepang yang Dijatuhi Skorsing 7 Tahun Gara-Gara Jejak Ponsel 2019&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-24T19:45:58.734Z"
     }
   ]
 }
