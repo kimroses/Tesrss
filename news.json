@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-27T23:27:59.820Z",
+  "updatedAt": "2026-12-28T04:40:55.315Z",
   "articles": [
+    {
+      "id": "85ed4ef94e",
+      "title": "Nyetir dalam Pengaruh Alkohol hingga Tabrakan, Diogo Moreira Akui Khilaf",
+      "description": "Diogo Moreira mengakui kesalahannya setelah mengemudi dalam pengaruh alkohol hingga terlibat tabrakan.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-28T04:40:54.553Z"
+    },
+    {
+      "id": "45617704bd",
+      "title": "Kisah Marc Marquez sang Pembalap Tersukses MotoGP di Kelas 1000 cc!",
+      "description": "Marc Marquez tercatat memenangkan delapan gelar MotoGP dengan motor kapasitas mesin 1000 cc.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-28T04:40:54.553Z"
+    },
+    {
+      "id": "07b2841044",
+      "title": "Poin Veda Ega Pratama 2 Kali Lipat Lebih Tinggi dari Marc Marquez di Debut Grand Prix!",
+      "description": "Veda Ega Pratama mencetak 148 poin pada debutnya turun di ajang Grand Prix. Pencapaian itu lebih bagus ketimbang debut Marc Marquez.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-28T04:40:54.552Z"
+    },
+    {
+      "id": "4424c6f0c3",
+      "title": "Kwon Chang-hoon ingin Persija perbaiki finishing di putaran kedua",
+      "description": "Pemain Persija Jakarta Kwon Chang-hoon ingin timnya memperbaiki finishing atau penyelesaian akhir pada putaran kedua ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/26/pss-sleman-imbang-melawan-persija-jakarta-2937650.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T04:31:56.000Z"
+    },
+    {
+      "id": "b932c323d5",
+      "title": "Bhayangkara FC optimistis tatap putaran kedua",
+      "description": "Bhayangkara Lampung FC optimistis menatap putaran kedua BRI Super League 2026/27 setelah menutup putaran pertama ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/Persib-Bandung-Imbang-Melawan-Bhayangkara-FC-231226-rai-7.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T04:29:03.000Z"
+    },
     {
       "id": "f84db470cd",
       "title": "Daftar Lengkap 22 Pembalap MotoGP 2027 Setelah Marc Marquez Pensiun",
@@ -440,46 +480,6 @@
       "media": "",
       "category": "lainnya",
       "ts": "2026-12-25T04:32:42.312Z"
-    },
-    {
-      "id": "33053b161a",
-      "title": "Kabar Terkini Chiharu Shida, Pebulu Tangkis Cantik Jepang yang Sempat Dijodohkan dengan Ganda Putra Indonesia",
-      "description": "Kabar Terkini Chiharu Shida, Pebulu Tangkis Cantik Jepang yang Sempat Dijodohkan dengan Ganda Putra Indonesia&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-24T23:53:15.223Z"
-    },
-    {
-      "id": "6ca93595a6",
-      "title": "Penyebab George Russell Harus Tinggalkan Mercedes di F1 2028",
-      "description": "Kalah Bersaing dari Kimi Antonelli, George Russell Disarankan Tinggalkan Mercedes di F1 2028.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-24T19:45:58.735Z"
-    },
-    {
-      "id": "0b9a5f6428",
-      "title": "Kisah Sedih Veda Ega Pratama, Pembalap Indonesia yang Masih Terkatung-katung Jelang Moto3 2027",
-      "description": "Veda Ega Masih Terkatung-katung Jelang Moto3 2027.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-24T19:45:58.735Z"
-    },
-    {
-      "id": "a79a47050b",
-      "title": "Marc Marquez Begitu Kuat di MotoGP, Dani Pedrosa Tahu Rahasianya",
-      "description": "Berani Ambil Risiko Sejak Awal, Dani Pedrosa Bongkar Rahasia Sukses Marc Marquez di MotoGP&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-24T19:45:58.735Z"
-    },
-    {
-      "id": "debca107f2",
-      "title": "Kisah Fenomenal Alexandra Eala, Ratu Tenis Asia Tenggara yang Lampaui Rekor Tiket Federer, Nadal, hingga Alcaraz",
-      "description": "Kisah Fenomenal Alexandra Eala, Ratu Tenis Asia Tenggara yang Lampaui Rekor Tiket Federer, Nadal, hingga Alcaraz&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-24T19:45:58.735Z"
     }
   ]
 }
