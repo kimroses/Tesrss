@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-28T04:40:55.315Z",
+  "updatedAt": "2026-12-28T15:30:30.559Z",
   "articles": [
+    {
+      "id": "f534a2f24e",
+      "title": "Usai Jajal Motor Baru Honda, Diogo Moreira Punya Kabar Baik!",
+      "description": "Diogo Moreira Nilai Motor MotoGP 850cc Lebih Menyenangkan Usai Debut Bersama Tim Pabrikan Honda&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-28T15:30:29.571Z"
+    },
+    {
+      "id": "a0f6972aa3",
+      "title": "Berkat Ducati dan Gigi DallIgna, Masa Depan Pembalap MotoGP Lebih Terjamin",
+      "description": "Masa depan pembalap MotoGP kini lebih terjamin karena inisiatif Ducati dan Gigi Dall&#39;Igna.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-28T15:30:29.571Z"
+    },
+    {
+      "id": "84c051fe01",
+      "title": "Megawati Hangestri Beri Kabar Baik, Cederanya Sudah 70% Pulih!",
+      "description": "Megawati Hangestri Pertiwi memberi kabar cederanya sudah 70 persen pulih.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-28T15:30:29.571Z"
+    },
+    {
+      "id": "cb76bbafd9",
+      "title": "Ai Ogura Rela Tinggalkan Peluang Juara Dunia demi Yamaha, Cal Crutchlow: Krusial buat Kariernya",
+      "description": "Cal Crutchlow paham mengapa Ai Ogura rela meninggalkan peluang juara dunia demi membela Yamaha.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-28T15:30:29.571Z"
+    },
+    {
+      "id": "5344051ba1",
+      "title": "Pembalap Indonesia Veda Ega Pratama Kalahkan 5 Pembalap Terakhir yang Juara MotoGP!",
+      "description": "Pembalap Indonesia Veda Ega Pratama mencetak debut yang luar biasa di ajang Grand Prix, tepatnya di kelas Moto3.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-28T15:30:29.571Z"
+    },
+    {
+      "id": "55836237d2",
+      "title": "Ducati Jadi Pabrikan Termuda di MotoGP 2027, Aprilia yang Tertua!",
+      "description": "Ducati Corse jadi pabrikan dengan rataan usia pembalap termuda di MotoGP 2027!&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-28T15:30:29.571Z"
+    },
+    {
+      "id": "bc19b826d2",
+      "title": "Momen Dua Victor Bertemu, Ambisi Victor Lai Teruskan Warisan Viktor Axelsen",
+      "description": "Kisah Pertemuan Perdana Viktor Axelsen dan Victor Lai di Hangzhou, Estafet Nama Besar Bulu Tangkis Dunia&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-28T15:30:29.570Z"
+    },
+    {
+      "id": "6a3ee554f6",
+      "title": "Pelatih Arema: Kemenangan atas Persita berkat pemain pahami skema",
+      "description": "Pelatih Arema FC Mauricio Souza menyatakan kemenangan 1-0 saat melawan Persita Tangerang pada pertandingan BRI Super ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/Arema-Menang-Atas-Persita-Tangerang-281226-abs-1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T15:20:26.000Z"
+    },
+    {
+      "id": "6cdd131dd7",
+      "title": "Persita Tangerang buka peluang datangkan pemain anyar pada paruh musim",
+      "description": "Pelatih kepala Persita Tangerang Carlos Pena membuka peluang bagi timnya untuk mendatangkan sejumlah pemain anyar ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/Arema-Menang-Atas-Persita-Tangerang-281226-abs-2.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T15:07:39.000Z"
+    },
+    {
+      "id": "4eb963e140",
+      "title": "Klasemen: Dewa United juara paruh musim, Persija peringkat kedua",
+      "description": "Dewa United memastikan diri menjadi juara paruh musim Super League 2026/2027 setelah memuncaki klasemen hingga paruh ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/26/dewa-united-menang-atas-java-united-2937530.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T15:04:57.000Z"
+    },
+    {
+      "id": "867603f190",
+      "title": "Teja bertekad tingkatkan performa dan kontribusi untuk Persib Bandung",
+      "description": "Kiper Persib Bandung Teja Paku Alam menegaskan tekadnya untuk terus meningkatkan performa dan memberikan kontribusi ...",
+      "media": "https://img.antaranews.com/cache/800x533/2025/12/14/malut-united-menang-atas-persib-bandung-2690080.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T14:46:36.000Z"
+    },
+    {
+      "id": "c3240a9e90",
+      "title": "Borneo FC tutup tahun dengan kemenangan 2-0 atas Madura United",
+      "description": "Borneo FC Samarinda menutup putaran pertama sekaligus laga pamungkas tahun 2026 dengan kemenangan 2-0 atas Madura ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/09/20/borneo-fc-kalahkan-bali-united-2867468.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T14:37:16.000Z"
+    },
+    {
+      "id": "605c0952c4",
+      "title": "Gol tunggal Careca bantu Arema tumbangkan Persita Tangerang",
+      "description": "Arema FC menumbangkan perlawanan Persita Tangerang 1-0 berkat gol tunggal Careca pada laga BRI Super League di ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/Arema-Menang-Atas-Persita-Tangerang-281226-abs-3.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T13:52:58.000Z"
+    },
+    {
+      "id": "3bb0d4a5c6",
+      "title": "Persiraja datangkan pemain baru asal Brasil perkuat lini pertahanan",
+      "description": "Persiraja Banda Aceh resmi mendatangkan pemain asing baru asal Brasil bernama Marcos Arthur dengan posisi bek tengah ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/384019.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T12:41:58.000Z"
+    },
+    {
+      "id": "0fdc6564af",
+      "title": "Indonesia andalkan pemain pelapis pada Kejuaraan Beregu Asia 2027",
+      "description": "Indonesia mengandalkan sejumlah pemain pelapis dalam upaya mempertahankan gelar juara Badminton Asia Mixed Team ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/10/25/Richie-Duta-Richardo-juara-Indonesia-Masters-2026-251026-ND-3A.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-28T12:30:45.000Z"
+    },
+    {
+      "id": "06dd4b62b7",
+      "title": "Arema FC amankan poin penuh di Kanjuruhan lawan Persita Tangerang",
+      "description": "Pesepak bola Arema FC, Raianderson Da Costa Morais (kanan) berselebrasi bersama rekan setimnya Oluwasegun Samuel ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/Arema-Menang-Atas-Persita-Tangerang-281226-abs-3.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T11:58:59.000Z"
+    },
+    {
+      "id": "e27a833b43",
+      "title": "Uston Nawawi: Persebaya Surabaya harus segera bangkit",
+      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi mengatakan timnya harus segera bangkit pada putaran kedua BRI Super ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/1815225.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T07:43:07.000Z"
+    },
+    {
+      "id": "df4093999e",
+      "title": "Marc Klok ajak Persib tetap tegakkan kepala",
+      "description": "Kapten Persib Bandung Marc Klok mengajak seluruh anggota tim untuk tetap menegakkan kepala setelah gagal menutup tahun ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/23/Persib-Bandung-Kalahkan-Bali-United-221126-rai-03.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T07:38:01.000Z"
+    },
     {
       "id": "85ed4ef94e",
       "title": "Nyetir dalam Pengaruh Alkohol hingga Tabrakan, Diogo Moreira Akui Khilaf",
@@ -336,150 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-25T19:33:03.878Z"
-    },
-    {
-      "id": "8a86879e6e",
-      "title": "Kisah Rachel/Febi, Ganda Putri Indonesia yang Melesat dari Peringkat 59 ke Delapan Besar Dunia Sepanjang 2026",
-      "description": "Kisah Febi/Rachel, Ganda Putri Indonesia Peringkat 59 yang Kini Melesat ke Delapan Besar Dunia di 2026&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-25T19:33:03.877Z"
-    },
-    {
-      "id": "8f62c716e9",
-      "title": "Format Baru Piala Thomas dan Uber Dipangkas Jadi Tiga Partai, Mantan Ratu Bulu Tangkis Mengaku Bingung",
-      "description": "Format Baru Piala Thomas dan Uber Dipangkas Jadi Tiga Partai, Mantan Ratu Bulu Tangkis Mengaku Bingung&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-25T19:33:03.877Z"
-    },
-    {
-      "id": "6e24e63fab",
-      "title": "Kisah Tony Gunawan, Legenda Bulu Tangkis yang Jadi Juara Dunia Bersama Indonesia dan Amerika Serikat",
-      "description": "Kisah Tony Gunawan, Legenda Bulu Tangkis yang Jadi Juara Dunia Bersama Indonesia dan Amerika Serikat&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-25T19:33:03.876Z"
-    },
-    {
-      "id": "156f50a2f1",
-      "title": "Andres Garcia usung misi bangkit bersama Persijap Jepara",
-      "description": "Pelatih baru Persijap Jepara Andres Garcia mengusung misi bangkit untuk mengangkat Laskar Kalinyamat keluar dari posisi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/persija-jakarta-menang-atas-persijap-jepara-2935370.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-25T14:08:01.000Z"
-    },
-    {
-      "id": "559c625589",
-      "title": "Bali United bidik kemenangan ketika jamu Persebaya Surabaya",
-      "description": "Pelatih Bali United Johnny Jansen membidik kemenangan saat timnya menjamu Persebaya Surabaya pada pertandingan pekan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/Dewa-United-imbang-melawan-Bali-United-221226-Fhs-6_1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-25T13:40:39.000Z"
-    },
-    {
-      "id": "505e13e0f5",
-      "title": "Risto enggan bahas bursa transfer jelang PSIM tandang ke Bandung",
-      "description": "Pelatih PSIM Yogyakarta Risto Vidakovic enggan membahas rencana pergerakan tim pada bursa transfer paruh musim ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-7a.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-25T13:30:46.000Z"
-    },
-    {
-      "id": "ed5b7b707b",
-      "title": "Persik Kediri waspadai kekuatan lini serang Bhayangkara Lampung FC",
-      "description": "Persik Kediri mewaspadai kekuatan lini serang Bhayangkara Lampung FC dalam laga terakhir putaran pertama kompetisi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/25/1001125946.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-25T13:27:15.000Z"
-    },
-    {
-      "id": "4b522e53da",
-      "title": "Ansyari Lubis tekankan kesiapan mental PSS Sleman jelang jamu Persija",
-      "description": "Pelatih interim PSS Sleman Ansyari Lubis menekankan pentingnya kesiapan mental skuad asuhannya menjelang pertandingan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/24/garudayaksa-fc-kalahkan-pss-sleman-2913499.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-25T13:21:56.000Z"
-    },
-    {
-      "id": "71d9d45af0",
-      "title": "Teja Paku Alam lampaui rekor penampilan I Made Wirawan di Persib",
-      "description": "Penjaga gawang Persib Bandung Teja Paku Alam menorehkan catatan istimewa dalam perjalanan kariernya setelah resmi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2023/03/13/98.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-25T13:18:44.000Z"
-    },
-    {
-      "id": "0321361029",
-      "title": "Jadwal Super League: Persija Jakarta bidik juara paruh musim",
-      "description": "Persija Jakarta membidik predikat juara paruh musim BRI Super League 2025/2026 ketika bertandang ke markas PSS Sleman ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/Tae-Yong.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-25T13:09:04.000Z"
-    },
-    {
-      "id": "50da25332a",
-      "title": "Terinspirasi Lewis Hamilton, Lando Norris Mulai Bangun Kehidupan di Luar F1",
-      "description": "Lando Norris meluncur program yang membantu para pembalap muda berbakat untuk menembus dunia balap serta membuat tim sendiri.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-25T13:00:28.008Z"
-    },
-    {
-      "id": "2b0a8df153",
-      "title": "5 Pembalap Terbaik di MotoGP 2026, Nomor 1 Bikin Kejutan di Akhir Musim!",
-      "description": "Berikut 5 Pembalap Terbaik di MotoGP 2026.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-25T13:00:28.007Z"
-    },
-    {
-      "id": "9af97215b1",
-      "title": "Bukan karena Gelar Juara Dunia Ke-10, Ini Momen Sederhana yang Bikin Marc Marquez Sadar Jadi Panutan",
-      "description": "Satu Kalimat Seorang Bocah yang Mengubah Cara Pandang Marc Marquez sebagai Panutan&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-25T13:00:28.007Z"
-    },
-    {
-      "id": "3e95cab2a4",
-      "title": "Penyebab Marc Marquez Tetap Latihan bak Pembalap Aktif meski Sudah Pensiun dari MotoGP",
-      "description": "Sudah Pensiun dari MotoGP, Ini Alasan Marc Marquez Tetap Latihan bak Pembalap Aktif.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-25T13:00:28.007Z"
-    },
-    {
-      "id": "e1ecb9bedd",
-      "title": "Jonatan Christie petik makna kebersamaan dalam Natal tahun ini",
-      "description": "Pebulu tangkis tunggal putra Indonesia Jonatan Christie memaknai Natal 2026 sebagai momentum untuk mensyukuri ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/06/07/Jonatan-Christie-runner-up-Indonesia-Open-2026-070626-fzn-10.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-25T09:11:31.000Z"
-    },
-    {
-      "id": "984d425599",
-      "title": "Boy Arnez Absen karena Cedera, KB Insurance Stars Akhirnya Putus Rentetan 4 Kekalahan!",
-      "description": "Tanpa Boy Arnez, KB Insurance Stars berhasil memetik kemenangan sekaligus mengakhiri rentetan 4 kekalahan beruntun. &#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-25T04:32:42.313Z"
-    },
-    {
-      "id": "acd9454454",
-      "title": "Dani Pedrosa Ungkap Hal Mustahil yang Bisa Dilakukan Marc Marquez: Jatuh 5 Kali tapi Tetap Menang!",
-      "description": "Marc Marquez bisa saja menghancurkan sejumlah motor saat sesi sebelum balapan, tapi ujung-ujungnya berhasil podium hingga menang lomba. &#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-25T04:32:42.313Z"
-    },
-    {
-      "id": "c8522608ac",
-      "title": "Pernah Hajar Conor McGregor 2 Kali, Mantan Petarung UFC Ini Ungkap Kerusakan Otak Permanen",
-      "description": "Mantan petarung UFC Dustin Poirier mengaku mengalami kerusakan otak permanen setelah pensiun dari mixed martial arts (MMA).&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-25T04:32:42.312Z"
     }
   ]
 }
