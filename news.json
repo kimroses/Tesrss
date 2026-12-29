@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-29T17:41:39.666Z",
+  "updatedAt": "2026-12-29T23:03:13.283Z",
   "articles": [
+    {
+      "id": "8d83177ca4",
+      "title": "Kisah Unik Pasangan Australia, Foto Pernikahan di Lapangan Bulu Tangkis Berujung Liburan ke BWF World Tour Finals 2026",
+      "description": "Kisah Pasangan Australia yang Bawa Foto Pernikahan Bertema Bulutangkis ke Panggung Dunia di Hangzhou&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-29T23:03:12.286Z"
+    },
+    {
+      "id": "57dc50723d",
+      "title": "Jack Miller Sentil Budaya F1: Mereka Sibuk Jamu Selebritas, Kami Pembalap MotoGP Fokus di Lintasan dan Garasi",
+      "description": "Jack Miller Balas Kritik Soal Jadwal PR MotoGP: Pada Akhirnya Kami Hanyalah Pembalap Motor yang Kotor&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-29T23:03:12.286Z"
+    },
+    {
+      "id": "29b37f9f25",
+      "title": "Media Eropa Ungkap Nasib Veda Ega Pratama di 2027, Bertahan di Moto3 atau Promosi ke Moto2?",
+      "description": "Masa Depan Veda Ega Pratama untuk 2027 Masih Tanda Tanya, Muncul Sinyal Bertahan di Honda HRC Asia hingga Peluang Moto2&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-29T23:03:12.285Z"
+    },
     {
       "id": "656cf84488",
       "title": "Valentino Rossi dan Akademi VR46 Raih Penghargaan Khusus dari Federasi Balap Motor Italia",
@@ -456,30 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-26T23:22:46.124Z"
-    },
-    {
-      "id": "f512132bad",
-      "title": "Mantan Pemain Real Madrid Beri Nasihat kepada Arda Guler, Singgung Disiplin dan Mentalitas",
-      "description": "Arda Guler menjadi salah satu pemain andalan Jose Mourinho di Real Madrid pada musim ini.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-26T23:22:46.124Z"
-    },
-    {
-      "id": "c6289d0af1",
-      "title": "Francesco Bagnaia Ungkap Momen Paling Menegangkan bagi Pembalap MotoGP, Ternyata Sebelum Balapan!",
-      "description": "Francesco Bagnaia mengungkap salah satu momen paling menegangkan bagi para pembalap MotoGP.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-26T18:37:36.057Z"
-    },
-    {
-      "id": "8afc146176",
-      "title": "Kabar Bahagia, Pebulu Tangkis Indonesia Nita Violina Marwah Resmi Menikah!",
-      "description": "Ia menikah dengan Ahdial Octa Khairulloh. &#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-26T18:37:36.057Z"
     }
   ]
 }
