@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-28T15:30:30.559Z",
+  "updatedAt": "2026-12-29T00:26:00.215Z",
   "articles": [
+    {
+      "id": "e5f74db3d4",
+      "title": "Penyebab Max Verstappen Nyaris Pensiun di F1 2026",
+      "description": "Aturan Mesin 2026 Hampir Bikin Max Verstappen Pensiun dari Formula 1&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-29T00:25:57.387Z"
+    },
+    {
+      "id": "a8b082a5ee",
+      "title": "Kisah Mirra Andreeva, Petenis Cantik Rusia yang Viral Usai Taklukkan Aryna Sabalenka",
+      "description": "Kisah Bintang Remaja Rusia Mirra Andreeva Taklukkan Sabalenka di Incheon&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-29T00:25:57.387Z"
+    },
+    {
+      "id": "4647f42c64",
+      "title": "Jelang Malaysia Open 2027, An Se Young dan Kim Won Ho/Seo Seung Jae Berpotensi Cetak Sejarah",
+      "description": "Ambisi Bintang Korea Ukir Sejarah Baru di Era 15 Poin Malaysia Open&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-29T00:25:57.387Z"
+    },
+    {
+      "id": "105c7643b5",
+      "title": "Usai Pensiun, Marc Marquez Tertarik Tiru Valentino Rossi Punya Tim MotoGP Sendiri?",
+      "description": "Usai Pensiun, Marc Marquez Tertarik Tiru Valentino Rossi Punya Tim MotoGP Sendiri?&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-29T00:25:57.386Z"
+    },
+    {
+      "id": "f2a325c893",
+      "title": "Pelatih akui Persita tak maksimal menyerang Arema",
+      "description": "Pelatih Persita Tangerang Carlos Pena menyatakan timnya tak maksimal menyerang Arema FC dalam pertandingan Super ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/1001700488.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-28T16:14:18.000Z"
+    },
     {
       "id": "f534a2f24e",
       "title": "Usai Jajal Motor Baru Honda, Diogo Moreira Punya Kabar Baik!",
@@ -440,46 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/08/29/persija-jakarta-kalahkan-brisbane-roar-fc-2853064.jpg",
       "category": "sepakbola",
       "ts": "2026-12-26T06:20:35.000Z"
-    },
-    {
-      "id": "7c508e116a",
-      "title": "Ramalan Mantan Manajer Pembalap MotoGP soal Marc Marquez Selalu Tepat",
-      "description": "Alberto Vergani sering memberikan prediksi soal Marc Marquez yang terbukti tepat.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-26T04:29:55.990Z"
-    },
-    {
-      "id": "6665003a4a",
-      "title": "Bukan Pedro Acosta, Marco Bezzecchi Dijagokan Juara MotoGP 2027!",
-      "description": "Marco Bezzecchi diprediksi juara MotoGP 2027 alih-alih rider anyar Ducati Lenovo, Pedro Acosta.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-26T04:29:55.989Z"
-    },
-    {
-      "id": "ebe6225f70",
-      "title": "Persebaya bidik \"happy ending\" melawan Bali United",
-      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi membidik &ldquo;happy ending&rdquo; pada laga penutup putaran ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/22/persik-kediri-kalahkan-persebaya-surabaya-2935379.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-26T02:41:38.000Z"
-    },
-    {
-      "id": "87396090e9",
-      "title": "6 Pebulu Tangkis Top Dunia yang Pensiun Sepanjang 2026, Nomor 1 Mantan Raja Tunggal Putra Dunia!",
-      "description": "Berikut 6 Pebulu Tangkis Top Dunia yang Pensiun Sepanjang 2026.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-25T23:41:31.652Z"
-    },
-    {
-      "id": "8ba1b9e8fd",
-      "title": "5 Pembalap Terbaik di F1 2026, Nomor 1 Bukan sang Juara Dunia Kimi Antonelli!",
-      "description": "Berikut 5 Pembalap Terbaik di F1 2026.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-25T19:33:03.878Z"
     }
   ]
 }
