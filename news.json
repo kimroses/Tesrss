@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-30T13:38:39.069Z",
+  "updatedAt": "2026-12-30T20:32:19.172Z",
   "articles": [
+    {
+      "id": "581dced51d",
+      "title": "Media Malaysia Ingatkan BAM, Indonesia Tetap Berbahaya meski Turunkan Skuad Pelapis di BAMTC 2027",
+      "description": "Media Malaysia Ingatkan BAM, Indonesia Tetap Berbahaya meski Turunkan Skuad Pelapis di BAMTC 2027&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T20:32:18.207Z"
+    },
+    {
+      "id": "bab7dde0b3",
+      "title": "Kata-Kata Anthony Ginting Usai Resmi Pamit dari Pelatnas PBSI",
+      "description": "Anthony Sinisuka Ginting Resmi Pamit dari Pelatnas PBSI.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T20:32:18.207Z"
+    },
+    {
+      "id": "c6bfb3211e",
+      "title": "Penyebab Fajar/Fikri Tak Khawatir dengan Penerapan Sistem Skor Baru 15x3",
+      "description": "Fajar/Fikri Sambut Positif Format 15x3, Yakin Cocok dengan Karakter Main Indonesia.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T20:32:18.206Z"
+    },
+    {
+      "id": "5e254cc383",
+      "title": "Malaysia Bantah Sirkuit Sepang Bakal Gelar Seri Pembuka F1 2027",
+      "description": "Sepang Bantah Isu Jadi Tuan Rumah Seri Pembuka F1 2027.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-30T20:32:18.206Z"
+    },
     {
       "id": "d4053a084f",
       "title": "Breaking News: Anthony Ginting dan Rian Ardianto Resmi Keluar dari Pelatnas PBSI!",
@@ -448,38 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-28T04:40:54.553Z"
-    },
-    {
-      "id": "07b2841044",
-      "title": "Poin Veda Ega Pratama 2 Kali Lipat Lebih Tinggi dari Marc Marquez di Debut Grand Prix!",
-      "description": "Veda Ega Pratama mencetak 148 poin pada debutnya turun di ajang Grand Prix. Pencapaian itu lebih bagus ketimbang debut Marc Marquez.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-28T04:40:54.552Z"
-    },
-    {
-      "id": "4424c6f0c3",
-      "title": "Kwon Chang-hoon ingin Persija perbaiki finishing di putaran kedua",
-      "description": "Pemain Persija Jakarta Kwon Chang-hoon ingin timnya memperbaiki finishing atau penyelesaian akhir pada putaran kedua ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/26/pss-sleman-imbang-melawan-persija-jakarta-2937650.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T04:31:56.000Z"
-    },
-    {
-      "id": "b932c323d5",
-      "title": "Bhayangkara FC optimistis tatap putaran kedua",
-      "description": "Bhayangkara Lampung FC optimistis menatap putaran kedua BRI Super League 2026/27 setelah menutup putaran pertama ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/Persib-Bandung-Imbang-Melawan-Bhayangkara-FC-231226-rai-7.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T04:29:03.000Z"
-    },
-    {
-      "id": "f84db470cd",
-      "title": "Daftar Lengkap 22 Pembalap MotoGP 2027 Setelah Marc Marquez Pensiun",
-      "description": "Berikut daftar lengkap 22 pembalap MotoGP 2027 setelah Marc Marquez pensiun.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-27T23:27:58.921Z"
     }
   ]
 }
