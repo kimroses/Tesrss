@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-30T04:51:11.160Z",
+  "updatedAt": "2026-12-30T13:38:39.069Z",
   "articles": [
+    {
+      "id": "d4053a084f",
+      "title": "Breaking News: Anthony Ginting dan Rian Ardianto Resmi Keluar dari Pelatnas PBSI!",
+      "description": "PBSI resmi mengumumkan keluarnya Anthony Sinisuka Ginting dan Muhammad Rian Ardianto dari Pelatnas Cipayung.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T13:38:38.213Z"
+    },
+    {
+      "id": "e27dbe07e2",
+      "title": "Kisah Pebulu Tangkis Cantik Lee So Hee, Umumkan Mundur dari Pelatnas Korsel di Puncak Kejayaan",
+      "description": "Kisah Pebulu Tangkis Cantik Lee So Hee, Umumkan Mundur dari Pelatnas Korsel di Puncak Kejayaan&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T13:38:38.213Z"
+    },
+    {
+      "id": "1a700086dc",
+      "title": "2 Pebulu Tangkis Top yang Keluar dari Pelatnas PBSI pada 2026, Ada Eks Tandem Kevin Sanjaya",
+      "description": "Ada dua pebulu tangkis top yang keluar dari Pelatnas PBSI pada 2026.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T13:38:38.213Z"
+    },
+    {
+      "id": "9c3bc61b3a",
+      "title": "Kisah Mengejutkan Ratu Bulu Tangkis Jepang Akane Yamaguchi Kalah Lawan Remaja 17 Tahun!",
+      "description": "Akane Yamaguchi takluk dari pemain berusia 17 tahun dalam Kejurnas Jepang 2026!&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T13:38:38.213Z"
+    },
+    {
+      "id": "d2fd5fcf58",
+      "title": "Alasan Kabar Marc Marquez Jadi Pelatih Balap ARCO Yamaha Berpotensi Prank",
+      "description": "Alasan Kabar Marc Marquez Jadi Pelatih Balap ARCO Yamaha Berpotensi Prank&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-30T13:38:38.212Z"
+    },
+    {
+      "id": "6976967c42",
+      "title": "PBSI Akui Tak Mudah Lepas Anthony Ginting dan Rian Ardianto Keluar Pelatnas Cipayung",
+      "description": "PBSI akui tidak mudah melepas Anthony Sinisuka Ginting dan Muhammad Rian Ardianto yang memutuskan keluar dari Pelatnas Cipayung.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T13:38:38.212Z"
+    },
+    {
+      "id": "722716378f",
+      "title": "PSSI matangkan persiapan kongres pemilihan 2027",
+      "description": "Persatuan Sepak Bola Seluruh Indonesia (PSSI) mematangkan persiapan Kongres Biasa Pemilihan pengurus periode 2027-2031 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/30/Yunus-Nusi-5-copy.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-30T12:32:29.000Z"
+    },
+    {
+      "id": "477134a4a1",
+      "title": "Yunus siapkan langkah pembinaan suporter bersama klub",
+      "description": "Sekretaris Jenderal PSSI Yunus Nusi berencana menggandeng klub-klub sepak bola Indonesia untuk memperkuat pembinaan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/30/Yunus-Nusi-1-copy.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-30T10:42:43.000Z"
+    },
+    {
+      "id": "c5b7b00fc9",
+      "title": "PSSI manfaatkan jeda Super League untuk pemusatan latihan timnas",
+      "description": "Persatuan Sepak Bola Seluruh Indonesia (PSSI) memanfaatkan jeda paruh musim Super League 2026/2027 untuk menggelar ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/30/Yunus-Nusi-3-copy.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-30T10:26:34.000Z"
+    },
+    {
+      "id": "7bef626da4",
+      "title": "PSSI jajaki dua negara untuk FIFA Matchday Maret 2027",
+      "description": "Persatuan Sepak Bola Seluruh Indonesia (PSSI) menjajaki dua negara untuk menjadi calon lawan tim nasional Indonesia ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/11/10/Pemusatan-Latihan-Timnas-Indonesia-101126-fik-1.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-30T10:22:45.000Z"
+    },
+    {
+      "id": "634714c145",
+      "title": "Rian dan Ginting pamit dari pelatnas PBSI",
+      "description": "Pebulutangkis ganda putra Muhammad Rian Ardianto dan tunggal putra Anthony Sinisuka Ginting resmi berpamitan dari ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/03/11/IMG-20260311-WA0034.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T10:16:18.000Z"
+    },
     {
       "id": "284b097ba2",
       "title": "Kisah Tragis Ye Zhaoying, Rival Susy Susanti yang Dicap Pengkhianat Negara hingga Diasingkan",
@@ -392,94 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-27T23:27:58.921Z"
-    },
-    {
-      "id": "2bded1c830",
-      "title": "Angkat Potensi Daerah, Higgs Games Island Kembangkan Wisata Domino Sidrap",
-      "description": "Higgs Games Island kembali menggelar turnamen domino di Sidrap.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-27T18:42:05.800Z"
-    },
-    {
-      "id": "bc948a9eb5",
-      "title": "Valentino Rossi Jagokan Marco Bezzecchi hingga Francesco Bagnaia Jadi Juara MotoGP 2027",
-      "description": "Valentino Rossi menjagokan Marco Bezzecchi hingga Francesco Bagnaia menjadi juara dunia MotoGP 2027.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-27T18:42:05.799Z"
-    },
-    {
-      "id": "6c4e010a91",
-      "title": "Mario Jardel pastikan Persita Tangerang siap tempur hadapi Arema FC",
-      "description": "Bek Persita Tangerang Mario Jardel memastikan seluruh pemain berada dalam kondisi bugar dan siap tempur menghadapi tuan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/29/persita-tangerang-menang-atas-persib-bandung-2917551.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T17:38:21.000Z"
-    },
-    {
-      "id": "af4fb9f370",
-      "title": "Igor Tolic pastikan evaluasi penyelesaian akhir Persib Bandung",
-      "description": "Pelatih Persib Bandung Igor Tolic memastikan akan melakukan evaluasi menyeluruh terhadap lini serang timnya, terutama ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/20/Persib-menang-atas-Arema-FC-201226-abs-5.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T17:33:49.000Z"
-    },
-    {
-      "id": "84eeea4c4c",
-      "title": "Pelatih Persita ingin pemain pertahankan konsistensi saat hadapi Arema",
-      "description": "Pelatih Persita Tangerang Carlos Pena menginginkan pemain di tim yang dia latih mempertahankan konsistensi permainan ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/IMG-20261227-WA0013.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T15:54:49.000Z"
-    },
-    {
-      "id": "010739bfaf",
-      "title": "Arema usung misi bangkit dan bidik kemenangan lawan Persita",
-      "description": "Arema FC mengusung misi bangkit dari kekalahan di beberapa pertandingan dengan membidik kemenangan melawan Persita ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/IMG-20261227-WA0011_3.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T15:52:37.000Z"
-    },
-    {
-      "id": "249fae927c",
-      "title": "Cahya Supriadi miliki keinginan gabung Persib Bandung",
-      "description": "Kiper PSIM Yogyakarta Cahya Supriadi mengungkapkan keinginannya untuk suatu saat bergabung dengan Persib Bandung karena ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/IMG_6779.jpeg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T15:30:45.000Z"
-    },
-    {
-      "id": "2fd35dfb36",
-      "title": "Persib Bandung gagal raih poin penuh di kandang setelah imbang tanpa gol melawan PSIM Yogyakarta",
-      "description": "Pesepak bola Persib Bandung Sandy Walsh (kiri) berebut bola dengan pesepak bola PSIM Yogyakarta Ze Valente (kanan) pada ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/Persib-Bandung-Imbang-Melawan-PSIM-Yogyakarta-271226-rai-5.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T15:16:10.000Z"
-    },
-    {
-      "id": "21ad57c460",
-      "title": "Liga Wanita Indonesia: Garudayaksa FC gasak Persita Tangerang 3-0",
-      "description": "Pesepak bola Garudayaksa FC Women Carla Bio Pattinasarany (kiri) berusaha melewati adangan pesepak bola Persita ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/Liga-Wanita-Indonesia-Garudayaksa-FC-kalahkan-Persita-Tangerang-271226-pma-1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T15:12:08.000Z"
-    },
-    {
-      "id": "d1d67b4287",
-      "title": "Persib tutup 2026 tanpa gol dalam dua laga kandang beruntun",
-      "description": "Persib Bandung ditahan imbang PSIM Yogyakarta dengan skor 0-0 pada pekan ke-17 BRI Super League 2026/2027 di Stadion ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/Persib-Bandung-Imbang-Melawan-Bhayangkara-FC-231226-rai-7.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T14:32:53.000Z"
-    },
-    {
-      "id": "48bca31ad7",
-      "title": "Kontrak Megawati Hangestri Belum Diputus, Hyundai Hillstate Kesulitan Cari Pengganti?",
-      "description": "Hyundai Hillstate sudah memberi tahu akan memutus kontrak Megawati Hangestri Pertiwi karena cedera.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-27T12:38:07.857Z"
     }
   ]
 }
