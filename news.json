@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-29T23:03:13.283Z",
+  "updatedAt": "2026-12-30T04:51:11.160Z",
   "articles": [
+    {
+      "id": "284b097ba2",
+      "title": "Kisah Tragis Ye Zhaoying, Rival Susy Susanti yang Dicap Pengkhianat Negara hingga Diasingkan",
+      "description": "Mantan rival Susy Susanti, Ye Zhaoying, dicap Pengkhianat negara hingga diasingkan pemerintah China pada awal 2000-an.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T04:51:10.369Z"
+    },
+    {
+      "id": "e2a07257c5",
+      "title": "5 Balapan MotoGP 2026 dengan Jumlah Penonton Terbanyak, Nomor 1 Tembus 300 Ribu Orang!",
+      "description": "Berikut lima balapan MotoGP 2026 dengan jumlah penonton terbanyak sepanjang Jumat-Minggu.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-30T04:51:10.369Z"
+    },
+    {
+      "id": "3b88c0cdca",
+      "title": "Kisah Sedih Susy Susanti, Juara Dunia dan Olimpiade yang Gagal di Asia",
+      "description": "Susy Susanti gagal menjadi jawara Asian Games meski berpengalaman menjadi juara dunia dan Olimpiade.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-30T04:51:10.369Z"
+    },
+    {
+      "id": "6feaaf6f34",
+      "title": "Kisah Pevoli Muslim Sabina Altynbekova yang Cinta Indonesia dan Bahagia Berada di Masjid",
+      "description": "Pevoli cantik asal Kazakhstan Sabina Altynbekova mencintai Indonesia dan selalu bahagia tiap kali berada di masjid.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-30T04:51:10.369Z"
+    },
     {
       "id": "8d83177ca4",
       "title": "Kisah Unik Pasangan Australia, Foto Pernikahan di Lapangan Bulu Tangkis Berujung Liburan ke BWF World Tour Finals 2026",
@@ -448,38 +480,6 @@
       "media": "",
       "category": "lainnya",
       "ts": "2026-12-27T12:38:07.857Z"
-    },
-    {
-      "id": "d5d7e11282",
-      "title": "Jual Raul Fernandez ke Ducati Seharga Rp118 Miliar, Trackhouse Racing Dipuji Cerdas",
-      "description": "Trackhouse Racing dipuji cerdas karena sudah menjual Raul Fernandez ke Ducati Lenovo!&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-27T12:38:07.856Z"
-    },
-    {
-      "id": "d453dfc3ac",
-      "title": "Dua gol Brenes bungkam Persik, Bhayangkara dekati empat besar",
-      "description": "Dua gol Jefferson Brenes membawa Bhayangkara Lampung FC menundukkan Persik Kediri dengan skor 2-0 pada pekan ke-17 BRI ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/23/persib-bandung-imbang-melawan-bhayangkara-lampung-2936018.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-27T11:58:51.000Z"
-    },
-    {
-      "id": "750bae61a5",
-      "title": "Pedro Acosta Punya Cara Unik Redakan Stres sebelum Balapan MotoGP, Sampai Usil ke Mekanik",
-      "description": "Pedro Acosta lebih memilih bercanda dengan timnya untuk mengurangi tekanan jelang balapan. &#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-26T23:22:46.124Z"
-    },
-    {
-      "id": "16be8c165f",
-      "title": "Francesco Bagnaia Terpuruk di Ducati, Aprilia Siap Kembalikan Pecco ke Performa Terbaik?",
-      "description": "Direktur Teknis Aprilia, Fabiano Sterlacchini, yakin timnya bisa menjadi tempat sempurna bagi Francesco Bagnaia untuk menemukan kembali kepercayaan dirinya.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-26T23:22:46.124Z"
     }
   ]
 }
