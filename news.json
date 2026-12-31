@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-31T02:08:02.016Z",
+  "updatedAt": "2026-12-31T11:54:40.103Z",
   "articles": [
+    {
+      "id": "d046222464",
+      "title": "Marc Marquez Resmi Pensiun, Andrea Dovizioso Beri Peringatan Menohok soal Hidup Tanpa MotoGP",
+      "description": "Soal Pensiunnya Marc Marquez, Andrea Dovizioso: Ia Belum Merasakan Hidup Setelah Balapan.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-31T11:54:39.104Z"
+    },
+    {
+      "id": "58800d9b09",
+      "title": "Alasan PBSI Ubah Susunan Pelatih Pelatnas Cipayung 2027",
+      "description": "PBSI punya alasan kuat mengubah susunan pelatih Pelatnas Cipayung 2027.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-31T11:54:39.104Z"
+    },
+    {
+      "id": "75edf0b29e",
+      "title": "Tinggalkan Hyundai Hillstate, Megawati Hangestri Pamit Pulang ke Indonesia",
+      "description": "Megawati Hangestri Pertiwi pamitan ke Hyundai Hillstate sebelum pulang ke Indonesia.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2026-12-31T11:54:39.104Z"
+    },
+    {
+      "id": "3a8408cb84",
+      "title": "Tak Sanggup Buka Helm Sendiri di Indonesia, Marc Marquez Pilih Lepas Kontrak Jutaan Dolar Ducati",
+      "description": "Tolak Jutaan Dolar demi Hidup Normal, Bos Ducati Ungkap Momen Marc Marquez Tak Kuat Buka Helm di Indonesia&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-31T11:54:39.103Z"
+    },
+    {
+      "id": "0cbf20ca50",
+      "title": "PSIM Yogyakarta liburkan skuad untuk pemulihan fisik dan mental",
+      "description": "Manajemen bersama jajaran pelatih PSIM Yogyakarta meliburkan seluruh aktivitas tim hingga 5 Januari 2027 guna ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/14/PSIM-mnang-atas-Arema-141226-afa-7a.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-31T11:10:35.000Z"
+    },
+    {
+      "id": "d0fd5b4071",
+      "title": "Persita fokus pulihkan energi dan evaluasi tim hadapi putaran kedua",
+      "description": "Pelatih Persita Tangerang Carlos Pena memfokuskan program jeda paruh musim BRI Super League 2026/2027 untuk memulihkan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/27/IMG-20261227-WA0013.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-31T10:31:16.000Z"
+    },
+    {
+      "id": "dd77409863",
+      "title": "Skuad Persib nikmati libur usai jalani 22 laga dalam tiga bulan",
+      "description": "Skuad Persib Bandung mendapatkan jatah libur akhir tahun sekaligus jeda putaran pertama kompetisi sebelum kembali ...",
+      "media": "https://img.antaranews.com/cache/800x533/2026/12/19/1001688268.jpg",
+      "category": "sepakbola",
+      "ts": "2026-12-31T10:27:59.000Z"
+    },
+    {
+      "id": "cdb36e0319",
+      "title": "PBSI rombak susunan pelatih Pelatnas Cipayung untuk musim 2027",
+      "description": "Pengurus Pusat Persatuan Bulu Tangkis Seluruh Indonesia (PP PBSI) merombak susunan tim pelatih pemusatan latihan ...",
+      "media": "https://img.antaranews.com/cache/800x533/2015/09/20150915195118rumbaka-bulu.jpg",
+      "category": "bulutangkis",
+      "ts": "2026-12-31T07:03:24.000Z"
+    },
     {
       "id": "430929c009",
       "title": "Laga Berpotensi Berakhir 20 Menit, Sistem Skor 15x3 Dinilai Fajar/Fikri Bisa Rugikan Penonton",
@@ -416,70 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/12/26/dewa-united-menang-atas-java-united-2937530.jpg",
       "category": "sepakbola",
       "ts": "2026-12-28T15:04:57.000Z"
-    },
-    {
-      "id": "867603f190",
-      "title": "Teja bertekad tingkatkan performa dan kontribusi untuk Persib Bandung",
-      "description": "Kiper Persib Bandung Teja Paku Alam menegaskan tekadnya untuk terus meningkatkan performa dan memberikan kontribusi ...",
-      "media": "https://img.antaranews.com/cache/800x533/2025/12/14/malut-united-menang-atas-persib-bandung-2690080.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T14:46:36.000Z"
-    },
-    {
-      "id": "c3240a9e90",
-      "title": "Borneo FC tutup tahun dengan kemenangan 2-0 atas Madura United",
-      "description": "Borneo FC Samarinda menutup putaran pertama sekaligus laga pamungkas tahun 2026 dengan kemenangan 2-0 atas Madura ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/09/20/borneo-fc-kalahkan-bali-united-2867468.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T14:37:16.000Z"
-    },
-    {
-      "id": "605c0952c4",
-      "title": "Gol tunggal Careca bantu Arema tumbangkan Persita Tangerang",
-      "description": "Arema FC menumbangkan perlawanan Persita Tangerang 1-0 berkat gol tunggal Careca pada laga BRI Super League di ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/Arema-Menang-Atas-Persita-Tangerang-281226-abs-3.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T13:52:58.000Z"
-    },
-    {
-      "id": "3bb0d4a5c6",
-      "title": "Persiraja datangkan pemain baru asal Brasil perkuat lini pertahanan",
-      "description": "Persiraja Banda Aceh resmi mendatangkan pemain asing baru asal Brasil bernama Marcos Arthur dengan posisi bek tengah ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/384019.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T12:41:58.000Z"
-    },
-    {
-      "id": "0fdc6564af",
-      "title": "Indonesia andalkan pemain pelapis pada Kejuaraan Beregu Asia 2027",
-      "description": "Indonesia mengandalkan sejumlah pemain pelapis dalam upaya mempertahankan gelar juara Badminton Asia Mixed Team ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/10/25/Richie-Duta-Richardo-juara-Indonesia-Masters-2026-251026-ND-3A.jpg",
-      "category": "bulutangkis",
-      "ts": "2026-12-28T12:30:45.000Z"
-    },
-    {
-      "id": "06dd4b62b7",
-      "title": "Arema FC amankan poin penuh di Kanjuruhan lawan Persita Tangerang",
-      "description": "Pesepak bola Arema FC, Raianderson Da Costa Morais (kanan) berselebrasi bersama rekan setimnya Oluwasegun Samuel ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/Arema-Menang-Atas-Persita-Tangerang-281226-abs-3.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T11:58:59.000Z"
-    },
-    {
-      "id": "e27a833b43",
-      "title": "Uston Nawawi: Persebaya Surabaya harus segera bangkit",
-      "description": "Pelatih caretaker Persebaya Surabaya Uston Nawawi mengatakan timnya harus segera bangkit pada putaran kedua BRI Super ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/1815225.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T07:43:07.000Z"
-    },
-    {
-      "id": "df4093999e",
-      "title": "Marc Klok ajak Persib tetap tegakkan kepala",
-      "description": "Kapten Persib Bandung Marc Klok mengajak seluruh anggota tim untuk tetap menegakkan kepala setelah gagal menutup tahun ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/11/23/Persib-Bandung-Kalahkan-Bali-United-221126-rai-03.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T07:38:01.000Z"
     }
   ]
 }
