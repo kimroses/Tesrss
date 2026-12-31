@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-30T20:32:19.172Z",
+  "updatedAt": "2026-12-31T02:08:02.016Z",
   "articles": [
+    {
+      "id": "430929c009",
+      "title": "Laga Berpotensi Berakhir 20 Menit, Sistem Skor 15x3 Dinilai Fajar/Fikri Bisa Rugikan Penonton",
+      "description": "Laga Berpotensi Berakhir 20 Menit, Sistem Skor 15x3 Dinilai Fajar/Fikri Bisa Rugikan Penonton.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-31T02:08:01.063Z"
+    },
+    {
+      "id": "821ac282cf",
+      "title": "Anthony Ginting dan Rian Ardianto Keluar Pelatnas, PBSI Tetap Buka Pintu Komunikasi",
+      "description": "PBSI tetap membuka pintu komunikasi dengan Anthony Ginting dan Rian Ardianto.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-31T02:08:01.062Z"
+    },
     {
       "id": "581dced51d",
       "title": "Media Malaysia Ingatkan BAM, Indonesia Tetap Berbahaya meski Turunkan Skuad Pelapis di BAMTC 2027",
@@ -464,22 +480,6 @@
       "media": "https://img.antaranews.com/cache/800x533/2026/11/23/Persib-Bandung-Kalahkan-Bali-United-221126-rai-03.jpg",
       "category": "sepakbola",
       "ts": "2026-12-28T07:38:01.000Z"
-    },
-    {
-      "id": "85ed4ef94e",
-      "title": "Nyetir dalam Pengaruh Alkohol hingga Tabrakan, Diogo Moreira Akui Khilaf",
-      "description": "Diogo Moreira mengakui kesalahannya setelah mengemudi dalam pengaruh alkohol hingga terlibat tabrakan.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-28T04:40:54.553Z"
-    },
-    {
-      "id": "45617704bd",
-      "title": "Kisah Marc Marquez sang Pembalap Tersukses MotoGP di Kelas 1000 cc!",
-      "description": "Marc Marquez tercatat memenangkan delapan gelar MotoGP dengan motor kapasitas mesin 1000 cc.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-28T04:40:54.553Z"
     }
   ]
 }
