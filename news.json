@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-31T11:54:40.103Z",
+  "updatedAt": "2026-12-31T19:28:52.817Z",
   "articles": [
+    {
+      "id": "0b22bacdde",
+      "title": "Kisah Konyol Transfer Terbesar MotoGP, Bos Yamaha Ngumpet di Balik Meja saat Rayu Valentino Rossi",
+      "description": "Kisah Unik di Balik Kepindahan Valentino Rossi ke Yamaha, Lin Jarvis: Kami Bersembunyi di Bawah Meja&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-31T19:28:51.989Z"
+    },
+    {
+      "id": "6341f7a1c8",
+      "title": "3 Pebulu Tangkis Top yang Pilih Jalur Independen di 2027, Nomor 1 Langsung Bikin Terkejut!",
+      "description": "Berikut 3 Pebulu Tangkis Top yang Pilih Jalur Independen di 2027.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-31T19:28:51.989Z"
+    },
+    {
+      "id": "07427ce5a5",
+      "title": "Rian Ardianto Pamit dari Pelatnas PBSI, Fajar Alfian Tulis Pesan Haru Kenang 11 Tahun Kebersamaan",
+      "description": "Rian Ardianto Pamit dari Pelatnas PBSI, Fajar Alfian Tulis Pesan Haru Kenang 11 Tahun Kebersamaan.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-31T19:28:51.989Z"
+    },
+    {
+      "id": "479343297f",
+      "title": "Kisah Tomoka Miyazaki, Pebulu Tangkis Cantik Jepang yang Tak Senang dengan Sistem 15 Poin di 2027",
+      "description": "Keluhkan Kelelahan Mental, Tomoka Miyazaki Ungkap Sisi Berat Sistem 15 Poin Jelang Penerapan Penuh di 2027&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2026-12-31T19:28:51.989Z"
+    },
+    {
+      "id": "dea43acb93",
+      "title": "Banyak Wajah Baru di Moto3 2027, Bagaimana Nasib Veda Ega Pratama di Honda Asia?",
+      "description": "Di Tengah Gelombang Rookie Moto3 2027, Bagaimana Nasib Veda Ega Pratama di Honda Asia?&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2026-12-31T19:28:51.988Z"
+    },
     {
       "id": "d046222464",
       "title": "Marc Marquez Resmi Pensiun, Andrea Dovizioso Beri Peringatan Menohok soal Hidup Tanpa MotoGP",
@@ -440,46 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-28T15:30:29.571Z"
-    },
-    {
-      "id": "55836237d2",
-      "title": "Ducati Jadi Pabrikan Termuda di MotoGP 2027, Aprilia yang Tertua!",
-      "description": "Ducati Corse jadi pabrikan dengan rataan usia pembalap termuda di MotoGP 2027!&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-28T15:30:29.571Z"
-    },
-    {
-      "id": "bc19b826d2",
-      "title": "Momen Dua Victor Bertemu, Ambisi Victor Lai Teruskan Warisan Viktor Axelsen",
-      "description": "Kisah Pertemuan Perdana Viktor Axelsen dan Victor Lai di Hangzhou, Estafet Nama Besar Bulu Tangkis Dunia&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-28T15:30:29.570Z"
-    },
-    {
-      "id": "6a3ee554f6",
-      "title": "Pelatih Arema: Kemenangan atas Persita berkat pemain pahami skema",
-      "description": "Pelatih Arema FC Mauricio Souza menyatakan kemenangan 1-0 saat melawan Persita Tangerang pada pertandingan BRI Super ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/Arema-Menang-Atas-Persita-Tangerang-281226-abs-1.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T15:20:26.000Z"
-    },
-    {
-      "id": "6cdd131dd7",
-      "title": "Persita Tangerang buka peluang datangkan pemain anyar pada paruh musim",
-      "description": "Pelatih kepala Persita Tangerang Carlos Pena membuka peluang bagi timnya untuk mendatangkan sejumlah pemain anyar ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/Arema-Menang-Atas-Persita-Tangerang-281226-abs-2.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T15:07:39.000Z"
-    },
-    {
-      "id": "4eb963e140",
-      "title": "Klasemen: Dewa United juara paruh musim, Persija peringkat kedua",
-      "description": "Dewa United memastikan diri menjadi juara paruh musim Super League 2026/2027 setelah memuncaki klasemen hingga paruh ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/26/dewa-united-menang-atas-java-united-2937530.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T15:04:57.000Z"
     }
   ]
 }
