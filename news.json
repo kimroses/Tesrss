@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2027-01-01T01:10:57.783Z",
+  "updatedAt": "2027-01-01T09:16:24.826Z",
   "articles": [
+    {
+      "id": "d43e069c9f",
+      "title": "Marc Marquez Pensiun, Jorge Martin Disebut Bisa Jadi Penerus Sang Legenda di MotoGP 2027",
+      "description": "Pembalap Yamaha, Jorge Martin, dinilai salah satu sosok yang tepat untuk menjadi penerus Marc Marquez di MotoGP. &#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2027-01-01T09:16:23.931Z"
+    },
+    {
+      "id": "8072c9c8a2",
+      "title": "Terungkap, Ducati Sempat Bidik Jorge Martin sebagai Pengganti Marc Marquez Pensiun",
+      "description": "Namun, rencana tersebut urung terwujud hingga akhirnya Ducati merekrut Raul Fernandez.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2027-01-01T09:16:23.931Z"
+    },
+    {
+      "id": "e51611fb25",
+      "title": "Ikuti Jejak Lewis Hamilton, Lando Norris Dapat Penghargaan dari Kerajaan Inggris&nbsp;",
+      "description": "Pembalap McLaren, Lando Norris, telah menerima penghargaan dalam daftar New Year Honours (Penghargaan Tahun Baru) dari Raja Charles III.&#13;",
+      "media": "",
+      "category": "lainnya",
+      "ts": "2027-01-01T09:16:23.930Z"
+    },
+    {
+      "id": "acfba22ebb",
+      "title": "Garudayaksa FC lepas Aldo Claudio ke Persipura demi jam terbang",
+      "description": "Klub BRI Super League Garudayaksa FC resmi meminjamkan bek tengah Aldo Claudio ke klub Championship Persipura Jayapura ...",
+      "media": "https://img.antaranews.com/cache/800x533/2022/06/06/F4174B12-53E8-4A07-88C9-8D8549FBA69E.jpeg",
+      "category": "sepakbola",
+      "ts": "2027-01-01T06:10:03.000Z"
+    },
+    {
+      "id": "ce0c1a707b",
+      "title": "Borneo FC umumkan lepas empat pemain asing",
+      "description": "Klub BRI Super League Borneo FC mengumumkan melepas empat pemain asing jelang jendela bursa transfer paruh musim ...",
+      "media": "https://img.antaranews.com/cache/800x533/2025/07/10/Pemain-asing-baru-Borneo-FC-Samarinda-10072025-MRH-10.jpg",
+      "category": "sepakbola",
+      "ts": "2027-01-01T05:53:30.000Z"
+    },
     {
       "id": "f56b06b9e6",
       "title": "Kabar Terkini Pramudya Kusumawardana, Pebulu Tangkis Eks Pelatnas PBSI yang Kini Jalani Tiga Peran Sekaligus di Australia",
@@ -440,46 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-29T00:25:57.386Z"
-    },
-    {
-      "id": "f2a325c893",
-      "title": "Pelatih akui Persita tak maksimal menyerang Arema",
-      "description": "Pelatih Persita Tangerang Carlos Pena menyatakan timnya tak maksimal menyerang Arema FC dalam pertandingan Super ...",
-      "media": "https://img.antaranews.com/cache/800x533/2026/12/28/1001700488.jpg",
-      "category": "sepakbola",
-      "ts": "2026-12-28T16:14:18.000Z"
-    },
-    {
-      "id": "f534a2f24e",
-      "title": "Usai Jajal Motor Baru Honda, Diogo Moreira Punya Kabar Baik!",
-      "description": "Diogo Moreira Nilai Motor MotoGP 850cc Lebih Menyenangkan Usai Debut Bersama Tim Pabrikan Honda&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-28T15:30:29.571Z"
-    },
-    {
-      "id": "a0f6972aa3",
-      "title": "Berkat Ducati dan Gigi DallIgna, Masa Depan Pembalap MotoGP Lebih Terjamin",
-      "description": "Masa depan pembalap MotoGP kini lebih terjamin karena inisiatif Ducati dan Gigi Dall&#39;Igna.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-28T15:30:29.571Z"
-    },
-    {
-      "id": "84c051fe01",
-      "title": "Megawati Hangestri Beri Kabar Baik, Cederanya Sudah 70% Pulih!",
-      "description": "Megawati Hangestri Pertiwi memberi kabar cederanya sudah 70 persen pulih.&#13;",
-      "media": "",
-      "category": "lainnya",
-      "ts": "2026-12-28T15:30:29.571Z"
-    },
-    {
-      "id": "cb76bbafd9",
-      "title": "Ai Ogura Rela Tinggalkan Peluang Juara Dunia demi Yamaha, Cal Crutchlow: Krusial buat Kariernya",
-      "description": "Cal Crutchlow paham mengapa Ai Ogura rela meninggalkan peluang juara dunia demi membela Yamaha.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-28T15:30:29.571Z"
     }
   ]
 }
