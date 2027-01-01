@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T17:55:57.833Z",
+  "updatedAt": "2027-01-01T23:15:21.263Z",
   "articles": [
+    {
+      "id": "cde700ef7c",
+      "title": "72 Atlet Masuk Pelatnas PBSI 2027, Ini Daftar Lengkapnya",
+      "description": "Para atlet dibagi menjadi dua kategori yakni utama dan pratama.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2027-01-01T23:15:20.360Z"
+    },
     {
       "id": "863c9061e6",
       "title": "Gagal Pecahkan Rekor Susy Susanti, An Se-young Siapkan Misi Besar pada 2027",
@@ -472,14 +480,6 @@
       "media": "",
       "category": "balap",
       "ts": "2026-12-29T09:03:43.453Z"
-    },
-    {
-      "id": "4bd8f5af4e",
-      "title": "Rexy Mainaky Latih Ganda Campuran, Legenda Bulu Tangkis Malaysia: Keajaiban Bisa Tercipta!",
-      "description": "Rexy Mainaky dijagokan kembali menunjukkan magisnya di ganda campuran Malaysia.&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-29T09:03:43.452Z"
     }
   ]
 }
