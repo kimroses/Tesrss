@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2027-01-01T09:16:24.826Z",
+  "updatedAt": "2027-01-01T17:55:57.833Z",
   "articles": [
+    {
+      "id": "863c9061e6",
+      "title": "Gagal Pecahkan Rekor Susy Susanti, An Se-young Siapkan Misi Besar pada 2027",
+      "description": "Ratu bulu tangkis An Se-young bertekad mencatatkan prestasi lebih baik pada 2027 setelah gagal memecahkan rekor kemenangan beruntun milik legenda bulu tangkis Indonesia, Susy Susanti.&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2027-01-01T17:55:54.237Z"
+    },
+    {
+      "id": "133fc81aef",
+      "title": "Daftar Lengkap Pebulu Tangkis Tanah Air di Indonesia Masters 2027: Rahmat/Rian Comeback",
+      "description": "Selepas meninggalkan Pelatnas PBSI, Muhammad Rian Ardianto kembali berduet dengan Rahmat Hidayat,&#13;",
+      "media": "",
+      "category": "bulutangkis",
+      "ts": "2027-01-01T17:55:54.237Z"
+    },
+    {
+      "id": "1acd9c636b",
+      "title": "Bagnaia Akui Tak Berdaya Lawan Marc Marquez di Ducati, tapi Nikmati Persaingan",
+      "description": "Bagnaia mengaku kalah, tetapi menurutnya rivalitas dengan Marquez adalah persaingan terbaik.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2027-01-01T17:55:54.237Z"
+    },
+    {
+      "id": "44f6a20430",
+      "title": "Terungkap, Raul Fernandez Sempat Tolak Tawaran Ducati untuk Gantikan Marc Marquez",
+      "description": "Pada akhirnya, Trackhouse Racing tidak ingin mengorbankan potensi Raul Fernandez sehingga merelakannya pindah ke Ducati.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2027-01-01T17:55:54.236Z"
+    },
+    {
+      "id": "20accaab84",
+      "title": "Tanpa Ginting dan Rian, PBSI umumkan 72 atlet Pelatnas 2027",
+      "description": "Persatuan Bulu Tangkis Seluruh Indonesia (PBSI) mengumumkan daftar 72 atlet pemusatan latihan nasional (Pelatnas) 2027 ...",
+      "media": "https://img.antaranews.com/cache/800x533/2025/07/09/Munas-PBSI-220912-SK-2-1.jpg",
+      "category": "bulutangkis",
+      "ts": "2027-01-01T12:04:50.000Z"
+    },
     {
       "id": "d43e069c9f",
       "title": "Marc Marquez Pensiun, Jorge Martin Disebut Bisa Jadi Penerus Sang Legenda di MotoGP 2027",
@@ -440,46 +480,6 @@
       "media": "",
       "category": "bulutangkis",
       "ts": "2026-12-29T09:03:43.452Z"
-    },
-    {
-      "id": "1fb880ce60",
-      "title": "Penyebab ARCO Yamaha Pilih Marc Marquez sebagai Pelatih Pembalap",
-      "description": "ARCO Yamaha yang turun di ajang World SportBike memilih Marc Marquez sebagai pembalap mereka di tahun 2027.&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-29T09:03:43.452Z"
-    },
-    {
-      "id": "e5f74db3d4",
-      "title": "Penyebab Max Verstappen Nyaris Pensiun di F1 2026",
-      "description": "Aturan Mesin 2026 Hampir Bikin Max Verstappen Pensiun dari Formula 1&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-29T00:25:57.387Z"
-    },
-    {
-      "id": "a8b082a5ee",
-      "title": "Kisah Mirra Andreeva, Petenis Cantik Rusia yang Viral Usai Taklukkan Aryna Sabalenka",
-      "description": "Kisah Bintang Remaja Rusia Mirra Andreeva Taklukkan Sabalenka di Incheon&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-29T00:25:57.387Z"
-    },
-    {
-      "id": "4647f42c64",
-      "title": "Jelang Malaysia Open 2027, An Se Young dan Kim Won Ho/Seo Seung Jae Berpotensi Cetak Sejarah",
-      "description": "Ambisi Bintang Korea Ukir Sejarah Baru di Era 15 Poin Malaysia Open&#13;",
-      "media": "",
-      "category": "bulutangkis",
-      "ts": "2026-12-29T00:25:57.387Z"
-    },
-    {
-      "id": "105c7643b5",
-      "title": "Usai Pensiun, Marc Marquez Tertarik Tiru Valentino Rossi Punya Tim MotoGP Sendiri?",
-      "description": "Usai Pensiun, Marc Marquez Tertarik Tiru Valentino Rossi Punya Tim MotoGP Sendiri?&#13;",
-      "media": "",
-      "category": "balap",
-      "ts": "2026-12-29T00:25:57.386Z"
     }
   ]
 }
