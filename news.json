@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T23:15:21.263Z",
+  "updatedAt": "2027-01-02T04:46:11.194Z",
   "articles": [
+    {
+      "id": "e21352f5b8",
+      "title": "Honda Luncurkan 2 Tim di Jakarta Jelang MotoGP 2027!",
+      "description": "Honda akan meluncurkan dua tim di Jakarta jelang MotoGP 2027.&#13;",
+      "media": "",
+      "category": "balap",
+      "ts": "2027-01-02T04:46:10.396Z"
+    },
     {
       "id": "cde700ef7c",
       "title": "72 Atlet Masuk Pelatnas PBSI 2027, Ini Daftar Lengkapnya",
@@ -471,14 +479,6 @@
       "description": "Megawati Hangestri berusaha iklhas menghadapi situasi kontraknya hampir diputus Hyundai Hillstate.&#13;",
       "media": "",
       "category": "lainnya",
-      "ts": "2026-12-29T09:03:43.453Z"
-    },
-    {
-      "id": "35b80d3b1a",
-      "title": "Kata-Kata Marc Marquez Setelah Jadi Pelatih ARCO Yamaha",
-      "description": "Marc Marquez antusias menjalani pekerjaan barunya sebagai pelatih ARCO Yamaha.&#13;",
-      "media": "",
-      "category": "balap",
       "ts": "2026-12-29T09:03:43.453Z"
     }
   ]
